@@ -32,6 +32,30 @@ Can be used in meeting to vote on a subject with a number or a text.
 
 
 ## Changelog
+### Version 3.3.0
+* ➕ Vertical text: write a text layer top to bottom, the way Japanese is set on a sign. Digits stand upright and Latin letters lie on their side. Free, in the Basic and Advanced editors.
+* ➕ Keyboard and mouse support, with shortcuts for fullscreen, new, share, copy, and more. Press Meta+/ to see them all.
+* ➕ A Quick Settings tile shows your most recent billboard with one tap.
+* ➕ Your Collection on the home screen: touch and hold the app icon for the first four billboards, or give any billboard its own icon with "Add to home screen".
+* ➕ On Android 12 and newer, your device's search can find the billboards in your Collection by their text, if your launcher supports it.
+* ➕ Share or select text in another app and choose "Show as billboard" to fill the screen with it.
+* ➕ Tasker, MacroDroid, or an NFC tag can show a billboard through a billboard://show link.
+* ➕ "Copy image" in the share sheet puts a billboard on the clipboard as a picture.
+* ➕ Type a color as a hex code, with or without opacity.
+* ➕ A clock on the screen saver, at the top, at the bottom, or off. It dims with the billboard.
+* ➕ New languages: Dutch, Chinese (Simplified), Malay, and Tamil.
+* 🛠️ Each layer's settings open in their own sheet, so the billboard stays in view while you adjust it.
+* 🛠️ Dials replace most sliders in the layer editor, and each one draws what it changes.
+* 🛠️ On a phone, tap the preview or pull it down to go fullscreen.
+* 🛠️ Settings names your All Access plan, and the paywall no longer offers plans you already own.
+* 🔨 A shared image keeps the text clear of the camera, like the editor and fullscreen do.
+* 🔨 Text on the screen saver no longer runs off the screen.
+* 🔨 The app no longer stays in landscape after a landscape billboard.
+* 🔨 "Open in editor" on a Recent card brings the billboard's text along.
+* 🔨 The keyboard no longer hides the field you are typing in.
+* 🔨 Long labels and large text no longer squeeze the layout.
+* 🔨 Many smaller fixes to opening and closing fullscreen, split screen, and the color controls.
+
 ### Version 3.2.0
 * ➕ All Access: every unlock in one subscription, including anything added later. Subscribe weekly, monthly, quarterly, or yearly with 3 days free the first time, or buy a week or month pass that simply runs out and never renews. The one-time unlocks stay on sale, and anything bought that way stays yours.
 * ➕ Full brightness while a billboard is shown, so it stays readable outdoors. A Full brightness switch in Settings turns it off. Your system brightness setting is never changed.
@@ -116,7 +140,7 @@ Can be used in meeting to vote on a subject with a number or a text.
 
 ### Version 1.2.5
 * 🔨 Fixed the ability to input more text into the input then the width of it.
-* ➖ Removed the workaround to render emoji correctly, because it could handle edge cases.
+* ➖ Removed the workaround to render emoji correctly, because it couldn't handle edge cases.
 
 ### Version 1.2.2
 * 🔨 Fixed number keyboard not allowing fraction or signed numbers
