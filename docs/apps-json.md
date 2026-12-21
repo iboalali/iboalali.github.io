@@ -50,13 +50,13 @@ Each `App`:
 
 | Field | Type | Notes |
 | --- | --- | --- |
-| `name` | `string` | Display name, localized. App names stay in English unless a translated name exists (only Arabic for Basic Root Checker today). |
+| `name` | `string` | Display name, localized. App names stay in English unless a translated name exists (Arabic for Basic Root Checker, German and Arabic for My First Words). |
 | `packageName` | `string \| null` | Android application id. `null` for web-only apps (e.g. Icon Recomposer). Use it to open the Play Store (`market://details?id=<packageName>` / `https://play.google.com/store/apps/details?id=<packageName>`) or to launch/detect the app on device. |
 | `description` | `string` | Short tagline, localized. |
 | `icon` | `string` | Absolute URL to a 256×256 PNG. |
 | `website` | `string` | Absolute URL. The app's web app if it has one (Icon Recomposer), otherwise its page on iboalali.com. |
 | `highlights` | `string[]` | The latest highlights, localized. May be empty (`[]`). Bullets may contain inline Markdown (e.g. `**bold**`). |
-| `changelog` | `ChangelogEntry[]` | Full version history, newest first, localized. |
+| `changelog` | `ChangelogEntry[]` | Full version history, newest first, localized. `[]` for an app without versions (My First Words). |
 
 Each `ChangelogEntry`:
 

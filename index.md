@@ -31,6 +31,10 @@ You're not sure that your device is rooted (has root access)? use Basic Root Che
 Load vector artwork, light it with a movable 3D emboss, and export to PNG, SVG, or Android VectorDrawable. Runs entirely in your browser.
 {% endapp %}
 
+{% app "My First Words", "my_first_words.png", "/app/my_first_words", "", "https://github.com/iboalali/language-learn", "https://iboalali.com/language-learn/" %}
+Picture cards for toddlers that say their words in Arabic, German and English. Runs in your browser, and offline too.
+{% endapp %}
+
 {% app "Book Keeper (⚒ Work in Progress)", "book+keeper+icon.png", "/app/book_keeper", "com.iboalali.bookkeeper" %}
 Track your book collection
 {% endapp %}
