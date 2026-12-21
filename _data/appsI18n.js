@@ -4,8 +4,16 @@
 // map of version -> translated bullets; versions absent from the map keep their
 // English entry (per-version fallback in apps.json.11ty.js).
 //
-// Provenance per app (all four are fully localized in de/ar/es/ru — name where
-// it differs, plus description, highlights, and changelog):
+// Provenance per app (all four are fully localized in
+// de/ar/es/ru/nl/zh/ms/ta, name where it differs, plus description, highlights,
+// and changelog):
+//   nl/zh/ms/ta (all apps) — zh is Simplified Chinese, keyed by the bare
+//     language code because the apps build the file name from
+//     `Locale.language`. Basic Root Checker's descriptions are its Play Store
+//     short descriptions and Hide Persistent Notification's changelog 2.4 is
+//     the repo's release notes. The rest was translated for this site, with
+//     screen, button and setting names quoted from each app's strings. The
+//     per-app notes below describe de/ar/es/ru. Review welcome, especially ta.
 //   basic_root_checker — description + highlights + changelog 2.2/2.3/2.4/2.5 are
 //     the app's own Play Store metadata (Listing short descriptions + release
 //     notes). 2.5's bullets follow the repo's `Play Store/Release Notes/2.5/`
@@ -38,7 +46,9 @@
 //     notes (2.1 was never published; 2.1.2 shipped the full 2.1+2.1.2 set, and
 //     2.1.2 carried nothing else user-facing). changelog 2.3 follows the
 //     repo's `Play Store/Release Notes/2.3/` notes per locale, expanded from
-//     its CHANGELOG.md; the added bullets were translated for this site. 2.0's German is likewise from
+//     its CHANGELOG.md; the added bullets were translated for this site.
+//     changelog 2.4 is the repo's `Play Store/Release Notes/2.4/` notes per
+//     locale, verbatim. 2.0's German is likewise from
 //     the repo; the rest was translated for this site. Review welcome,
 //     especially ar/ru.
 //   billboard — changelog 3.0.0 (en + de/ar/es/ru) is the app's own Play Store
@@ -55,7 +65,10 @@
 //     `Play Store/Release Notes/3.2.0/` notes and CHANGELOG.md, with the All
 //     Access name from `Play Store/In-App Products/all-access/listings.json`
 //     and Full brightness, Screen saver, New and Recent from the app's
-//     strings. highlights condense the 3.0.0 notes, reusing their per-locale
+//     strings. changelog 3.3.0 is built the same way from the repo's
+//     `Play Store/Release Notes/3.3.0/` notes and CHANGELOG.md. The
+//     TV and monitor output named in those notes is left out here, as it
+//     belongs to 3.4.0. highlights condense the 3.0.0 notes, reusing their per-locale
 //     wording, plus a screen saver bullet from 3.1.0 that uses the same
 //     strings-based terms. description and changelog 2.1.1 and
 //     older were translated for this site, as the repo has no localized copy
@@ -487,6 +500,482 @@ module.exports = {
                 ],
             },
         },
+        nl: {
+            description:
+                "Is je apparaat geroot? Kom het meteen te weten!",
+            highlights: [
+                "Grote schermen: Instellingen, Over en Licenties openen als dialoogvenster dat je wegveegt om het te sluiten",
+                "Andere apps op het scherm Over wordt bijgewerkt vanaf het web, in jouw taal",
+            ],
+            changelog: {
+                "2.6": [
+                    "➕ Nieuwe talen: Nederlands, Chinees (vereenvoudigd), Maleis en Tamil",
+                    "➕ De link “E-mail” op het scherm Over opent je mailapp met de naam van de app als onderwerp",
+                    "🛠️ Een geanimeerd resultaatpictogram met een eigen symbool per resultaat, zodat een onbepaald resultaat er niet meer uitziet als een stellig “nee”",
+                    "🛠️ De kaart “Ontwikkeling steunen” verschijnt na vijf rootcontroles, ongeacht het resultaat (Google Play-builds)",
+                    "🛠️ Vereist nu Android 7.0 of nieuwer",
+                    "🔨 Een apparaat dat de app al root-toegang heeft gegeven, wordt bij de eerste controle als geroot gemeld, in plaats van “Root is beschikbaar, maar deze app heeft geen toegang gekregen”",
+                    "🔨 Apparaten die met KernelSU of APatch zijn geroot, worden niet meer gemeld als “via Magisk”",
+                    "🔨 De updatekaart blijft niet meer hangen op “Update downloaden…” (Google Play-builds)",
+                    "🔨 “Root-toegang aanvragen” vraagt het opnieuw nadat je het superuser-verzoek hebt geweigerd of genegeerd",
+                    "🔨 Een link openen op een apparaat zonder browser sluit de app niet meer af",
+                    "🔨 De taalkeuze is scrolbaar en dialoogvensters blijven open als het apparaat draait",
+                    "🔨 Bij het terugzetten van een back-up komt het laatste rootresultaat van de oude telefoon niet meer mee",
+                    "🔨 Veel kleinere reparaties aan de fooienpot, rechts-naar-links-indelingen en Arabische en Duitse teksten",
+                ],
+                "2.5": [
+                    "➕ Grote schermen: Instellingen, Over en Licenties openen als dialoogvenster boven het hoofdscherm, dat je sluit door de kaart omlaag te vegen, ernaast te tikken of met Terug",
+                    "➕ Beoordeel de app zonder hem te verlaten, plus een link “Deze app beoordelen” op het scherm Over (Google Play-builds)",
+                    "➕ Optionele kaart “Ontwikkeling steunen” op het hoofdscherm na een rootcontrole, die de fooienpot met één tik opent (Google Play-builds)",
+                    "🛠️ “Andere apps” op het scherm Over wordt bijgewerkt vanaf het web en toont van elke app de actuele beschrijving en hoogtepunten in jouw taal",
+                    "🛠️ Licenties vermeldt elke meegeleverde bibliotheek, gegroepeerd per licentie, elk met de volledige tekst en een link naar het project",
+                    "🛠️ Snellere koude start en soepeler eerste keer scrollen",
+                    "🔨 De Magisk-versie op de resultaatkaart is weer als versie te lezen, in plaats van “v27.0:MAGISK:R”",
+                    "🔨 Anonieme gebruiksgegevens weer aanzetten in Instellingen werkt meteen, en de voortgangsbalk van de in-app-update loopt vloeiend vol",
+                ],
+                "2.4": [
+                    "➕ Subtiele haptische feedback in de hele app: tikken, schakelaars en selecties geven een zacht tikje",
+                    "➕ Controleer de rootstatus van dit apparaat vanuit assistenten en andere apps, zonder de app te openen (Android 16+)",
+                    "➕ Nieuwe optie Thema in Instellingen: licht, donker of systeem",
+                    "🛠️ Vernieuwde Instellingen, met de fooienpot nu bovenaan",
+                    "🔨 Herkent meer rootmanagers (Kitsune Mask, SukiSU, KernelSU Next, SuperSU en meer), elk met naam weergegeven",
+                    "🔨 Verbeteringen in toegankelijkheid en terugnavigatie",
+                ],
+                "2.3": [
+                    "➕ Fooienpot in Instellingen om de ontwikkeling te steunen met een vrijwillige fooi, zo vaak als je wilt",
+                    "➕ Taalkeuze in de app, in Instellingen: wissel van taal zonder de app te verlaten (Android 13+)",
+                    "🛠️ De app start sneller, vooral op tragere apparaten",
+                    "🛠️ De animatie bij terugvegen volgt nu de rand vanwaar je veegt",
+                    "🔨 Het huidige scherm blijft behouden als de app opnieuw wordt opgebouwd (bijv. na het draaien of het wisselen van taal)",
+                    "🔨 Crash bij het opstarten op Android 7.x en ouder opgelost",
+                ],
+                "2.2": [
+                    "➕ Haptische feedback bij de rootcontrole, met een nieuwe schakelaar in Instellingen",
+                    "➕ Nu beschikbaar in het Russisch en Spaans",
+                    "➕ Links naar e-mail, Mastodon en Bluesky op het scherm Over",
+                    "🛠️ App-instellingen zitten nu in de automatische back-up van Android, zodat ze na een herinstallatie worden teruggezet",
+                    "🛠️ Contactlinks op het scherm Over en pictogrammen in het overloopmenu vernieuwd",
+                    "🔨 Onvertaalde pop-upmeldingen en toegankelijkheidslabels in het Duits en Arabisch opgelost",
+                ],
+                "2.1": [
+                    "➕ Herkenning van de rootprovider: Magisk (met versie), KernelSU of APatch",
+                    "➕ Knop “Root-toegang aanvragen” als er een provider aanwezig is maar nog geen toegang is verleend",
+                    "➕ Ondersteuning voor Android 17",
+                    "🛠️ Nieuwe status “Niet verleend” als er een rootprovider is gevonden maar er nog geen toegang is gegeven",
+                    "🔨 Opgelost dat geroote apparaten bij de eerste controle als niet geroot werden gemeld",
+                ],
+                "2.0": [
+                    "➕ Volledig herschreven met Jetpack Compose, Material 3 en dynamische kleuren",
+                    "➕ Analyse via TelemetryDeck, met een schakelaar in de instellingen om die uit te zetten",
+                    "➕ Updaten vanuit de app in de Google Play-build",
+                    "🛠️ Opgesplitst in een Google Play- en een FOSS-variant",
+                    "🛠️ Minimale versie verhoogd naar Android 6.0",
+                ],
+                "1.13": [
+                    "➕ Ondersteuning voor Android 16",
+                ],
+                "1.11": [
+                    "➕ Ondersteuning voor Android 15",
+                    "🛠️ Afhankelijkheden bijgewerkt",
+                    "🛠️ Ondersteuning voor Android 4.4 vervallen",
+                ],
+                "1.10": [
+                    "🛠️ Afhankelijkheden bijgewerkt",
+                ],
+                "1.9": [
+                    "➕ Ondersteuning voor Android 14",
+                ],
+                "1.7": [
+                    "➕ Ondersteuning voor Android 12",
+                    "✨ Volledig nieuw ontwerp van de app",
+                ],
+                "1.6": [
+                    "➕ Ondersteuning voor Android 10 en 11",
+                ],
+                "1.5": [
+                    "➕ Ondersteuning voor Android 9.0 Pie",
+                    "➕ Een nieuwe interface",
+                    "➕ Adaptief pictogram toegevoegd",
+                    "✨ Advertenties verwijderd",
+                ],
+                "1.2.2": [
+                    "➕ Ondersteuning voor Android 8.0 Oreo",
+                ],
+                "1.2.1": [
+                    "🛠️ Versienaam voor Android O Beta gecorrigeerd",
+                ],
+                "1.2": [
+                    "➕ Ondersteuning voor Android 7.1 Nougat",
+                    "🛠️ Lijst met Android-versienamen bijgewerkt",
+                    "🛠️ Lijst met apparaatmodellen en fabrikanten bijgewerkt, het zijn er MEER DAN 9000",
+                    "✨ Kleine wijzigingen in de indeling",
+                ],
+                "1.1": [
+                    "➕ Ondersteuning toegevoegd voor Android 4.1 Jelly Bean en hoger",
+                    "✨ Nieuw ontwerp van de app",
+                ],
+                "1.0": [
+                    "➕ Basic Root Checker is er in 3 talen: Engels, Duits en Arabisch",
+                ],
+            },
+        },
+        zh: {
+            description:
+                "你的设备有 Root 权限吗？立即查明！",
+            highlights: [
+                "大屏设备：“设置”“关于”和“许可证”以对话框形式打开，滑动即可关闭",
+                "“关于”页面中的“其他应用”会从网络更新，并以你的语言显示",
+            ],
+            changelog: {
+                "2.6": [
+                    "➕ 新增语言：荷兰语、简体中文、马来语和泰米尔语",
+                    "➕ 点按“关于”页面中的“电子邮件”链接会打开邮件应用，并以本应用的名称作为主题",
+                    "🛠️ 结果图标带动画，每种结果都有专属符号，无法确定的结果不再看起来像明确的“否”",
+                    "🛠️ 完成五次 Root 检测后（无论结果如何），会显示“支持开发”卡片（Google Play 版本）",
+                    "🛠️ 现在需要 Android 7.0 或更高版本",
+                    "🔨 如果设备此前已授予本应用 Root 权限，首次检测即会报告为已 Root，而不再显示“设备已有 Root，但尚未授予本应用权限”",
+                    "🔨 使用 KernelSU 或 APatch 获取 Root 的设备不再被报告为“通过 Magisk”",
+                    "🔨 更新卡片不再卡在“正在下载更新”（Google Play 版本）",
+                    "🔨 拒绝或忽略超级用户授权提示后，点按“申请 Root 权限”会再次发出请求",
+                    "🔨 在没有浏览器的设备上打开链接时，应用不再关闭",
+                    "🔨 语言选择器可以滚动，旋转设备时对话框保持打开",
+                    "🔨 恢复备份时，不再带入旧手机上次的 Root 检测结果",
+                    "🔨 对打赏功能、从右到左的布局以及阿拉伯语和德语文本进行了多项小修复",
+                ],
+                "2.5": [
+                    "➕ 大屏设备：“设置”“关于”和“许可证”以对话框形式显示在主屏幕上方，向下滑动卡片、点按外部区域或按返回键即可关闭",
+                    "➕ 无需离开应用即可评分，“关于”页面还新增了“为这款应用评分”链接（Google Play 版本）",
+                    "➕ Root 检测完成后，主屏幕可显示“支持开发”卡片，点按一下即可打开打赏页面，此卡片为可选项（Google Play 版本）",
+                    "🛠️ “关于”页面中的“其他应用”会从网络更新，以你的语言显示每款应用的最新介绍和亮点",
+                    "🛠️ “许可证”页面列出所有内置的库，按许可证分组，每个库都附有许可证全文和项目链接",
+                    "🛠️ 冷启动更快，首次滚动更流畅",
+                    "🔨 结果卡片上的 Magisk 版本恢复为正常的版本号，不再显示为“v27.0:MAGISK:R”",
+                    "🔨 在“设置”中重新开启匿名使用数据后立即生效，应用内更新的进度条也会平滑推进",
+                ],
+                "2.4": [
+                    "➕ 应用各处新增细腻的触感反馈：点按、切换开关和选择时会轻轻振动",
+                    "➕ 无需打开本应用，即可通过助理和其他应用检测此设备的 Root 状态（Android 16+）",
+                    "➕ “设置”中新增“主题”选项：浅色、深色或跟随系统",
+                    "🛠️ 重新设计了“设置”页面，打赏功能移至顶部",
+                    "🔨 可检测更多 Root 管理器（Kitsune Mask、SukiSU、KernelSU Next、SuperSU 等），并分别显示其名称",
+                    "🔨 修复了无障碍功能和返回导航方面的问题",
+                ],
+                "2.3": [
+                    "➕ “设置”中新增打赏功能，可自愿打赏以支持开发，也可随时再次打赏",
+                    "➕ “设置”中新增应用内语言选择器：无需离开应用即可切换语言（Android 13+）",
+                    "🛠️ 应用启动更快，在性能较低的设备上尤为明显",
+                    "🛠️ 返回滑动动画现在会跟随你开始滑动的那一侧边缘",
+                    "🔨 应用重新创建时（例如旋转屏幕或切换语言后）会保留当前页面",
+                    "🔨 修复了在 Android 7.x 及更低版本上启动时崩溃的问题",
+                ],
+                "2.2": [
+                    "➕ Root 检测新增触感反馈，可在“设置”中通过新开关控制",
+                    "➕ 现已支持俄语和西班牙语",
+                    "➕ “关于”页面新增电子邮件、Mastodon 和 Bluesky 链接",
+                    "🛠️ 应用设置现已纳入 Android 自动备份，重新安装后会自动恢复",
+                    "🛠️ 更新了“关于”页面的联系链接和溢出菜单的图标",
+                    "🔨 修复了德语和阿拉伯语中未翻译的 Toast 提示和无障碍标签",
+                ],
+                "2.1": [
+                    "➕ 检测 Root 提供方：Magisk（含版本号）、KernelSU 或 APatch",
+                    "➕ 检测到 Root 提供方但尚未授权时，显示“申请 Root 权限”按钮",
+                    "➕ 支持 Android 17",
+                    "🛠️ 新增“尚未授权”状态，在检测到 Root 提供方但尚未授予权限时显示",
+                    "🔨 修复了已 Root 的设备在首次检测时被报告为未 Root 的问题",
+                ],
+                "2.0": [
+                    "➕ 使用 Jetpack Compose、Material 3 和动态取色全面重写",
+                    "➕ 新增 TelemetryDeck 分析，可在设置中通过开关停用",
+                    "➕ Google Play 版本新增应用内更新流程",
+                    "🛠️ 分为 Google Play 和 FOSS 两个版本",
+                    "🛠️ 最低版本要求提高到 Android 6.0",
+                ],
+                "1.13": [
+                    "➕ 支持 Android 16",
+                ],
+                "1.11": [
+                    "➕ 支持 Android 15",
+                    "🛠️ 更新依赖项",
+                    "🛠️ 不再支持 Android 4.4",
+                ],
+                "1.10": [
+                    "🛠️ 更新依赖项",
+                ],
+                "1.9": [
+                    "➕ 支持 Android 14",
+                ],
+                "1.7": [
+                    "➕ 支持 Android 12",
+                    "✨ 全面重新设计应用",
+                ],
+                "1.6": [
+                    "➕ 支持 Android 10 和 11",
+                ],
+                "1.5": [
+                    "➕ 支持 Android 9.0 Pie",
+                    "➕ 全新界面",
+                    "➕ 新增自适应图标",
+                    "✨ 移除广告",
+                ],
+                "1.2.2": [
+                    "➕ 支持 Android 8.0 Oreo",
+                ],
+                "1.2.1": [
+                    "🛠️ 修正了 Android O Beta 的版本名称",
+                ],
+                "1.2": [
+                    "➕ 支持 Android 7.1 Nougat",
+                    "🛠️ 更新了 Android 版本名称列表",
+                    "🛠️ 更新了设备型号和厂商列表，数量已经超过 9000 了！",
+                    "✨ 对布局做了小幅调整",
+                ],
+                "1.1": [
+                    "➕ 新增对 Android 4.1 Jelly Bean 及更高版本的支持",
+                    "✨ 重新设计应用",
+                ],
+                "1.0": [
+                    "➕ Basic Root Checker 提供 3 种语言：英语、德语和阿拉伯语",
+                ],
+            },
+        },
+        ms: {
+            description:
+                "Adakah peranti anda di-root? Ketahui serta-merta!",
+            highlights: [
+                "Skrin besar: Tetapan, Perihal dan Lesen dibuka sebagai dialog yang boleh dileret untuk ditutup",
+                "Aplikasi Lain pada skrin Perihal dikemas kini dari web, dalam bahasa anda",
+            ],
+            changelog: {
+                "2.6": [
+                    "➕ Bahasa baharu: Belanda, Cina (Ringkas), Melayu dan Tamil",
+                    "➕ Pautan E-mel pada skrin Perihal membuka aplikasi mel anda dengan nama aplikasi ini sebagai subjek",
+                    "🛠️ Ikon keputusan beranimasi dengan simbol tersendiri bagi setiap keputusan, jadi keputusan yang tidak dapat ditentukan tidak lagi kelihatan seperti “tidak” yang muktamad",
+                    "🛠️ Kad “Sokong pembangunan” muncul selepas lima semakan root, tanpa mengira keputusannya (binaan Google Play)",
+                    "🛠️ Kini memerlukan Android 7.0 atau lebih baharu",
+                    "🔨 Peranti yang sudah memberikan akses root kepada aplikasi ini dilaporkan sebagai di-root pada semakan pertama, bukannya “Root tersedia tetapi aplikasi ini belum diberikan akses”",
+                    "🔨 Peranti yang di-root dengan KernelSU atau APatch tidak lagi dilaporkan sebagai “melalui Magisk”",
+                    "🔨 Kad kemas kini tidak lagi tersekat pada “Memuat turun kemas kini” (binaan Google Play)",
+                    "🔨 “Minta akses root” meminta sekali lagi selepas anda menolak atau mengabaikan gesaan superuser",
+                    "🔨 Membuka pautan pada peranti tanpa pelayar tidak lagi menutup aplikasi",
+                    "🔨 Pemilih bahasa boleh ditatal, dan dialog kekal terbuka apabila peranti diputar",
+                    "🔨 Memulihkan sandaran tidak lagi membawa bersama keputusan root terakhir daripada telefon lama",
+                    "🔨 Banyak pembetulan kecil pada tabung tip, reka letak kanan ke kiri, serta teks bahasa Arab dan Jerman",
+                ],
+                "2.5": [
+                    "➕ Skrin besar: Tetapan, Perihal dan Lesen dibuka sebagai dialog di atas skrin utama, dan ditutup dengan meleret kad ke bawah, mengetik di luar kad atau menggunakan butang Kembali",
+                    "➕ Nilai aplikasi tanpa meninggalkannya, serta pautan “Nilai aplikasi ini” pada skrin Perihal (binaan Google Play)",
+                    "➕ Kad pilihan “Sokong pembangunan” pada skrin utama selepas semakan root, yang membuka tabung tip dengan satu ketikan (binaan Google Play)",
+                    "🛠️ “Aplikasi Lain” pada skrin Perihal dikemas kini dari web dan menunjukkan perihalan serta sorotan semasa setiap aplikasi dalam bahasa anda",
+                    "🛠️ Skrin Lesen menyenaraikan setiap pustaka yang disertakan, dikumpulkan mengikut lesen, masing-masing dengan teks penuh dan pautan ke projeknya",
+                    "🛠️ Permulaan sejuk yang lebih pantas dan tatalan pertama yang lebih lancar",
+                    "🔨 Versi Magisk pada kad keputusan kembali dipaparkan sebagai nombor versi, bukannya “v27.0:MAGISK:R”",
+                    "🔨 Menghidupkan semula data penggunaan tanpa nama dalam Tetapan berkuat kuasa serta-merta, dan bar kemajuan kemas kini dalam aplikasi terisi dengan lancar",
+                ],
+                "2.4": [
+                    "➕ Maklum balas haptik yang halus di seluruh aplikasi: ketikan, suis dan pilihan memberikan getaran ringan",
+                    "➕ Semak status root peranti ini daripada pembantu dan aplikasi lain, tanpa membuka aplikasi ini (Android 16+)",
+                    "➕ Pilihan Tema baharu dalam Tetapan: cerah, gelap atau ikut sistem",
+                    "🛠️ Tetapan direka bentuk semula, dengan tabung tip dialihkan ke bahagian atas",
+                    "🔨 Mengesan lebih banyak pengurus root (Kitsune Mask, SukiSU, KernelSU Next, SuperSU dan banyak lagi), masing-masing ditunjukkan dengan namanya",
+                    "🔨 Pembetulan kebolehcapaian dan navigasi kembali",
+                ],
+                "2.3": [
+                    "➕ Tabung tip dalam Tetapan untuk menyokong pembangunan dengan tip pilihan, dan anda boleh memberi tip lagi pada bila-bila masa",
+                    "➕ Pemilih bahasa dalam aplikasi di Tetapan: tukar bahasa tanpa meninggalkan aplikasi (Android 13+)",
+                    "🛠️ Aplikasi dimulakan dengan lebih pantas, terutamanya pada peranti yang lebih perlahan",
+                    "🛠️ Animasi leret kembali kini mengikut tepi skrin tempat anda mula meleret",
+                    "🔨 Skrin semasa dikekalkan apabila aplikasi dicipta semula (contohnya selepas memutar peranti atau menukar bahasa)",
+                    "🔨 Ranap semasa permulaan pada Android 7.x dan lebih lama dibetulkan",
+                ],
+                "2.2": [
+                    "➕ Maklum balas haptik untuk semakan root, dengan suis baharu dalam Tetapan",
+                    "➕ Kini tersedia dalam bahasa Rusia dan Sepanyol",
+                    "➕ Pautan E-mel, Mastodon dan Bluesky pada skrin Perihal",
+                    "🛠️ Tetapan aplikasi kini disertakan dalam sandaran automatik Android, jadi tetapan itu dipulihkan apabila anda memasang semula",
+                    "🛠️ Pautan hubungan pada skrin Perihal dan ikon menu limpahan diperbaharui",
+                    "🔨 Mesej toast dan label kebolehcapaian yang belum diterjemahkan dalam bahasa Jerman dan Arab dibetulkan",
+                ],
+                "2.1": [
+                    "➕ Pengesanan penyedia root: Magisk (dengan versi), KernelSU atau APatch",
+                    "➕ Butang “Minta akses root” apabila penyedia root ada tetapi akses belum diberikan",
+                    "➕ Sokongan untuk Android 17",
+                    "🛠️ Status baharu “Belum diberikan” apabila penyedia root dikesan tetapi akses belum diberikan",
+                    "🔨 Peranti di-root yang dilaporkan sebagai tidak di-root pada semakan pertama dibetulkan",
+                ],
+                "2.0": [
+                    "➕ Ditulis semula sepenuhnya dengan Jetpack Compose, Material 3 dan warna dinamik",
+                    "➕ Analitik TelemetryDeck dengan suis untuk menarik diri dalam tetapan",
+                    "➕ Aliran kemas kini dalam aplikasi pada binaan Google Play",
+                    "🛠️ Dibahagikan kepada versi Google Play dan FOSS",
+                    "🛠️ Versi minimum dinaikkan kepada Android 6.0",
+                ],
+                "1.13": [
+                    "➕ Sokongan Android 16",
+                ],
+                "1.11": [
+                    "➕ Sokongan Android 15",
+                    "🛠️ Kemas kini kebergantungan",
+                    "🛠️ Sokongan untuk Android 4.4 ditamatkan",
+                ],
+                "1.10": [
+                    "🛠️ Kemas kini kebergantungan",
+                ],
+                "1.9": [
+                    "➕ Sokongan untuk Android 14",
+                ],
+                "1.7": [
+                    "➕ Sokongan untuk Android 12",
+                    "✨ Aplikasi direka bentuk semula sepenuhnya",
+                ],
+                "1.6": [
+                    "➕ Sokongan untuk Android 10 dan 11",
+                ],
+                "1.5": [
+                    "➕ Sokongan untuk Android 9.0 Pie",
+                    "➕ Antara muka baharu",
+                    "➕ Ikon adaptif ditambah",
+                    "✨ Iklan dibuang",
+                ],
+                "1.2.2": [
+                    "➕ Sokongan untuk Android 8.0 Oreo",
+                ],
+                "1.2.1": [
+                    "🛠️ Nama versi untuk Android O Beta dibetulkan",
+                ],
+                "1.2": [
+                    "➕ Sokongan untuk Android 7.1 Nougat",
+                    "🛠️ Senarai nama versi Android dikemas kini",
+                    "🛠️ Senarai model peranti dan pengeluar dikemas kini, jumlahnya MELEBIHI 9000",
+                    "✨ Perubahan kecil pada reka letak",
+                ],
+                "1.1": [
+                    "➕ Sokongan untuk Android 4.1 Jelly Bean dan lebih baharu ditambah",
+                    "✨ Aplikasi direka bentuk semula",
+                ],
+                "1.0": [
+                    "➕ Basic Root Checker tersedia dalam 3 bahasa: Inggeris, Jerman dan Arab",
+                ],
+            },
+        },
+        ta: {
+            description:
+                "உங்கள் சாதனம் ரூட் செய்யப்பட்டுள்ளதா? உடனே அறியுங்கள்!",
+            highlights: [
+                "பெரிய திரைகள்: அமைப்புகள், பற்றி, உரிமங்கள் ஆகியவை ஸ்வைப் செய்து மூடக்கூடிய உரையாடலாகத் திறக்கும்",
+                "“பற்றி” திரையில் உள்ள “மற்ற ஆப்ஸ்” பட்டியல் இணையத்திலிருந்து உங்கள் மொழியில் புதுப்பிக்கப்படும்",
+            ],
+            changelog: {
+                "2.6": [
+                    "➕ புதிய மொழிகள்: டச்சு, சீனம் (எளிதாக்கப்பட்டது), மலாய் மற்றும் தமிழ்",
+                    "➕ “பற்றி” திரையில் உள்ள “மின்னஞ்சல்” இணைப்பு, ஆப்ஸின் பெயரைத் தலைப்பாகக் கொண்டு உங்கள் மின்னஞ்சல் ஆப்ஸைத் திறக்கும்",
+                    "🛠️ அனிமேஷன் முடிவு ஐகான், ஒவ்வொரு முடிவுக்கும் தனிச் சின்னத்துடன். எனவே தீர்மானிக்க முடியாத முடிவு இனி உறுதியான “இல்லை” போலத் தோன்றாது",
+                    "🛠️ எந்த முடிவு வந்தாலும், ஐந்து ரூட் சரிபார்ப்புகளுக்குப் பிறகு “மேம்பாட்டை ஆதரி” அட்டை தோன்றும் (Google Play பதிப்புகள்)",
+                    "🛠️ இப்போது Android 7.0 அல்லது அதற்குப் புதிய பதிப்பு தேவை",
+                    "🔨 ஆப்ஸுக்கு ஏற்கெனவே ரூட் அணுகல் வழங்கிய சாதனம், “ரூட் உள்ளது, ஆனால் இந்த ஆப்ஸுக்கு அணுகல் வழங்கப்படவில்லை” என்பதற்குப் பதிலாக, முதல் சரிபார்ப்பிலேயே ரூட் செய்யப்பட்டதாகக் காட்டப்படும்",
+                    "🔨 KernelSU அல்லது APatch மூலம் ரூட் செய்யப்பட்ட சாதனங்கள் இனி “Magisk வழியாக” எனக் காட்டப்படாது",
+                    "🔨 புதுப்பிப்பு அட்டை இனி “பதிவிறக்கப்படுகிறது” நிலையில் சிக்காது (Google Play பதிப்புகள்)",
+                    "🔨 சூப்பர்யூசர் கோரிக்கையை நீங்கள் நிராகரித்தாலோ புறக்கணித்தாலோ, “ரூட் அணுகலைக் கோரு” மீண்டும் கேட்கும்",
+                    "🔨 உலாவி இல்லாத சாதனத்தில் இணைப்பைத் திறந்தால் ஆப்ஸ் இனி மூடாது",
+                    "🔨 மொழித் தேர்வியை ஸ்க்ரோல் செய்யலாம், சாதனத்தைச் சுழற்றும்போது உரையாடல்கள் திறந்தே இருக்கும்",
+                    "🔨 காப்புப்பிரதியை மீட்டெடுக்கும்போது பழைய ஃபோனின் கடைசி ரூட் முடிவு இனி உடன் வராது",
+                    "🔨 டிப் பகுதி, வலமிருந்து இடமான தளவமைப்புகள், அரபு மற்றும் ஜெர்மன் உரைகள் ஆகியவற்றில் பல சிறிய திருத்தங்கள்",
+                ],
+                "2.5": [
+                    "➕ பெரிய திரைகள்: அமைப்புகள், பற்றி, உரிமங்கள் ஆகியவை முதன்மைத் திரையின் மேல் உரையாடலாகத் திறக்கும். அட்டையைக் கீழே ஸ்வைப் செய்து, வெளியே தட்டி, அல்லது பின்செல்லும் பொத்தானால் அதை மூடலாம்",
+                    "➕ ஆப்ஸை விட்டு வெளியேறாமலேயே அதை மதிப்பிடலாம், மேலும் “பற்றி” திரையில் “இந்த ஆப்ஸை மதிப்பிடு” இணைப்பு உள்ளது (Google Play பதிப்புகள்)",
+                    "➕ ரூட் சரிபார்ப்புக்குப் பிறகு முதன்மைத் திரையில் விருப்பத்தேர்வான “மேம்பாட்டை ஆதரி” அட்டை, ஒரே தட்டலில் டிப் பகுதியைத் திறக்கும் (Google Play பதிப்புகள்)",
+                    "🛠️ “பற்றி” திரையில் உள்ள “மற்ற ஆப்ஸ்” இணையத்திலிருந்து புதுப்பிக்கப்பட்டு, ஒவ்வொரு ஆப்ஸின் தற்போதைய விளக்கத்தையும் சிறப்பம்சங்களையும் உங்கள் மொழியில் காட்டும்",
+                    "🛠️ “உரிமங்கள்” திரை, ஆப்ஸில் உள்ள எல்லா லைப்ரரிகளையும் உரிமம் வாரியாகப் பட்டியலிடும். ஒவ்வொன்றுக்கும் முழு உரிம உரையும் திட்டத்திற்கான இணைப்பும் உண்டு",
+                    "🛠️ ஆப்ஸ் வேகமாகத் தொடங்கும், முதல் ஸ்க்ரோல் மென்மையாக இருக்கும்",
+                    "🔨 முடிவு அட்டையில் Magisk பதிப்பு, “v27.0:MAGISK:R” என்பதற்குப் பதிலாக மீண்டும் சரியான பதிப்பு எண்ணாகத் தெரியும்",
+                    "🔨 அமைப்புகளில் அநாமதேய பயன்பாட்டுத் தரவை மீண்டும் இயக்கினால் உடனடியாக நடைமுறைக்கு வரும், ஆப்ஸுக்குள் புதுப்பிக்கும்போது முன்னேற்றப் பட்டி சீராக நிரம்பும்",
+                ],
+                "2.4": [
+                    "➕ ஆப்ஸ் முழுவதும் மென்மையான அதிர்வு பின்னூட்டம்: தட்டல்கள், சுவிட்சுகள், தேர்வுகள் ஆகியவற்றில் லேசான அதிர்வை உணரலாம்",
+                    "➕ ஆப்ஸைத் திறக்காமலேயே, அசிஸ்டண்ட்களிலிருந்தும் பிற ஆப்ஸிலிருந்தும் இந்தச் சாதனத்தின் ரூட் நிலையைச் சரிபார்க்கலாம் (Android 16+)",
+                    "➕ அமைப்புகளில் புதிய “தீம்” விருப்பம்: வெளிர், அடர் அல்லது சிஸ்டம்",
+                    "🛠️ மறுவடிவமைக்கப்பட்ட அமைப்புகள் திரை, டிப் பகுதி இப்போது மேலே உள்ளது",
+                    "🔨 மேலும் பல ரூட் மேலாளர்கள் கண்டறியப்படும் (Kitsune Mask, SukiSU, KernelSU Next, SuperSU மற்றும் பல), ஒவ்வொன்றும் அதன் பெயருடன் காட்டப்படும்",
+                    "🔨 அணுகல்தன்மை மற்றும் பின்செல்லும் வழிசெலுத்தலில் திருத்தங்கள்",
+                ],
+                "2.3": [
+                    "➕ விருப்பப்பட்டால் டிப் கொடுத்து மேம்பாட்டை ஆதரிக்க அமைப்புகளில் டிப் பகுதி. எப்போது வேண்டுமானாலும் மீண்டும் டிப் கொடுக்கலாம்",
+                    "➕ அமைப்புகளில் மொழித் தேர்வி: ஆப்ஸை விட்டு வெளியேறாமலேயே மொழியை மாற்றலாம் (Android 13+)",
+                    "🛠️ ஆப்ஸ் வேகமாகத் தொடங்கும், குறிப்பாக வேகம் குறைந்த சாதனங்களில்",
+                    "🛠️ பின்செல்லும் ஸ்வைப் அனிமேஷன் இப்போது நீங்கள் ஸ்வைப் செய்யும் ஓரத்தைப் பின்பற்றும்",
+                    "🔨 ஆப்ஸ் மீண்டும் உருவாக்கப்படும்போது (எ.கா. திரையைச் சுழற்றிய பின் அல்லது மொழியை மாற்றிய பின்) தற்போதைய திரை அப்படியே இருக்கும்",
+                    "🔨 Android 7.x மற்றும் அதற்கு முந்தைய பதிப்புகளில் ஆப்ஸ் தொடங்கும்போது ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது",
+                ],
+                "2.2": [
+                    "➕ ரூட் சரிபார்ப்புக்கு அதிர்வு பின்னூட்டம், அமைப்புகளில் அதற்கான புதிய சுவிட்சுடன்",
+                    "➕ இப்போது ரஷ்யன் மற்றும் ஸ்பானிஷ் மொழிகளிலும் கிடைக்கிறது",
+                    "➕ “பற்றி” திரையில் மின்னஞ்சல், Mastodon, Bluesky இணைப்புகள்",
+                    "🛠️ ஆப்ஸின் அமைப்புகள் இப்போது Android-இன் தானியங்கு காப்புப்பிரதியில் சேர்க்கப்படும், எனவே மீண்டும் நிறுவும்போது அவை மீட்டெடுக்கப்படும்",
+                    "🛠️ “பற்றி” திரையின் தொடர்பு இணைப்புகளும் கூடுதல் விருப்பங்கள் மெனுவின் ஐகான்களும் புதுப்பிக்கப்பட்டன",
+                    "🔨 ஜெர்மன் மற்றும் அரபு மொழிகளில் மொழிபெயர்க்கப்படாமல் இருந்த டோஸ்ட் செய்திகளும் அணுகல்தன்மை லேபிள்களும் சரிசெய்யப்பட்டன",
+                ],
+                "2.1": [
+                    "➕ ரூட் வழங்குநரைக் கண்டறிதல்: Magisk (பதிப்புடன்), KernelSU அல்லது APatch",
+                    "➕ ரூட் வழங்குநர் இருந்தும் அணுகல் இன்னும் வழங்கப்படாதபோது “ரூட் அணுகலைக் கோரு” பொத்தான்",
+                    "➕ Android 17 ஆதரவு",
+                    "🛠️ ரூட் வழங்குநர் கண்டறியப்பட்டும் அணுகல் இன்னும் வழங்கப்படாதபோது புதிய “வழங்கப்படவில்லை” நிலை",
+                    "🔨 ரூட் செய்யப்பட்ட சாதனங்கள் முதல் சரிபார்ப்பில் ரூட் செய்யப்படாதவை எனக் காட்டப்பட்ட சிக்கல் சரிசெய்யப்பட்டது",
+                ],
+                "2.0": [
+                    "➕ Jetpack Compose, Material 3 மற்றும் டைனமிக் வண்ணங்களுடன் முழுமையாக மீண்டும் எழுதப்பட்டது",
+                    "➕ TelemetryDeck பகுப்பாய்வு, அமைப்புகளில் அதை முடக்குவதற்கான சுவிட்சுடன்",
+                    "➕ Google Play பதிப்பில் ஆப்ஸுக்குள்ளேயே புதுப்பிக்கும் வசதி",
+                    "🛠️ Google Play மற்றும் FOSS என இரு பதிப்புகளாகப் பிரிக்கப்பட்டது",
+                    "🛠️ குறைந்தபட்சப் பதிப்பு Android 6.0 ஆக உயர்த்தப்பட்டது",
+                ],
+                "1.13": [
+                    "➕ Android 16 ஆதரவு",
+                ],
+                "1.11": [
+                    "➕ Android 15 ஆதரவு",
+                    "🛠️ சார்பு லைப்ரரிகள் புதுப்பிக்கப்பட்டன",
+                    "🛠️ Android 4.4-க்கான ஆதரவு நிறுத்தப்பட்டது",
+                ],
+                "1.10": [
+                    "🛠️ சார்பு லைப்ரரிகள் புதுப்பிக்கப்பட்டன",
+                ],
+                "1.9": [
+                    "➕ Android 14 ஆதரவு",
+                ],
+                "1.7": [
+                    "➕ Android 12 ஆதரவு",
+                    "✨ ஆப்ஸ் முழுமையாக மறுவடிவமைக்கப்பட்டது",
+                ],
+                "1.6": [
+                    "➕ Android 10 மற்றும் 11 ஆதரவு",
+                ],
+                "1.5": [
+                    "➕ Android 9.0 Pie ஆதரவு",
+                    "➕ புதிய இடைமுகம்",
+                    "➕ அடாப்டிவ் ஐகான் சேர்க்கப்பட்டது",
+                    "✨ விளம்பரங்கள் அகற்றப்பட்டன",
+                ],
+                "1.2.2": [
+                    "➕ Android 8.0 Oreo ஆதரவு",
+                ],
+                "1.2.1": [
+                    "🛠️ Android O Beta-க்கான பதிப்புப் பெயர் சரிசெய்யப்பட்டது",
+                ],
+                "1.2": [
+                    "➕ Android 7.1 Nougat ஆதரவு",
+                    "🛠️ Android பதிப்புப் பெயர்களின் பட்டியல் புதுப்பிக்கப்பட்டது",
+                    "🛠️ சாதன மாடல்கள் மற்றும் தயாரிப்பாளர்களின் பட்டியல் புதுப்பிக்கப்பட்டது, எண்ணிக்கை 9000-ஐயும் தாண்டிவிட்டது",
+                    "✨ தளவமைப்பில் சிறிய மாற்றங்கள்",
+                ],
+                "1.1": [
+                    "➕ Android 4.1 Jelly Bean மற்றும் அதற்குப் புதிய பதிப்புகளுக்கான ஆதரவு சேர்க்கப்பட்டது",
+                    "✨ ஆப்ஸ் மறுவடிவமைக்கப்பட்டது",
+                ],
+                "1.0": [
+                    "➕ Basic Root Checker 3 மொழிகளில் கிடைக்கிறது: ஆங்கிலம், ஜெர்மன் மற்றும் அரபு",
+                ],
+            },
+        },
     },
 
     billboard: {
@@ -498,6 +987,30 @@ module.exports = {
                 "**Von Grund auf neu aufgebaut, rund um Ebenen:** Stapele Text-, Farb- und Effekt-Ebenen und kombiniere, sortiere und benenne sie frei, alles im frischen violetten Look",
             ],
             changelog: {
+                "3.3.0": [
+                    "➕ Vertikaler Text: Schreibe eine Textebene von oben nach unten, so wie Japanisch auf einem Schild steht. Ziffern stehen aufrecht, lateinische Buchstaben liegen auf der Seite. Kostenlos, im einfachen und im erweiterten Editor.",
+                    "➕ Unterstützung für Tastatur und Maus, mit Tastenkürzeln für Vollbild, Neu, Teilen, Kopieren und mehr. Meta+/ zeigt sie alle.",
+                    "➕ Eine Kachel in den Schnelleinstellungen zeigt dein letztes Billboard mit einem Tippen.",
+                    "➕ Deine Sammlung auf dem Startbildschirm: Halte das App-Symbol gedrückt, um die ersten vier Billboards zu sehen, oder gib einem Billboard mit „Zum Startbildschirm hinzufügen“ ein eigenes Symbol.",
+                    "➕ Ab Android 12 kann die Gerätesuche die Billboards deiner Sammlung über ihren Text finden, sofern dein Launcher das unterstützt.",
+                    "➕ Teile oder markiere Text in einer anderen App und wähle „Als Billboard zeigen“, um den Bildschirm damit zu füllen.",
+                    "➕ Tasker, MacroDroid oder ein NFC-Tag können über einen billboard://show-Link ein Billboard anzeigen.",
+                    "➕ „Bild kopieren“ beim Teilen legt ein Billboard als Bild in die Zwischenablage.",
+                    "➕ Gib eine Farbe als Hex-Code ein, mit oder ohne Deckkraft.",
+                    "➕ Eine Uhr im Bildschirmschoner: oben, unten oder aus. Sie wird zusammen mit dem Billboard abgedunkelt.",
+                    "➕ Neue Sprachen: Niederländisch, Chinesisch (vereinfacht), Malaiisch und Tamil.",
+                    "🛠️ Die Einstellungen jeder Ebene öffnen sich in einem eigenen Blatt, damit das Billboard beim Anpassen sichtbar bleibt.",
+                    "🛠️ Drehregler ersetzen die meisten Schieberegler im Ebenen-Editor, und jeder zeigt, was er verändert.",
+                    "🛠️ Auf dem Telefon öffnest du das Vollbild, indem du auf die Vorschau tippst oder sie nach unten ziehst.",
+                    "🛠️ Die Einstellungen nennen deinen „Alles inklusive“-Tarif, und die Kaufseite bietet keine Tarife mehr an, die du schon hast.",
+                    "🔨 Ein geteiltes Bild hält den Text von der Kamera frei, genau wie Editor und Vollbild.",
+                    "🔨 Text im Bildschirmschoner läuft nicht mehr über den Rand hinaus.",
+                    "🔨 Die App bleibt nach einem Billboard im Querformat nicht mehr im Querformat hängen.",
+                    "🔨 „Im Editor öffnen“ auf einer Karte unter „Zuletzt“ übernimmt auch den Text des Billboards.",
+                    "🔨 Die Tastatur verdeckt nicht mehr das Feld, in das du gerade schreibst.",
+                    "🔨 Lange Beschriftungen und große Schrift quetschen das Layout nicht mehr zusammen.",
+                    "🔨 Viele kleinere Korrekturen beim Öffnen und Schließen des Vollbilds, im geteilten Bildschirm und an den Farbreglern.",
+                ],
                 "3.2.0": [
                     "➕ Alles inklusive: alle Freischaltungen in einem Abo, auch alle, die später dazukommen. Wöchentlich, monatlich, vierteljährlich oder jährlich, beim ersten Mal 3 Tage gratis, oder als Wochen- oder Monatspass, der sich nie verlängert. Die Einzelkäufe bleiben im Angebot, und was du so gekauft hast, bleibt dir.",
                     "➕ Volle Helligkeit, solange ein Billboard angezeigt wird, damit es auch draußen lesbar bleibt. Der Schalter „Volle Helligkeit“ in den Einstellungen schaltet das ab. Deine Systemhelligkeit wird nie verändert.",
@@ -578,7 +1091,7 @@ module.exports = {
                 ],
                 "1.2.5": [
                     "🔨 Behoben, dass mehr Text eingegeben werden konnte, als das Eingabefeld breit ist.",
-                    "➖ Behelfslösung zur korrekten Emoji-Darstellung entfernt, da sie Sonderfälle bewältigen konnte.",
+                    "➖ Behelfslösung zur korrekten Emoji-Darstellung entfernt, da sie Sonderfälle nicht bewältigen konnte.",
                 ],
                 "1.2.2": [
                     "🔨 Behoben, dass die Zifferntastatur keine Dezimal- oder Vorzeichenzahlen zuließ",
@@ -599,6 +1112,30 @@ module.exports = {
                 "**أُعيد بناء التطبيق من الصفر حول فكرة الطبقات:** كدّس طبقات النص واللون والتأثيرات، وادمجها ورتّبها وأعد تسميتها بحرية، بمظهر أرجواني منعش",
             ],
             changelog: {
+                "3.3.0": [
+                    "➕ نص عمودي: اكتب طبقة نص من الأعلى إلى الأسفل، كما تُكتب اليابانية على اللافتات. تبقى الأرقام قائمة وتستلقي الحروف اللاتينية على جانبها. مجاناً، في المحرّر الأساسي والمتقدم.",
+                    "➕ دعم لوحة المفاتيح والماوس، مع اختصارات لملء الشاشة ولوحة جديدة والمشاركة والنسخ وغيرها. اضغط Meta+/ لعرضها كلها.",
+                    "➕ مربع في الإعدادات السريعة يعرض آخر لوحة لك بنقرة واحدة.",
+                    "➕ مجموعتك على الشاشة الرئيسية: اضغط مطولاً على أيقونة التطبيق لرؤية أول أربع لوحات، أو امنح أي لوحة أيقونة خاصة بها عبر «إضافة إلى الشاشة الرئيسية».",
+                    "➕ على Android 12 والإصدارات الأحدث، يمكن للبحث في جهازك العثور على لوحات مجموعتك من خلال نصها، إذا كان مشغّل التطبيقات لديك يدعم ذلك.",
+                    "➕ شارك نصاً أو حدّده في تطبيق آخر واختر «عرض كلوحة» ليملأ الشاشة.",
+                    "➕ يمكن لتطبيق Tasker أو MacroDroid أو لبطاقة NFC عرض لوحة عبر رابط billboard://show.",
+                    "➕ خيار «نسخ الصورة» عند المشاركة يضع اللوحة في الحافظة كصورة.",
+                    "➕ اكتب اللون كرمز Hex، مع الشفافية أو بدونها.",
+                    "➕ ساعة على شاشة التوقف، في الأعلى أو في الأسفل أو متوقفة. وتُعتَّم مع اللوحة.",
+                    "➕ لغات جديدة: الهولندية والصينية المبسطة والملايوية والتاميلية.",
+                    "🛠️ تُفتح إعدادات كل طبقة في لوحة خاصة بها، فتبقى لوحتك ظاهرة أثناء تعديلها.",
+                    "🛠️ مقابض دائرية تحل محل معظم أشرطة التمرير في محرّر الطبقات، وكل منها يُظهر ما يغيّره.",
+                    "🛠️ على الهاتف، انقر على المعاينة أو اسحبها إلى الأسفل لعرض ملء الشاشة.",
+                    "🛠️ تذكر الإعدادات خطة «الوصول الكامل» لديك، ولم تعد شاشة الشراء تعرض خططاً تملكها بالفعل.",
+                    "🔨 الصورة المشاركة تُبقي النص بعيداً عن الكاميرا، كما في المحرّر وملء الشاشة.",
+                    "🔨 لم يعد النص على شاشة التوقف يتجاوز حدود الشاشة.",
+                    "🔨 لم يعد التطبيق يبقى في الوضع الأفقي بعد عرض لوحة أفقية.",
+                    "🔨 خيار «فتح في المحرّر» على بطاقة في «الأخيرة» ينقل نص اللوحة أيضاً.",
+                    "🔨 لم تعد لوحة المفاتيح تُخفي الحقل الذي تكتب فيه.",
+                    "🔨 لم تعد التسميات الطويلة والنص الكبير تضغط التخطيط.",
+                    "🔨 إصلاحات أصغر كثيرة في فتح ملء الشاشة وإغلاقه، وتقسيم الشاشة، وعناصر التحكم بالألوان.",
+                ],
                 "3.2.0": [
                     "➕ الوصول الكامل: كل الميزات المدفوعة في اشتراك واحد، بما فيها كل ما يُضاف لاحقاً. اشترك أسبوعياً أو شهرياً أو كل ثلاثة أشهر أو سنوياً، مع 3 أيام مجاناً في المرة الأولى، أو اشترِ تذكرة أسبوع أو شهر تنتهي من تلقاء نفسها ولا تتجدد أبداً. الشراء لمرة واحدة ما زال متاحاً، وما اشتريته بهذه الطريقة يبقى لك.",
                     "➕ سطوع كامل أثناء عرض اللوحة، لتبقى مقروءة حتى في الخارج. مفتاح «سطوع كامل» في الإعدادات يوقفه. لا يتغير إعداد السطوع في نظامك أبداً.",
@@ -679,7 +1216,7 @@ module.exports = {
                 ],
                 "1.2.5": [
                     "🔨 إصلاح إمكانية إدخال نص أطول من عرض حقل الإدخال.",
-                    "➖ إزالة الحل البديل لعرض الإيموجي بشكل صحيح، لأنه كان قادراً على التعامل مع الحالات الخاصة.",
+                    "➖ إزالة الحل البديل لعرض الإيموجي بشكل صحيح، لأنه لم يكن قادراً على التعامل مع الحالات الخاصة.",
                 ],
                 "1.2.2": [
                     "🔨 إصلاح عدم سماح لوحة الأرقام بإدخال الكسور أو الأرقام ذات الإشارة",
@@ -700,6 +1237,30 @@ module.exports = {
                 "**Reconstruida desde cero en torno a las capas:** apila capas de texto, color y efectos, y combínalas, reordénalas y renómbralas libremente, todo con un renovado look violeta",
             ],
             changelog: {
+                "3.3.0": [
+                    "➕ Texto vertical: escribe una capa de texto de arriba abajo, como se escribe el japonés en un letrero. Los dígitos quedan derechos y las letras latinas, tumbadas. Gratis, en los editores básico y avanzado.",
+                    "➕ Compatible con teclado y ratón, con atajos para pantalla completa, nuevo, compartir, copiar y más. Pulsa Meta+/ para verlos todos.",
+                    "➕ Un botón en los ajustes rápidos muestra tu billboard más reciente con un toque.",
+                    "➕ Tu Colección en la pantalla de inicio: mantén pulsado el icono de la app para ver los cuatro primeros billboards, o dale a cualquiera su propio icono con «Añadir a la pantalla de inicio».",
+                    "➕ En Android 12 y posteriores, la búsqueda del dispositivo puede encontrar los billboards de tu Colección por su texto, si tu launcher lo permite.",
+                    "➕ Comparte o selecciona texto en otra app y elige «Mostrar como billboard» para llenar la pantalla con él.",
+                    "➕ Tasker, MacroDroid o una etiqueta NFC pueden mostrar un billboard mediante un enlace billboard://show.",
+                    "➕ «Copiar imagen», al compartir, pone un billboard en el portapapeles como imagen.",
+                    "➕ Escribe un color como código hexadecimal, con o sin opacidad.",
+                    "➕ Un reloj en el salvapantallas: arriba, abajo o desactivado. Se atenúa junto con el billboard.",
+                    "➕ Nuevos idiomas: neerlandés, chino (simplificado), malayo y tamil.",
+                    "🛠️ Los ajustes de cada capa se abren en su propia hoja, así el billboard sigue a la vista mientras lo ajustas.",
+                    "🛠️ Los diales sustituyen a la mayoría de los deslizadores del editor de capas, y cada uno dibuja lo que cambia.",
+                    "🛠️ En el teléfono, toca la vista previa o tira de ella hacia abajo para verla a pantalla completa.",
+                    "🛠️ Ajustes indica tu plan de Acceso total, y la pantalla de compra ya no ofrece planes que ya tienes.",
+                    "🔨 Una imagen compartida deja libre la cámara, igual que el editor y la pantalla completa.",
+                    "🔨 El texto del salvapantallas ya no se sale de la pantalla.",
+                    "🔨 La app ya no se queda en horizontal después de un billboard horizontal.",
+                    "🔨 «Abrir en el editor» en una tarjeta de Recientes también trae el texto del billboard.",
+                    "🔨 El teclado ya no tapa el campo en el que escribes.",
+                    "🔨 Las etiquetas largas y el texto grande ya no comprimen el diseño.",
+                    "🔨 Muchas correcciones menores al abrir y cerrar la pantalla completa, en la pantalla dividida y en los controles de color.",
+                ],
                 "3.2.0": [
                     "➕ Acceso total: todo desbloqueado en una suscripción, incluido todo lo que llegue después. Suscríbete por semana, mes, trimestre o año, con 3 días gratis la primera vez, o compra un pase de una semana o un mes que simplemente caduca y nunca se renueva. Las compras únicas siguen a la venta, y lo que compres así sigue siendo tuyo.",
                     "➕ Brillo máximo mientras se muestra un billboard, para que se lea incluso al aire libre. El interruptor «Brillo máximo» en Ajustes lo desactiva. Tu ajuste de brillo del sistema nunca cambia.",
@@ -780,7 +1341,7 @@ module.exports = {
                 ],
                 "1.2.5": [
                     "🔨 Se corrigió poder introducir más texto del que cabe en el ancho del campo.",
-                    "➖ Se eliminó el truco para mostrar emojis correctamente, porque podía manejar los casos límite.",
+                    "➖ Se eliminó el truco para mostrar emojis correctamente, porque no podía manejar los casos límite.",
                 ],
                 "1.2.2": [
                     "🔨 Se corrigió que el teclado numérico no permitiera decimales ni números con signo",
@@ -801,6 +1362,30 @@ module.exports = {
                 "**Полностью пересобрано вокруг слоёв:** складывайте слои текста, цвета и эффектов, свободно комбинируйте, переставляйте и переименовывайте их, всё в обновлённом фиолетовом стиле",
             ],
             changelog: {
+                "3.3.0": [
+                    "➕ Вертикальный текст: пишите текстовый слой сверху вниз, как японский на вывеске. Цифры стоят прямо, а латинские буквы лежат на боку. Бесплатно, в базовом и расширенном редакторах.",
+                    "➕ Поддержка клавиатуры и мыши, с горячими клавишами для полного экрана, нового билборда, отправки, копирования и другого. Нажмите Meta+/, чтобы увидеть их все.",
+                    "➕ Плитка быстрых настроек показывает последний билборд одним касанием.",
+                    "➕ «Коллекция» на главном экране: удерживайте значок приложения, чтобы увидеть первые четыре билборда, или дайте любому билборду свой значок через «Добавить на главный экран».",
+                    "➕ На Android 12 и новее поиск по устройству может находить билборды из «Коллекции» по их тексту, если ваш лаунчер это поддерживает.",
+                    "➕ Отправьте или выделите текст в другом приложении и выберите «Показать как билборд», чтобы заполнить им экран.",
+                    "➕ Tasker, MacroDroid или NFC-метка могут показать билборд по ссылке billboard://show.",
+                    "➕ «Копировать изображение» в меню отправки помещает билборд в буфер обмена как картинку.",
+                    "➕ Вводите цвет HEX-кодом, с непрозрачностью или без неё.",
+                    "➕ Часы на заставке: сверху, снизу или выключены. Они затемняются вместе с билбордом.",
+                    "➕ Новые языки: нидерландский, китайский (упрощённый), малайский и тамильский.",
+                    "🛠️ Настройки каждого слоя открываются в отдельной панели, и билборд остаётся на виду, пока вы его меняете.",
+                    "🛠️ Круглые регуляторы заменяют большинство ползунков в редакторе слоёв, и каждый показывает, что он меняет.",
+                    "🛠️ На телефоне коснитесь предпросмотра или потяните его вниз, чтобы открыть полный экран.",
+                    "🛠️ В настройках указан ваш план «Полный доступ», а экран покупки больше не предлагает планы, которые у вас уже есть.",
+                    "🔨 На отправленной картинке текст не заходит под камеру, как в редакторе и на полном экране.",
+                    "🔨 Текст на заставке больше не выходит за край экрана.",
+                    "🔨 Приложение больше не остаётся в альбомной ориентации после альбомного билборда.",
+                    "🔨 «Открыть в редакторе» на карточке в «Недавних» переносит и текст билборда.",
+                    "🔨 Клавиатура больше не закрывает поле, в котором вы печатаете.",
+                    "🔨 Длинные подписи и крупный текст больше не сжимают макет.",
+                    "🔨 Множество мелких исправлений в открытии и закрытии полного экрана, разделённом экране и настройке цвета.",
+                ],
                 "3.2.0": [
                     "➕ Полный доступ: все разблокировки в одной подписке, включая всё, что появится позже. Подписка на неделю, месяц, квартал или год, в первый раз 3 дня бесплатно, или пропуск на неделю или месяц, который просто заканчивается и никогда не продлевается. Разовые покупки остаются в продаже, и купленное так остаётся вашим.",
                     "➕ Полная яркость, пока показывается билборд, чтобы его было видно даже на улице. Переключатель «Полная яркость» в настройках отключает её. Системная яркость никогда не меняется.",
@@ -881,7 +1466,7 @@ module.exports = {
                 ],
                 "1.2.5": [
                     "🔨 Исправлен ввод текста длиннее ширины поля ввода.",
-                    "➖ Удалён обходной приём для корректного отображения эмодзи, поскольку он мог обрабатывать пограничные случаи.",
+                    "➖ Удалён обходной приём для корректного отображения эмодзи, поскольку он не мог обрабатывать пограничные случаи.",
                 ],
                 "1.2.2": [
                     "🔨 Исправлено: цифровая клавиатура не допускала дробные или знаковые числа",
@@ -891,6 +1476,522 @@ module.exports = {
                     "🔨 Исправлено отображение эмодзи, когда используется только один эмодзи",
                     "➕ Добавлены параметры типа клавиатуры",
                     "➕ Добавлено сохранение параметров ориентации и клавиатуры.",
+                ],
+            },
+        },
+        nl: {
+            description:
+                "Toon grote tekst op je scherm, precies passend en nooit afgesneden.",
+            highlights: [
+                "**Billboard kan je screensaver zijn:** kies een billboard uit je Collectie dat het scherm vult zodra het apparaat niet wordt gebruikt, 's nachts gedimd als je wilt. Gratis voor iedereen",
+                "**Van de grond af opnieuw opgebouwd rond lagen:** stapel tekst-, kleur- en effectlagen en combineer, herschik en hernoem ze naar wens, alles in een frisse violette stijl",
+            ],
+            changelog: {
+                "3.3.0": [
+                    "➕ Verticale tekst: schrijf een tekstlaag van boven naar beneden, zoals Japans op een uithangbord staat. Cijfers staan rechtop en Latijnse letters liggen op hun kant. Gratis, in de editors Basis en Geavanceerd.",
+                    "➕ Ondersteuning voor toetsenbord en muis, met sneltoetsen voor volledig scherm, nieuw, delen, kopiëren en meer. Druk op Meta+/ om ze allemaal te zien.",
+                    "➕ Een tegel voor Snelle instellingen toont je meest recente billboard met één tik.",
+                    "➕ Je Collectie op het startscherm: houd het app-pictogram ingedrukt voor de eerste vier billboards, of geef elk billboard een eigen pictogram met “Toevoegen aan startscherm”.",
+                    "➕ Op Android 12 en nieuwer kan de zoekfunctie van je apparaat de billboards in je Collectie vinden op hun tekst, als je launcher dat ondersteunt.",
+                    "➕ Deel of selecteer tekst in een andere app en kies “Tonen als billboard” om het scherm ermee te vullen.",
+                    "➕ Tasker, MacroDroid of een NFC-tag kan een billboard tonen via een billboard://show-link.",
+                    "➕ “Afbeelding kopiëren” in het deelvenster zet een billboard als afbeelding op het klembord.",
+                    "➕ Voer een kleur in als hexcode, met of zonder dekking.",
+                    "➕ Een klok op de screensaver: boven, onder of uit. De klok wordt met het billboard meegedimd.",
+                    "➕ Nieuwe talen: Nederlands, Chinees (vereenvoudigd), Maleis en Tamil.",
+                    "🛠️ De instellingen van elke laag openen in een eigen paneel, zodat het billboard in beeld blijft terwijl je het aanpast.",
+                    "🛠️ Draaiknoppen vervangen de meeste schuifregelaars in de laageditor, en elke knop laat zien wat hij verandert.",
+                    "🛠️ Tik op een telefoon op het voorbeeld of trek het omlaag voor volledig scherm.",
+                    "🛠️ Instellingen vermeldt welk Alles inbegrepen-abonnement je hebt, en het aankoopscherm biedt geen abonnementen meer aan die je al hebt.",
+                    "🔨 Een gedeelde afbeelding houdt de tekst vrij van de camera, net als de editor en het volledige scherm.",
+                    "🔨 Tekst op de screensaver loopt niet meer van het scherm af.",
+                    "🔨 De app blijft niet meer in liggende stand staan na een liggend billboard.",
+                    "🔨 “Openen in editor” op een kaart in Recent neemt de tekst van het billboard mee.",
+                    "🔨 Het toetsenbord verbergt het veld waarin je typt niet meer.",
+                    "🔨 Lange labels en grote tekst drukken de indeling niet meer in elkaar.",
+                    "🔨 Veel kleinere reparaties aan het openen en sluiten van volledig scherm, gesplitst scherm en de kleurregelaars.",
+                ],
+                "3.2.0": [
+                    "➕ Alles inbegrepen: elke ontgrendeling in één abonnement, inclusief alles wat later wordt toegevoegd. Neem een abonnement per week, maand, kwartaal of jaar, de eerste keer met 3 dagen gratis, of koop een week- of maandpas die gewoon afloopt en nooit wordt verlengd. De eenmalige ontgrendelingen blijven te koop, en wat je zo koopt, blijft van jou.",
+                    "➕ Volledige helderheid terwijl een billboard wordt getoond, zodat het buiten leesbaar blijft. Met de schakelaar Volledige helderheid in Instellingen zet je dit uit. De helderheidsinstelling van je systeem wordt nooit gewijzigd.",
+                    "➕ Een rij Screensaver in Instellingen opent de instellingen van de screensaver rechtstreeks.",
+                    "🛠️ Een nieuw aankoopscherm. Het noemt de functie die je wilde gebruiken en toont het abonnement en de eenmalige ontgrendeling naast elkaar, met de prijs en de verlengingsvoorwaarden naast de knop.",
+                    "🛠️ Lagere prijzen in landen met een laag inkomen, en dezelfde prijs in elk euroland waar de volle prijs geldt.",
+                    "🛠️ Een kleurenwiel dat je vinger zonder vertraging volgt en met TalkBack werkt.",
+                    "🔨 Een regeleinde in de tekst laat een billboard niet meer krimpen tot een onleesbaar stipje. Het wordt nu als spatie getoond, en Enter op het toetsenbord toont het billboard.",
+                    "🔨 Je ontgrendelingen gelden meteen, ook offline of vlak nadat de app is geopend.",
+                    "🔨 Het aankoopscherm laadt de prijzen opnieuw nadat het offline was geopend.",
+                    "🔨 Op “Nieuw” tikken, of een assistent die je billboard wijzigt, wist het billboard op het andere tabblad niet meer.",
+                    "🔨 Een back-up of een overstap naar een nieuwe telefoon bevat je laatste wijzigingen.",
+                    "🔨 Twee keer snel op Terug tikken laat de app niet meer crashen.",
+                    "🔨 Veel kleinere reparaties aan importeren, Recent, de screensaver en gedeelde afbeeldingen.",
+                ],
+                "3.1.0": [
+                    "➕ Billboard kan je screensaver zijn. Kies een billboard uit je Collectie via Instellingen > Display > Screensaver en maak het donkerder met Dimmen en “Alleen als het donker is”, dat de lichtsensor volgt. Het beweegt langzaam, zodat een stilstaand bord niet inbrandt op een OLED-scherm. Gratis voor iedereen.",
+                    "➕ Op Pixel-telefoons waarschuwen de screensaverinstellingen dat de modus voor weinig licht Billboard 's nachts kan vervangen door de eigen gedimde klok van de telefoon, met een knop naar de instelling waarmee je die modus uitzet.",
+                    "➕ Een Tekstmarge op elke tekstlaag, plus een schakelaar “Camera vrijhouden” op telefoons met een camera-uitsparing.",
+                    "➕ Billboards die met een nieuwere versie van de app zijn gemaakt, worden nu geopend in plaats van geweigerd. Lagen die deze versie niet kan lezen, blijven precies zoals ze binnenkwamen, en de rest kun je bewerken.",
+                    "➕ Tegels in Collectie en kaarten in Recent geven aan of een billboard op Staand of Liggend staat, zodat het scherm niet meer onverwacht draait als je er een opent.",
+                    "➕ Een melding als er een nieuwe versie klaarstaat. De update wordt op de achtergrond gedownload, waarna je de app opnieuw kunt starten om hem te installeren.",
+                    "🛠️ Vereist nu Android 7.0 of nieuwer.",
+                    "🛠️ Opensourcevermeldingen groepeert bibliotheken per licentie.",
+                    "🔨 Lange tekst wordt niet meer afgekapt in het voorbeeld in de editor, op tegels in Collectie of op kaarten in Recent.",
+                    "🔨 Bij snel typen gaan er geen tekens meer verloren.",
+                    "🔨 Een billboard op volledig scherm houdt het scherm aan zolang het wordt getoond.",
+                ],
+                "3.0.1": [
+                    "🛠️ Een kleine onderhoudsrelease. Aan wat de app doet, is niets veranderd.",
+                    "🔨 De app start iets sneller, met ongeveer 60 ms minder opstarttijd. De controle of anonieme gebruiksstatistieken aanstaan, wacht niet meer op de opslag voordat het eerste scherm kan worden getekend.",
+                    "🛠️ Opschoning achter de schermen, onder meer in hoe anonieme gebruiksgegevens worden verwerkt.",
+                ],
+                "3.0.0": [
+                    "✨ Van de grond af opnieuw opgebouwd rond lagen, met een echte plek voor je creaties en een frisse violette stijl.",
+                    "➕ Samenstellen met lagen: stapel tekst-, kleur- en effectlagen (strepen, verloop, dambord, stippen) en combineer, herschik en hernoem ze naar wens.",
+                    "➕ Twee onafhankelijke bewerkingsmodi, Basis en Geavanceerd, elk met eigen lagen en stand, zodat wisselen de andere nooit verandert.",
+                    "➕ Een volledig kleurenwiel met helderheid en dekking, plus zes gratis vooraf ingestelde kleuren, naast de eenvoudige vulling Automatisch/Zwart/Wit.",
+                    "➕ Een Collectie als vaste plek voor de billboards die je bewaart: sleep om te herschikken, en open, deel of verwijder ze via het menu van elke tegel.",
+                    "➕ Recent bewaart automatisch elk billboard dat je op volledig scherm toont, zodat er niets verloren gaat.",
+                    "➕ Deel een billboard als bewerkbaar .billboard-bestand of als PNG-afbeelding, met een miniatuurvoorbeeld in het deelmenu.",
+                    "➕ Importeer .billboard-bestanden uit andere apps; ze komen meteen in Recent terecht.",
+                    "➕ Volledig scherm opent nu door het voorbeeld in de editor omlaag te trekken, met een vloeiende beweging in plaats van een harde overgang.",
+                    "➕ Een editor met twee panelen op grote tablets en vouwbare toestellen in liggende stand, met een live voorbeeld naast de regelaars.",
+                    "➕ Op extra grote schermen openen Instellingen, Over en Opensourcevermeldingen als een zwevende kaart boven de editor, niet als pagina op volledig scherm.",
+                    "➕ Een instelling voor Thema (Systeemstandaard, Licht of Donker) en een voor Taal, beide los van je apparaat.",
+                    "➕ Billboard spreekt nu Duits, Spaans, Russisch en Arabisch (met volledige rechts-naar-links-indeling), naast Engels.",
+                    "➕ Een vernieuwd scherm Over met een eigen pagina Opensourcevermeldingen en een gedeelte “Andere apps”.",
+                    "➕ Optionele haptische feedback bij tikken en gebaren, en privacyvriendelijke analyse die je kunt uitzetten en die nooit je tekst of kleuren bevat. Elk heeft een schakelaar in Instellingen.",
+                    "➕ Brede ondersteuning voor schermlezers (TalkBack) in de hele app.",
+                    "➕ Ondersteuning voor Android 17.",
+                    "➕ Een AI-assistent op je apparaat (zoals Gemini) kan billboards voor je maken: lagen toevoegen, bewerken en verwijderen, de stand instellen, nieuwe billboards beginnen, billboards doorbladeren en bewaren, je Collectie beheren en bewaarde billboards verwijderen, telkens met een voorbeeld erbij. Voor de assistent gelden dezelfde limieten als in de app, dus voor effecten en eigen kleuren is nog steeds de ontgrendeling Geavanceerd nodig.",
+                    "🔨 Vervangt de oude enkele Geschiedenis-lijst: Recent en Collectie nemen het over, en de gratis capaciteit groeit van 3 naar 10.",
+                    "🔨 Verwijdert de oude donatie in de app; capaciteit is nu een eenmalige aankoop, naast de nieuwe ontgrendeling Geavanceerd.",
+                ],
+                "2.1.1": [
+                    "➕ Ondersteuning voor Android 16",
+                    "➖ Ondersteuning voor Android 5 en 5.1 verwijderd",
+                ],
+                "2.0.3": [
+                    "➕ Ondersteuning voor Android 15",
+                ],
+                "2.0.1": [
+                    "➕ Ondersteuning voor Android 14",
+                ],
+                "2.0": [
+                    "🔨 De hele app helemaal opnieuw gemaakt, met een nieuw ontwerp",
+                    "➕ Lijst met eerder gebruikte teksten",
+                    "➕ Ondersteuning voor Android 12 en 13",
+                    "➕ Ondersteuning voor tablets en vouwbare toestellen",
+                ],
+                "1.4.1": [
+                    "🔨 Liggende indeling gerepareerd voor apparaten met een hoge pixeldichtheid",
+                ],
+                "1.4": [
+                    "➕ Eerste ondersteuning voor een tabletindeling",
+                    "🔨 Opgelost dat het maakscherm in liggende stand niet scrolde.",
+                ],
+                "1.3": [
+                    "➕ Eerste ondersteuning voor Android 11",
+                    "➕ Ondersteuning voor volledig scherm op apparaten met uitsparingen in het scherm",
+                ],
+                "1.2.5": [
+                    "🔨 Opgelost dat je meer tekst in het invoerveld kon invoeren dan de breedte ervan toeliet.",
+                    "➖ De noodoplossing om emoji goed weer te geven verwijderd, omdat die niet met randgevallen overweg kon.",
+                ],
+                "1.2.2": [
+                    "🔨 Opgelost dat het numerieke toetsenbord geen decimale getallen of getallen met een plus- of minteken toestond",
+                    "➕ Op Enter drukken op het toetsenbord opent nu volledig scherm",
+                ],
+                "1.2.1": [
+                    "🔨 Weergave van emoji gerepareerd als er maar één emoji wordt gebruikt",
+                    "➕ Opties voor het toetsenbordtype toegevoegd",
+                    "➕ Stand en toetsenbordopties worden nu opgeslagen.",
+                ],
+            },
+        },
+        zh: {
+            description:
+                "在屏幕上显示大号文字，自动调整到合适的大小，绝不截断。",
+            highlights: [
+                "**Billboard 可以用作屏幕保护程序**：从收藏集中选择一个告示牌，设备闲置时即可占满整个屏幕，夜间还可按需调暗。所有人均可免费使用",
+                "**以图层为核心全面重构**：叠加文字、颜色和效果图层，自由组合、重新排序和重命名，并换上焕然一新的紫色外观",
+            ],
+            changelog: {
+                "3.3.0": [
+                    "➕ 竖排文字：让文字图层从上到下排列，就像日文招牌那样。数字保持直立，拉丁字母侧放。免费，在基础和高级编辑器中均可使用。",
+                    "➕ 支持键盘和鼠标，全屏、新建、分享、复制等操作均有快捷键。按 Meta+/ 可查看全部快捷键。",
+                    "➕ 快捷设置图块：点按一下即可显示最近一个告示牌。",
+                    "➕ 在主屏幕上使用收藏集：长按应用图标可查看前四个告示牌，也可通过“添加到主屏幕”为任意告示牌创建单独的图标。",
+                    "➕ 在 Android 12 及更高版本上，如果您的启动器支持，可通过设备搜索按文字内容找到收藏集中的告示牌。",
+                    "➕ 在其他应用中分享或选中文字，然后选择“显示为告示牌”，即可让它占满整个屏幕。",
+                    "➕ Tasker、MacroDroid 或 NFC 标签可通过 billboard://show 链接显示告示牌。",
+                    "➕ 分享面板中的“复制图片”可将告示牌以图片形式复制到剪贴板。",
+                    "➕ 可输入十六进制代码来设置颜色，不透明度可写可不写。",
+                    "➕ 屏幕保护程序新增时钟，可显示在顶部或底部，也可关闭。时钟会随告示牌一起调暗。",
+                    "➕ 新增语言：荷兰语、简体中文、马来语和泰米尔语。",
+                    "🛠️ 每个图层的设置都在独立面板中打开，调整时始终能看到告示牌。",
+                    "🛠️ 图层编辑器中的大多数滑块改为旋钮，每个旋钮都会直观显示所调节的内容。",
+                    "🛠️ 在手机上，点按预览或将其向下拉即可进入全屏。",
+                    "🛠️ “设置”会显示您的“全部功能”方案名称，购买页面也不再提供您已拥有的方案。",
+                    "🔨 分享的图片会让文字避开摄像头，与编辑器和全屏显示一致。",
+                    "🔨 屏幕保护程序中的文字不再超出屏幕。",
+                    "🔨 显示横屏告示牌后，应用不再停留在横屏状态。",
+                    "🔨 在“最近”卡片上点按“在编辑器中打开”时，会一并带入告示牌的文字。",
+                    "🔨 键盘不再遮挡您正在输入的字段。",
+                    "🔨 较长的标签和大号文字不再挤压布局。",
+                    "🔨 对打开和关闭全屏、分屏以及颜色控件进行了多项小修复。",
+                ],
+                "3.2.0": [
+                    "➕ “全部功能”：一次订阅即可获得所有解锁项，包括今后新增的内容。可按周、月、季度或年订阅，首次订阅可免费试用 3 天；也可购买周通行证或月通行证，到期即止，绝不续订。一次性解锁项仍会继续出售，以这种方式购买的内容永久归您所有。",
+                    "➕ 显示告示牌时使用最高亮度，在户外也清晰可读。可通过“设置”中的“最高亮度”开关关闭。绝不会更改您的系统亮度设置。",
+                    "➕ “设置”中新增“屏幕保护程序”一项，可直接打开屏幕保护程序的设置。",
+                    "🛠️ 全新的购买页面。它会标明您想使用的功能，并排显示订阅和一次性解锁，价格和续订条款就在按钮旁边。",
+                    "🛠️ 低收入国家的价格更低，所有执行全价的欧元区国家价格统一。",
+                    "🛠️ 色轮会即时跟随手指移动，毫无延迟，并支持 TalkBack。",
+                    "🔨 文字中的换行不再使告示牌缩小成无法辨认的小点。换行现在显示为空格，按键盘上的回车键会显示告示牌。",
+                    "🔨 解锁项立即生效，即使处于离线状态或刚打开应用也是如此。",
+                    "🔨 购买页面在离线状态下打开后，会重新加载价格。",
+                    "🔨 点按“新建”或由助理更改告示牌时，不再清除另一个标签页中的告示牌。",
+                    "🔨 备份或迁移到新手机时，会包含您最近的更改。",
+                    "🔨 快速点按两次返回不再导致应用崩溃。",
+                    "🔨 对导入、“最近”、屏幕保护程序和分享的图片进行了多项小修复。",
+                ],
+                "3.1.0": [
+                    "➕ Billboard 可以用作屏幕保护程序。在“设置”>“显示”>“屏幕保护程序”中从收藏集选择一个告示牌，然后通过“调暗”和“仅在环境较暗时”（根据光线传感器判断）降低亮度。告示牌会缓慢移动，避免静止画面在 OLED 屏幕上造成烧屏。所有人均可免费使用。",
+                    "➕ 在 Pixel 手机上，屏幕保护程序设置会提醒您：弱光模式可能会在夜间用手机自带的暗色时钟替换 Billboard，并提供按钮直达可关闭该模式的设置。",
+                    "➕ 每个文字图层均新增“文字边距”；在有摄像头开孔的手机上，还新增“避开摄像头”开关。",
+                    "➕ 由更新版本的应用制作的告示牌现在可以打开，不再被拒绝。此版本无法读取的图层会原样保留，其余图层可以编辑。",
+                    "➕ 收藏集图块和“最近”卡片会标明设为竖屏或横屏的告示牌，打开时屏幕不再毫无预兆地旋转。",
+                    "➕ 新版本可用时会显示提示。更新会在后台下载，完成后提示您重启以进行安装。",
+                    "🛠️ 现在需要 Android 7.0 或更高版本。",
+                    "🛠️ “开源致谢”按许可证对库进行分组。",
+                    "🔨 长文字在编辑器预览、收藏集图块和“最近”卡片中不再被截断。",
+                    "🔨 快速输入时不再丢失字符。",
+                    "🔨 全屏显示告示牌期间，屏幕会始终保持常亮。",
+                ],
+                "3.0.1": [
+                    "🛠️ 小型维护版本，应用的功能没有任何变化。",
+                    "🔨 应用启动略有加快，缩短约 60 毫秒。检查匿名使用统计是否开启时，不再需要等待读取存储空间后才能绘制首个画面。",
+                    "🛠️ 进行了内部清理，包括匿名使用数据的处理方式。",
+                ],
+                "3.0.0": [
+                    "✨ 以图层为核心全面重构，为您的作品提供真正的归宿，并换上焕然一新的紫色外观。",
+                    "➕ 基于图层的构图方式：叠加文字、颜色和效果图层（条纹、渐变、棋盘格、圆点），自由组合、重新排序和重命名。",
+                    "➕ 基础和高级两种独立的编辑模式，各有自己的图层和屏幕方向，切换时互不影响。",
+                    "➕ 带亮度和不透明度的完整色轮，外加六种免费预设颜色，同时保留基础的自动/黑色/白色填充。",
+                    "➕ 收藏集主页存放您要保留的告示牌：拖动即可重新排序，并可从每个图块的菜单中打开、分享或删除。",
+                    "➕ “最近”会自动保存您全屏显示过的每个告示牌，不会丢失任何内容。",
+                    "➕ 将告示牌分享为可编辑的 .billboard 文件或 PNG 图片，分享菜单中会显示缩略图预览。",
+                    "➕ 从其他应用导入 .billboard 文件，导入后直接出现在“最近”中。",
+                    "➕ 在编辑器预览上向下拉即可打开全屏，画面平滑展开，不再突然切换。",
+                    "➕ 在横屏的大尺寸平板电脑和折叠屏设备上采用双窗格编辑器，实时预览与控件并排显示。",
+                    "➕ 在超大屏幕上，“设置”“关于”和“开源致谢”以悬浮卡片形式显示在编辑器上方，而不是占满整个页面。",
+                    "➕ 新增“主题”设置（跟随系统、浅色或深色）和“语言”设置，两者均独立于设备设置。",
+                    "➕ 除英语外，Billboard 现已支持德语、西班牙语、俄语和阿拉伯语（完整支持从右到左的布局）。",
+                    "➕ 重新设计了“关于”页面，新增独立的“开源致谢”页面和“其他应用”部分。",
+                    "➕ 点按和手势可选触感反馈；另有注重隐私、可随时停用的分析功能，绝不包含您的文字或颜色。两者在“设置”中均有开关。",
+                    "➕ 应用各处广泛支持屏幕阅读器（TalkBack）。",
+                    "➕ 支持 Android 17。",
+                    "➕ 设备端 AI 助理（例如 Gemini）可以为您制作告示牌：添加、编辑和移除图层，设置屏幕方向，新建告示牌，浏览和保存告示牌，管理收藏集，以及删除已保存的告示牌，每次操作都会返回预览。助理遵循与应用相同的限制，因此效果和自定义颜色仍需解锁“高级图层”。",
+                    "🔨 取代了原来单一的历史记录列表：改由“最近”和收藏集承担，免费容量从 3 个增加到 10 个。",
+                    "🔨 移除了旧的应用内捐赠；扩充容量现在是一项单独的购买，与新的“高级图层”解锁项并列。",
+                ],
+                "2.1.1": [
+                    "➕ 支持 Android 16",
+                    "➖ 不再支持 Android 5 和 5.1",
+                ],
+                "2.0.3": [
+                    "➕ 支持 Android 15",
+                ],
+                "2.0.1": [
+                    "➕ 支持 Android 14",
+                ],
+                "2.0": [
+                    "🔨 以全新设计从零重做整个应用",
+                    "➕ 新增以往输入内容的列表",
+                    "➕ 支持 Android 12 和 13",
+                    "➕ 支持平板电脑和折叠屏设备",
+                ],
+                "1.4.1": [
+                    "🔨 修复了高密度屏幕设备上的横屏布局",
+                ],
+                "1.4": [
+                    "➕ 初步支持平板电脑布局",
+                    "🔨 修复了制作页面在横屏时无法滚动的问题。",
+                ],
+                "1.3": [
+                    "➕ 初步支持 Android 11",
+                    "➕ 支持在带有屏幕开孔的设备上全屏显示",
+                ],
+                "1.2.5": [
+                    "🔨 修复了输入的文字可以超出输入框宽度的问题。",
+                    "➖ 移除了用于正确渲染表情符号的变通方案，因为它无法处理某些特殊情况。",
+                ],
+                "1.2.2": [
+                    "🔨 修复了数字键盘无法输入小数或正负号的问题",
+                    "➕ 新增按键盘上的回车键进入全屏的功能",
+                ],
+                "1.2.1": [
+                    "🔨 修复了仅使用一个表情符号时的渲染问题",
+                    "➕ 新增键盘类型选项",
+                    "➕ 新增保存屏幕方向和键盘选项的功能。",
+                ],
+            },
+        },
+        ms: {
+            description:
+                "Tunjukkan teks besar pada skrin, dilaraskan supaya muat tanpa sekali-kali terpotong.",
+            highlights: [
+                "**Billboard boleh menjadi penyelamat skrin anda:** pilih papan tanda daripada Koleksi anda untuk memenuhi skrin setiap kali peranti melahu, dan malapkannya pada waktu malam jika anda mahu. Percuma untuk semua orang",
+                "**Dibina semula dari asas berteraskan lapisan:** susun lapisan teks, warna dan kesan, kemudian gabungkan, susun semula dan namakan semula dengan bebas, semuanya dalam rupa ungu yang diperbaharui",
+            ],
+            changelog: {
+                "3.3.0": [
+                    "➕ Teks menegak: tulis lapisan teks dari atas ke bawah, seperti tulisan Jepun pada papan tanda. Digit berdiri tegak dan huruf Latin terletak mengiring. Percuma, dalam editor Asas dan Lanjutan.",
+                    "➕ Sokongan papan kekunci dan tetikus, dengan pintasan untuk skrin penuh, papan tanda baharu, kongsi, salin dan banyak lagi. Tekan Meta+/ untuk melihat semuanya.",
+                    "➕ Jubin Tetapan Pantas menunjukkan papan tanda terkini anda dengan satu ketikan.",
+                    "➕ Koleksi anda pada skrin utama: sentuh dan tahan ikon apl untuk melihat empat papan tanda pertama, atau berikan mana-mana papan tanda ikonnya sendiri dengan “Tambah ke skrin utama”.",
+                    "➕ Pada Android 12 dan lebih baharu, carian peranti anda boleh mencari papan tanda dalam Koleksi anda berdasarkan teksnya, jika pelancar anda menyokongnya.",
+                    "➕ Kongsi atau pilih teks dalam apl lain dan pilih “Tunjukkan sebagai papan tanda” untuk memenuhi skrin dengannya.",
+                    "➕ Tasker, MacroDroid atau tag NFC boleh menunjukkan papan tanda melalui pautan billboard://show.",
+                    "➕ “Salin imej” dalam helaian kongsi menyalin papan tanda ke papan keratan sebagai gambar.",
+                    "➕ Taip warna sebagai kod heks, dengan atau tanpa kelegapan.",
+                    "➕ Jam pada penyelamat skrin, di atas, di bawah atau dimatikan. Jam turut dimalapkan bersama papan tanda.",
+                    "➕ Bahasa baharu: Belanda, Cina (Ringkas), Melayu dan Tamil.",
+                    "🛠️ Tetapan setiap lapisan dibuka dalam helaiannya sendiri, jadi papan tanda kekal kelihatan semasa anda melaraskannya.",
+                    "🛠️ Dail menggantikan kebanyakan peluncur dalam editor lapisan, dan setiap dail melukis apa yang diubahnya.",
+                    "🛠️ Pada telefon, ketik pratonton atau tarik ke bawah untuk beralih ke skrin penuh.",
+                    "🛠️ Tetapan menyatakan nama pelan Akses Penuh anda, dan skrin pembelian tidak lagi menawarkan pelan yang sudah anda miliki.",
+                    "🔨 Imej yang dikongsi menjauhkan teks daripada kamera, seperti dalam editor dan skrin penuh.",
+                    "🔨 Teks pada penyelamat skrin tidak lagi terkeluar daripada skrin.",
+                    "🔨 Apl tidak lagi kekal dalam landskap selepas papan tanda landskap.",
+                    "🔨 “Buka dalam editor” pada kad Terkini membawa bersama teks papan tanda.",
+                    "🔨 Papan kekunci tidak lagi melindungi medan yang sedang anda taip.",
+                    "🔨 Label panjang dan teks besar tidak lagi menghimpit reka letak.",
+                    "🔨 Banyak lagi pembetulan kecil pada pembukaan dan penutupan skrin penuh, skrin pisah dan kawalan warna.",
+                ],
+                "3.2.0": [
+                    "➕ Akses Penuh: semua ciri boleh dibuka kunci dalam satu langganan, termasuk apa-apa yang ditambah kemudian. Langgan secara mingguan, bulanan, suku tahunan atau tahunan dengan 3 hari percuma untuk kali pertama, atau beli pas mingguan atau bulanan yang tamat begitu sahaja dan tidak sekali-kali diperbaharui. Pembelian sekali sahaja untuk membuka kunci masih dijual, dan apa-apa yang dibeli dengan cara itu kekal milik anda.",
+                    "➕ Kecerahan penuh semasa papan tanda ditunjukkan, supaya ia kekal mudah dibaca di luar bangunan. Suis Kecerahan penuh dalam Tetapan mematikannya. Tetapan kecerahan sistem anda tidak sekali-kali diubah.",
+                    "➕ Baris Penyelamat skrin dalam Tetapan membuka tetapan penyelamat skrin secara terus.",
+                    "🛠️ Skrin pembelian baharu. Skrin ini menyatakan ciri yang anda cuba gunakan dan menunjukkan langganan serta pembelian sekali sahaja secara bersebelahan, dengan harga dan syarat pembaharuan di sebelah butang.",
+                    "🛠️ Harga lebih rendah di negara berpendapatan rendah, dan harga yang sama di setiap negara zon euro yang dikenakan harga penuh.",
+                    "🛠️ Roda warna yang mengikut jari anda tanpa kelewatan dan berfungsi dengan TalkBack.",
+                    "🔨 Pemisah baris dalam teks tidak lagi mengecilkan papan tanda menjadi titik yang tidak dapat dibaca. Pemisah itu kini dipaparkan sebagai ruang, dan Enter pada papan kekunci menunjukkan papan tanda.",
+                    "🔨 Ciri yang anda buka kunci berkuat kuasa serta-merta, walaupun di luar talian atau sebaik sahaja apl dibuka.",
+                    "🔨 Skrin pembelian memuatkan harganya semula selepas dibuka di luar talian.",
+                    "🔨 Mengetik Baharu, atau pembantu yang mengubah papan tanda anda, tidak lagi memadamkan papan tanda pada tab yang satu lagi.",
+                    "🔨 Sandaran atau perpindahan ke telefon baharu merangkumi perubahan terkini anda.",
+                    "🔨 Dua ketikan pantas pada Kembali tidak lagi menyebabkan apl ranap.",
+                    "🔨 Banyak lagi pembetulan kecil untuk import, Terkini, penyelamat skrin dan imej yang dikongsi.",
+                ],
+                "3.1.0": [
+                    "➕ Billboard boleh menjadi penyelamat skrin anda. Pilih papan tanda daripada Koleksi anda dalam Tetapan > Paparan > Penyelamat skrin, kemudian gelapkannya dengan Malapkan dan “Hanya apabila gelap”, yang mengikut penderia cahaya. Papan tanda bergerak perlahan-lahan supaya paparan statik tidak meninggalkan kesan terbakar pada skrin OLED. Percuma untuk semua orang.",
+                    "➕ Pada telefon Pixel, tetapan penyelamat skrin memberi amaran bahawa mod cahaya malap mungkin menggantikan Billboard dengan jam malap telefon itu sendiri pada waktu malam, dengan butang ke tetapan untuk mematikannya.",
+                    "➕ Jidar teks pada setiap lapisan teks, serta suis “Jauhkan daripada kamera” pada telefon dengan potongan kamera.",
+                    "➕ Papan tanda yang dibuat dengan versi apl yang lebih baharu kini dibuka dan tidak lagi ditolak. Lapisan yang tidak dapat dibaca oleh versi ini dikekalkan tepat seperti yang diterima, dan anda boleh mengedit yang selebihnya.",
+                    "➕ Jubin Koleksi dan kad Terkini menandakan papan tanda yang ditetapkan kepada Potret atau Landskap, jadi membukanya tidak lagi memutar skrin tanpa diduga.",
+                    "➕ Notis apabila versi baharu sedia. Kemas kini dimuat turun di latar belakang, kemudian notis itu menawarkan mula semula untuk memasangnya.",
+                    "🛠️ Kini memerlukan Android 7.0 atau lebih baharu.",
+                    "🛠️ Penghargaan Sumber Terbuka mengumpulkan pustaka mengikut lesen.",
+                    "🔨 Teks panjang tidak lagi dipotong dalam pratonton editor, pada jubin Koleksi atau pada kad Terkini.",
+                    "🔨 Menaip dengan pantas tidak lagi menyebabkan aksara hilang.",
+                    "🔨 Papan tanda yang ditunjukkan dalam skrin penuh memastikan paparan terus menyala selagi ia ditunjukkan.",
+                ],
+                "3.0.1": [
+                    "🛠️ Keluaran penyelenggaraan kecil. Tiada perubahan pada fungsi apl.",
+                    "🔨 Apl dimulakan sedikit lebih pantas, kira-kira 60 ms lebih cepat semasa pelancaran. Semakan sama ada statistik penggunaan tanpa nama dihidupkan tidak lagi menunggu storan sebelum skrin pertama dapat dilukis.",
+                    "🛠️ Pengemasan di sebalik tabir, termasuk cara data penggunaan tanpa nama dikendalikan.",
+                ],
+                "3.0.0": [
+                    "✨ Dibina semula dari asas berteraskan lapisan, dengan tempat khas untuk ciptaan anda dan rupa ungu yang diperbaharui.",
+                    "➕ Gubahan berasaskan lapisan: susun lapisan teks, warna dan kesan (jalur, kecerunan, papan dam, titik), kemudian gabungkan, susun semula dan namakan semula dengan bebas.",
+                    "➕ Dua mod penyuntingan berasingan, Asas dan Lanjutan, masing-masing dengan lapisan dan orientasinya sendiri, jadi pertukaran mod tidak menjejaskan mod yang satu lagi.",
+                    "➕ Roda warna penuh dengan kecerahan dan kelegapan, serta enam warna pratetap percuma, di samping isian asas Auto/Hitam/Putih.",
+                    "➕ Koleksi sebagai tempat untuk papan tanda yang anda simpan: seret untuk menyusun semula, dan buka, kongsi atau padam daripada menu setiap jubin.",
+                    "➕ Senarai Terkini yang menyimpan secara automatik setiap papan tanda yang anda tunjukkan dalam skrin penuh, jadi tiada apa-apa yang hilang.",
+                    "➕ Kongsi papan tanda sebagai fail .billboard yang boleh diedit atau imej PNG, dengan pratonton lakaran kecil dalam menu kongsi.",
+                    "➕ Import fail .billboard daripada apl lain; fail itu terus masuk ke Terkini.",
+                    "➕ Skrin penuh kini dibuka dengan gerak isyarat tarik ke bawah daripada pratonton editor, dan terbuka dengan lancar tanpa bertukar secara mendadak.",
+                    "➕ Editor dua anak tetingkap pada tablet landskap besar dan peranti boleh lipat, dengan pratonton langsung di sebelah kawalan.",
+                    "➕ Pada skrin yang amat besar, Tetapan, Perihal dan Penghargaan Sumber Terbuka dibuka sebagai kad terapung di atas editor, bukannya halaman skrin penuh.",
+                    "➕ Tetapan Tema (Lalai sistem, Cerah atau Gelap) dan tetapan Bahasa, kedua-duanya tidak bergantung pada peranti anda.",
+                    "➕ Billboard kini tersedia dalam bahasa Jerman, Sepanyol, Rusia dan Arab (dengan reka letak kanan ke kiri sepenuhnya), di samping bahasa Inggeris.",
+                    "➕ Skrin Perihal yang direka bentuk semula, dengan halaman Penghargaan Sumber Terbuka tersendiri dan bahagian “Apl lain”.",
+                    "➕ Maklum balas haptik pilihan pada ketikan dan gerak isyarat, serta analitik mesra privasi yang boleh dimatikan dan tidak sekali-kali menyertakan teks atau warna anda. Masing-masing mempunyai suis dalam Tetapan.",
+                    "➕ Sokongan pembaca skrin (TalkBack) yang menyeluruh di seluruh apl.",
+                    "➕ Sokongan untuk Android 17.",
+                    "➕ Pembantu AI pada peranti (seperti Gemini) boleh membina papan tanda untuk anda: menambah, mengedit dan mengalih keluar lapisan, menetapkan orientasi, memulakan papan tanda baharu, menyemak imbas dan menyimpannya, mengurus Koleksi anda serta memadam papan tanda yang disimpan, setiap satu dikembalikan dengan pratonton. Pembantu mengikut had yang sama seperti apl, jadi kesan dan warna tersuai masih memerlukan buka kunci Lanjutan.",
+                    "🔨 Menggantikan senarai Sejarah tunggal yang lama: Terkini dan Koleksi mengambil alih, dengan kapasiti percuma bertambah daripada 3 kepada 10.",
+                    "🔨 Membuang derma dalam apl yang lama; kapasiti kini merupakan satu pembelian di samping buka kunci Lanjutan yang baharu.",
+                ],
+                "2.1.1": [
+                    "➕ Sokongan untuk Android 16",
+                    "➖ Sokongan untuk Android 5 dan 5.1 dibuang",
+                ],
+                "2.0.3": [
+                    "➕ Sokongan untuk Android 15",
+                ],
+                "2.0.1": [
+                    "➕ Sokongan untuk Android 14",
+                ],
+                "2.0": [
+                    "🔨 Seluruh apl dibuat semula dari awal dengan reka bentuk baharu",
+                    "➕ Senarai entri yang digunakan sebelum ini",
+                    "➕ Sokongan untuk Android 12 dan 13",
+                    "➕ Sokongan tablet dan peranti boleh lipat",
+                ],
+                "1.4.1": [
+                    "🔨 Reka letak landskap untuk peranti berketumpatan tinggi dibetulkan",
+                ],
+                "1.4": [
+                    "➕ Sokongan awal untuk reka letak tablet",
+                    "🔨 Skrin penciptaan yang tidak dapat ditatal dalam landskap dibetulkan.",
+                ],
+                "1.3": [
+                    "➕ Sokongan awal Android 11",
+                    "➕ Sokongan skrin penuh pada peranti dengan potongan pada paparan",
+                ],
+                "1.2.5": [
+                    "🔨 Keupayaan untuk memasukkan teks yang lebih panjang daripada lebar medan input dibetulkan.",
+                    "➖ Penyelesaian sementara untuk memaparkan emoji dengan betul dibuang, kerana ia tidak boleh mengendalikan kes luar biasa.",
+                ],
+                "1.2.2": [
+                    "🔨 Papan kekunci nombor yang tidak membenarkan nombor pecahan atau nombor bertanda dibetulkan",
+                    "➕ Beralih ke skrin penuh apabila menekan Enter pada papan kekunci ditambah",
+                ],
+                "1.2.1": [
+                    "🔨 Pemaparan emoji apabila hanya satu emoji digunakan dibetulkan",
+                    "➕ Pilihan jenis papan kekunci ditambah",
+                    "➕ Penyimpanan pilihan orientasi dan papan kekunci ditambah.",
+                ],
+            },
+        },
+        ta: {
+            description:
+                "பெரிய உரையைத் திரையில் காட்டுங்கள், ஒருபோதும் வெட்டுப்படாமல் திரைக்குப் பொருந்தும் அளவில்.",
+            highlights: [
+                "**Billboard உங்கள் ஸ்கிரீன் சேவராக இருக்கலாம்:** உங்கள் தொகுப்பிலிருந்து ஒரு பலகையைத் தேர்ந்தெடுங்கள், சாதனம் செயலற்று இருக்கும்போதெல்லாம் அது திரையை நிரப்பும், விரும்பினால் இரவில் மங்கலாகவும் இருக்கும். அனைவருக்கும் இலவசம்",
+                "**லேயர்களை மையமாகக் கொண்டு அடிப்படையிலிருந்து மீண்டும் உருவாக்கப்பட்டது:** உரை, நிறம், எஃபெக்ட் லேயர்களை அடுக்கி, பிறகு அவற்றை விருப்பம்போல் இணைக்கலாம், வரிசை மாற்றலாம், பெயர் மாற்றலாம், அனைத்தும் புதுப்பிக்கப்பட்ட ஊதா நிறத் தோற்றத்தில்",
+            ],
+            changelog: {
+                "3.3.0": [
+                    "➕ செங்குத்து உரை: ஜப்பானியப் பெயர்ப்பலகைகளில் எழுதுவதுபோல், உரை லேயரை மேலிருந்து கீழாக எழுதலாம். எண்கள் நிமிர்ந்தும் லத்தீன் எழுத்துகள் பக்கவாட்டில் சாய்ந்தும் இருக்கும். இலவசம், “அடிப்படை” மற்றும் “மேம்பட்டது” எடிட்டர்களில் கிடைக்கும்.",
+                    "➕ கீபோர்டு மற்றும் மவுஸ் ஆதரவு, முழுத்திரை, புதியது, பகிர், நகலெடு மற்றும் பலவற்றுக்கான ஷார்ட்கட்களுடன். அனைத்தையும் காண Meta+/ அழுத்தவும்.",
+                    "➕ விரைவு அமைப்புகள் கட்டம், ஒரே தட்டலில் உங்கள் சமீபத்திய பலகையைக் காட்டும்.",
+                    "➕ முகப்புத் திரையில் உங்கள் தொகுப்பு: முதல் நான்கு பலகைகளைப் பார்க்க ஆப்ஸ் ஐகானைத் தொட்டுப் பிடிக்கவும், அல்லது “முகப்புத் திரையில் சேர்” மூலம் எந்தப் பலகைக்கும் தனி ஐகான் கொடுக்கவும்.",
+                    "➕ Android 12 மற்றும் அதற்குப் புதிய பதிப்புகளில், உங்கள் லாஞ்சர் ஆதரித்தால், தொகுப்பில் உள்ள பலகைகளை அவற்றின் உரையைக் கொண்டு சாதனத் தேடலில் கண்டறியலாம்.",
+                    "➕ வேறொரு ஆப்ஸில் உரையைப் பகிர்ந்து அல்லது தேர்ந்தெடுத்து, “பலகையாகக் காட்டு” என்பதைத் தேர்வுசெய்தால், அந்த உரை திரை முழுவதும் காட்டப்படும்.",
+                    "➕ Tasker, MacroDroid அல்லது NFC டேக், billboard://show இணைப்பின் மூலம் ஒரு பலகையைக் காட்டலாம்.",
+                    "➕ பகிர்வுப் பேனலில் உள்ள “படத்தை நகலெடு”, பலகையைப் படமாகக் கிளிப்போர்டுக்கு நகலெடுக்கும்.",
+                    "➕ நிறத்தை ஹெக்ஸ் குறியீடாகத் தட்டச்சு செய்யலாம், ஒளிபுகாமையுடனோ இல்லாமலோ.",
+                    "➕ ஸ்கிரீன் சேவரில் கடிகாரம்: மேலே, கீழே அல்லது ஆஃப். பலகையுடன் சேர்ந்து அதுவும் மங்கும்.",
+                    "➕ புதிய மொழிகள்: டச்சு, சீனம் (எளிதாக்கப்பட்டது), மலாய் மற்றும் தமிழ்.",
+                    "🛠️ ஒவ்வொரு லேயரின் அமைப்புகளும் தனிப் பேனலில் திறக்கும், எனவே நீங்கள் மாற்றங்களைச் செய்யும்போது பலகை கண்ணில் தெரிந்தபடியே இருக்கும்.",
+                    "🛠️ லேயர் எடிட்டரில் பெரும்பாலான ஸ்லைடர்களுக்குப் பதிலாக டயல்கள் உள்ளன, ஒவ்வொன்றும் தான் மாற்றுவதை வரைந்து காட்டும்.",
+                    "🛠️ ஃபோனில், முழுத்திரைக்குச் செல்ல முன்னோட்டத்தைத் தட்டவும் அல்லது கீழே இழுக்கவும்.",
+                    "🛠️ அமைப்புகளில் உங்கள் “முழு அணுகல்” திட்டத்தின் பெயர் காட்டப்படும், உங்களிடம் ஏற்கெனவே உள்ள திட்டங்களைக் கட்டணத் திரை இனி வழங்காது.",
+                    "🔨 எடிட்டரிலும் முழுத்திரையிலும் இருப்பதுபோல், பகிரப்படும் படத்திலும் உரை கேமராவைத் தவிர்த்து அமையும்.",
+                    "🔨 ஸ்கிரீன் சேவரில் உள்ள உரை இனி திரைக்கு வெளியே செல்லாது.",
+                    "🔨 அகலவாக்குப் பலகையைக் காட்டிய பிறகு ஆப்ஸ் இனி அகலவாக்கிலேயே நிற்காது.",
+                    "🔨 “சமீபத்தியவை” அட்டையில் உள்ள “எடிட்டரில் திற”, பலகையின் உரையையும் உடன் கொண்டுவரும்.",
+                    "🔨 நீங்கள் தட்டச்சு செய்யும் புலத்தைக் கீபோர்டு இனி மறைக்காது.",
+                    "🔨 நீளமான லேபிள்களும் பெரிய உரை அளவும் இனி தளவமைப்பை நெருக்காது.",
+                    "🔨 முழுத்திரையைத் திறப்பது, மூடுவது, திரைப் பிரிப்பு, நிறக் கட்டுப்பாடுகள் ஆகியவற்றில் பல சிறிய திருத்தங்கள்.",
+                ],
+                "3.2.0": [
+                    "➕ முழு அணுகல்: எல்லா அன்லாக்குகளும் ஒரே சந்தாவில், பின்னர் சேர்க்கப்படுபவையும் உட்பட. வாராந்திர, மாதாந்திர, காலாண்டு அல்லது வருடாந்திரச் சந்தாவைத் தேர்ந்தெடுக்கலாம், முதல் முறை 3 நாட்கள் இலவசம். அல்லது காலம் முடிந்ததும் தானாக முடிவடையும், ஒருபோதும் புதுப்பிக்கப்படாத வாரப் பாஸ் அல்லது மாதப் பாஸை வாங்கலாம். ஒருமுறை வாங்கும் அன்லாக்குகள் தொடர்ந்து விற்பனையில் இருக்கும், அப்படி வாங்கியவை என்றும் உங்களுடையவை.",
+                    "➕ பலகை காட்டப்படும்போது முழு ஒளிர்வு, எனவே வெளியிலும் படிக்க எளிதாக இருக்கும். அமைப்புகளில் உள்ள “முழு ஒளிர்வு” சுவிட்ச் மூலம் இதை அணைக்கலாம். உங்கள் சிஸ்டம் ஒளிர்வு அமைப்பு ஒருபோதும் மாறாது.",
+                    "➕ அமைப்புகளில் உள்ள “ஸ்கிரீன் சேவர்” வரிசை, ஸ்கிரீன் சேவரின் அமைப்புகளை நேரடியாகத் திறக்கும்.",
+                    "🛠️ புதிய கட்டணத் திரை. நீங்கள் பயன்படுத்த முயன்ற அம்சத்தின் பெயரைக் கூறி, சந்தாவையும் ஒருமுறை வாங்கும் அன்லாக்கையும் அருகருகே காட்டும், விலையும் புதுப்பித்தல் விதிமுறைகளும் பொத்தானுக்கு அருகிலேயே இருக்கும்.",
+                    "🛠️ குறைந்த வருமான நாடுகளில் குறைந்த விலை, முழு விலை பொருந்தும் எல்லா யூரோ மண்டல நாடுகளிலும் ஒரே விலை.",
+                    "🛠️ உங்கள் விரலைத் தாமதமின்றிப் பின்தொடரும், TalkBack உடன் செயல்படும் நிறச் சக்கரம்.",
+                    "🔨 உரையில் உள்ள வரி முறிவு இனி பலகையைப் படிக்க முடியாத சிறு புள்ளியாகச் சுருக்காது. அது இப்போது இடைவெளியாகக் காட்டப்படும், கீபோர்டில் Enter அழுத்தினால் பலகை காட்டப்படும்.",
+                    "🔨 உங்கள் அன்லாக்குகள் உடனடியாகச் செயல்படும், ஆஃப்லைனிலும் ஆப்ஸ் திறந்த உடனேயும்கூட.",
+                    "🔨 கட்டணத் திரை ஆஃப்லைனில் திறக்கப்பட்டிருந்தாலும், பின்னர் விலைகளை மீண்டும் ஏற்றும்.",
+                    "🔨 “புதியது” என்பதைத் தட்டினாலோ, அசிஸ்டண்ட் உங்கள் பலகையை மாற்றினாலோ, மற்றத் தாவலில் உள்ள பலகை இனி அழியாது.",
+                    "🔨 காப்புப்பிரதியிலும் புதிய ஃபோனுக்கு மாறும்போதும் உங்கள் சமீபத்திய மாற்றங்களும் சேர்க்கப்படும்.",
+                    "🔨 பின்செல்லும் பொத்தானை வேகமாக இருமுறை தட்டினால் ஆப்ஸ் இனி செயலிழக்காது.",
+                    "🔨 இறக்குமதிகள், “சமீபத்தியவை”, ஸ்கிரீன் சேவர், பகிரப்படும் படங்கள் ஆகியவற்றில் பல சிறிய திருத்தங்கள்.",
+                ],
+                "3.1.0": [
+                    "➕ Billboard உங்கள் ஸ்கிரீன் சேவராக இருக்கலாம். அமைப்புகள் > டிஸ்ப்ளே > ஸ்கிரீன் சேவர் என்பதில் உங்கள் தொகுப்பிலிருந்து ஒரு பலகையைத் தேர்ந்தெடுத்து, “மங்கல்” மற்றும் ஒளி சென்சாரைப் பின்பற்றும் “இருட்டாக இருக்கும்போது மட்டும்” மூலம் அதை மங்கலாக்கலாம். அசையாத பலகை OLED திரையில் நிரந்தரத் தடமாகப் பதியாமல் இருக்க, அது மெதுவாக நகர்ந்துகொண்டே இருக்கும். அனைவருக்கும் இலவசம்.",
+                    "➕ Pixel ஃபோன்களில், “குறைந்த ஒளிப் பயன்முறை” இரவில் Billboard-க்குப் பதிலாக ஃபோனின் சொந்த மங்கலான கடிகாரத்தைக் காட்டக்கூடும் என ஸ்கிரீன் சேவர் அமைப்புகள் எச்சரிக்கும், அதை அணைக்கும் அமைப்புக்கான பொத்தானும் உண்டு.",
+                    "➕ ஒவ்வொரு உரை லேயரிலும் “உரை ஓரம்”, மேலும் கேமரா கட்அவுட் உள்ள ஃபோன்களில் “கேமராவைத் தவிர்” சுவிட்ச்.",
+                    "➕ ஆப்ஸின் புதிய பதிப்பில் உருவாக்கப்பட்ட பலகைகள் இப்போது நிராகரிக்கப்படாமல் திறக்கும். இந்தப் பதிப்பால் படிக்க முடியாத லேயர்கள் வந்தபடியே பாதுகாக்கப்படும், மற்றவற்றை நீங்கள் திருத்தலாம்.",
+                    "➕ நீளவாக்கு அல்லது அகலவாக்குக்கு அமைக்கப்பட்ட பலகைகள் “தொகுப்பு” கட்டங்களிலும் “சமீபத்தியவை” அட்டைகளிலும் குறியிடப்படும், எனவே அவற்றைத் திறக்கும்போது திரை இனி எதிர்பாராமல் சுழலாது.",
+                    "➕ புதிய பதிப்பு தயாரானதும் ஓர் அறிவிப்பு. புதுப்பிப்பைப் பின்னணியில் பதிவிறக்கி, அதை நிறுவும் மறுதொடக்கத்தை வழங்கும்.",
+                    "🛠️ இப்போது Android 7.0 அல்லது அதற்குப் புதிய பதிப்பு தேவை.",
+                    "🛠️ “ஓப்பன் சோர்ஸ் நன்றிகள்” லைப்ரரிகளை உரிமம் வாரியாகக் குழுவாக்கும்.",
+                    "🔨 எடிட்டர் முன்னோட்டத்திலோ, “தொகுப்பு” கட்டங்களிலோ, “சமீபத்தியவை” அட்டைகளிலோ நீளமான உரை இனி துண்டிக்கப்படாது.",
+                    "🔨 வேகமாகத் தட்டச்சு செய்யும்போது இனி எழுத்துகள் விடுபடாது.",
+                    "🔨 முழுத்திரையில் காட்டப்படும் பலகை, அது காட்டப்படும் வரை திரையை அணையாமல் வைத்திருக்கும்.",
+                ],
+                "3.0.1": [
+                    "🛠️ ஒரு சிறிய பராமரிப்பு வெளியீடு. ஆப்ஸ் செய்யும் எதிலும் மாற்றம் இல்லை.",
+                    "🔨 ஆப்ஸ் சற்று வேகமாகத் தொடங்கும், தொடக்க நேரம் சுமார் 60 ms குறைந்துள்ளது. அநாமதேயப் பயன்பாட்டுப் புள்ளிவிவரங்கள் இயக்கப்பட்டுள்ளனவா எனச் சரிபார்ப்பதற்காக, முதல் திரையை வரைவதற்கு முன் சேமிப்பகத்துக்காகக் காத்திருக்க வேண்டியதில்லை.",
+                    "🛠️ அநாமதேயப் பயன்பாட்டுத் தரவைக் கையாளும் விதம் உட்பட, திரைக்குப் பின்னால் சில சீரமைப்புகள்.",
+                ],
+                "3.0.0": [
+                    "✨ லேயர்களை மையமாகக் கொண்டு அடிப்படையிலிருந்து மீண்டும் உருவாக்கப்பட்டது, உங்கள் படைப்புகளுக்கு ஓர் உண்மையான இருப்பிடமும் புதுப்பிக்கப்பட்ட ஊதா நிறத் தோற்றமும் உண்டு.",
+                    "➕ லேயர் அடிப்படையிலான வடிவமைப்பு: உரை, நிறம், எஃபெக்ட் லேயர்களை (கோடுகள், சாய்வு, சதுரங்கப் பலகை, புள்ளிகள்) அடுக்கி, பிறகு அவற்றை விருப்பம்போல் இணைக்கலாம், வரிசை மாற்றலாம், பெயர் மாற்றலாம்.",
+                    "➕ “அடிப்படை”, “மேம்பட்டது” என ஒன்றையொன்று சாராத இரண்டு திருத்தும் பயன்முறைகள். ஒவ்வொன்றுக்கும் சொந்த லேயர்களும் திசையமைப்பும் உண்டு, எனவே ஒன்றிலிருந்து மற்றொன்றுக்கு மாறுவது மற்றதைப் பாதிக்காது.",
+                    "➕ ஒளிர்வு மற்றும் ஒளிபுகாமையுடன் முழு நிறச் சக்கரம், ஆறு இலவச முன்னமைவு நிறங்கள், கூடவே அடிப்படையான தானியங்கு/கருப்பு/வெள்ளை நிரப்பல்.",
+                    "➕ நீங்கள் வைத்துக்கொள்ளும் பலகைகளுக்கு ஒரு “தொகுப்பு”: இழுத்து வரிசை மாற்றலாம், ஒவ்வொரு கட்டத்தின் மெனுவிலிருந்தும் திறக்கலாம், பகிரலாம் அல்லது நீக்கலாம்.",
+                    "➕ நீங்கள் முழுத்திரையில் காட்டும் ஒவ்வொரு பலகையையும் தானாகச் சேமிக்கும் “சமீபத்தியவை”, எனவே எதுவும் தொலையாது.",
+                    "➕ பலகையைத் திருத்தக்கூடிய .billboard கோப்பாக அல்லது PNG படமாகப் பகிரலாம், பகிர்வு மெனுவில் சிறுபட முன்னோட்டத்துடன்.",
+                    "➕ பிற ஆப்ஸிலிருந்து .billboard கோப்புகளை இறக்கலாம், அவை நேராகச் “சமீபத்தியவை” பகுதிக்கு வரும்.",
+                    "➕ எடிட்டர் முன்னோட்டத்தைக் கீழே இழுக்கும் சைகையால் முழுத்திரை இப்போது திறக்கும், சட்டென்று மாறாமல் மென்மையாக விரியும்.",
+                    "➕ பெரிய அகலவாக்கு டேப்லெட்களிலும் மடிக்கக்கூடிய சாதனங்களிலும் இரண்டு பகுதி எடிட்டர், கட்டுப்பாடுகளுக்கு அருகில் நேரலை முன்னோட்டத்துடன்.",
+                    "➕ மிகப் பெரிய திரைகளில், அமைப்புகள், அறிமுகம், ஓப்பன் சோர்ஸ் நன்றிகள் ஆகியவை முழுப் பக்கமாக அல்லாமல், எடிட்டரின் மேல் மிதக்கும் அட்டையாகத் திறக்கும்.",
+                    "➕ “தீம்” அமைப்பு (சிஸ்டம், லைட் அல்லது டார்க்) மற்றும் “மொழி” அமைப்பு, இரண்டும் உங்கள் சாதன அமைப்புகளைச் சாராதவை.",
+                    "➕ Billboard இப்போது ஆங்கிலத்துடன் ஜெர்மன், ஸ்பானிஷ், ரஷ்யன், அரபு (முழுமையான வலமிருந்து இடமான தளவமைப்புடன்) ஆகிய மொழிகளிலும் கிடைக்கிறது.",
+                    "➕ மறுவடிவமைக்கப்பட்ட “அறிமுகம்” திரை, அதற்கென “ஓப்பன் சோர்ஸ் நன்றிகள்” பக்கமும் “பிற ஆப்ஸ்” பகுதியும் உண்டு.",
+                    "➕ தட்டல்களுக்கும் சைகைகளுக்கும் விருப்பத்தேர்வான ஹாப்டிக் பின்னூட்டம், மேலும் உங்கள் உரையையோ நிறங்களையோ ஒருபோதும் உள்ளடக்காத, நீங்கள் முடக்கக்கூடிய, தனியுரிமையை மதிக்கும் பகுப்பாய்வு. ஒவ்வொன்றுக்கும் அமைப்புகளில் ஒரு சுவிட்ச் உண்டு.",
+                    "➕ ஆப்ஸ் முழுவதும் விரிவான ஸ்கிரீன் ரீடர் (TalkBack) ஆதரவு.",
+                    "➕ Android 17 ஆதரவு.",
+                    "➕ சாதனத்தில் உள்ள AI அசிஸ்டண்ட் (Gemini போன்றது) உங்களுக்காகப் பலகைகளை உருவாக்கலாம்: லேயர்களைச் சேர்க்கலாம், திருத்தலாம், அகற்றலாம், திசையமைப்பை அமைக்கலாம், புதிய பலகைகளைத் தொடங்கலாம், அவற்றை உலாவலாம், சேமிக்கலாம், உங்கள் தொகுப்பை நிர்வகிக்கலாம், சேமித்தவற்றை நீக்கலாம். ஒவ்வொரு முறையும் ஒரு முன்னோட்டம் காட்டப்படும். ஆப்ஸின் அதே வரம்புகள் இதற்கும் பொருந்தும், எனவே எஃபெக்ட்களுக்கும் தனிப்பயன் நிறங்களுக்கும் “மேம்பட்ட லேயர்கள்” அன்லாக் தேவை.",
+                    "🔨 பழைய ஒற்றை “வரலாறு” பட்டியலுக்குப் பதிலாக இப்போது “சமீபத்தியவை” மற்றும் “தொகுப்பு” உள்ளன, இலவசக் கொள்ளளவு 3-இலிருந்து 10 ஆக உயர்ந்துள்ளது.",
+                    "🔨 ஆப்ஸுக்குள் இருந்த பழைய நன்கொடை அகற்றப்பட்டது, கொள்ளளவு இப்போது புதிய “மேம்பட்ட லேயர்கள்” அன்லாக்குடன் ஒருமுறை வாங்கும் விருப்பமாக உள்ளது.",
+                ],
+                "2.1.1": [
+                    "➕ Android 16 ஆதரவு",
+                    "➖ Android 5 மற்றும் 5.1-க்கான ஆதரவு நீக்கப்பட்டது",
+                ],
+                "2.0.3": [
+                    "➕ Android 15 ஆதரவு",
+                ],
+                "2.0.1": [
+                    "➕ Android 14 ஆதரவு",
+                ],
+                "2.0": [
+                    "🔨 முழு ஆப்ஸும் புதிய வடிவமைப்புடன் அடியிலிருந்து மீண்டும் உருவாக்கப்பட்டது",
+                    "➕ முன்பு பயன்படுத்திய உள்ளீடுகளின் பட்டியல்",
+                    "➕ Android 12 மற்றும் 13 ஆதரவு",
+                    "➕ டேப்லெட் மற்றும் மடிக்கக்கூடிய சாதனங்களுக்கான ஆதரவு",
+                ],
+                "1.4.1": [
+                    "🔨 அதிக அடர்த்தித் திரை கொண்ட சாதனங்களில் அகலவாக்குத் தளவமைப்பு சரிசெய்யப்பட்டது",
+                ],
+                "1.4": [
+                    "➕ டேப்லெட் தளவமைப்புக்கான ஆரம்பகட்ட ஆதரவு",
+                    "🔨 அகலவாக்கில் உருவாக்கும் திரை ஸ்க்ரோல் ஆகாத சிக்கல் சரிசெய்யப்பட்டது.",
+                ],
+                "1.3": [
+                    "➕ Android 11-க்கான ஆரம்பகட்ட ஆதரவு",
+                    "➕ திரையில் கட்அவுட் உள்ள சாதனங்களில் முழுத்திரை ஆதரவு",
+                ],
+                "1.2.5": [
+                    "🔨 உள்ளீட்டுப் புலத்தின் அகலத்தை விட அதிகமான உரையை உள்ளிடும் வசதி சரிசெய்யப்பட்டது.",
+                    "➖ ஈமோஜிகளைச் சரியாகக் காட்டுவதற்கான மாற்று வழி அகற்றப்பட்டது, ஏனெனில் அதனால் சில விதிவிலக்கான சூழல்களைக் கையாள முடியவில்லை.",
+                ],
+                "1.2.2": [
+                    "🔨 எண் கீபோர்டில் பின்ன எண்களையோ குறியுடன் கூடிய எண்களையோ உள்ளிட முடியாத சிக்கல் சரிசெய்யப்பட்டது",
+                    "➕ கீபோர்டில் Enter அழுத்தினால் முழுத்திரைக்குச் செல்லும் வசதி சேர்க்கப்பட்டது",
+                ],
+                "1.2.1": [
+                    "🔨 ஒரே ஒரு ஈமோஜி மட்டும் பயன்படுத்தப்படும்போது அது காட்டப்படும் விதம் சரிசெய்யப்பட்டது",
+                    "➕ கீபோர்டு வகை விருப்பங்கள் சேர்க்கப்பட்டன",
+                    "➕ திசையமைப்பையும் கீபோர்டு விருப்பங்களையும் சேமிக்கும் வசதி சேர்க்கப்பட்டது.",
                 ],
             },
         },
@@ -906,6 +2007,11 @@ module.exports = {
                 "Neue Option „Entwickler kontaktieren“ unter „Über“ öffnet deine E-Mail-App",
             ],
             changelog: {
+                "2.4": [
+                    "➕ Unter Android 11 und älter nutzen Menüs, Dialoge und die untere Leiste die Farben der App",
+                    "🔨 Absturz behoben, wenn eine Benachrichtigung genau beim Beenden des Hintergrunddienstes eintraf",
+                    "🔨 Absturz während der automatischen Android-Sicherung behoben",
+                ],
                 "2.3": [
                     "➕ Neue Sprachen: Niederländisch, Chinesisch (vereinfacht), Malaiisch und Tamil",
                     "➕ Start warnt, wenn der Benachrichtigungszugriff ausgeschaltet ist, mit einer Schaltfläche zur Einstellung, die ihn wieder einschaltet",
@@ -1012,6 +2118,11 @@ module.exports = {
                 "خيار جديد «مراسلة المطوّر» في شاشة «حول التطبيق» يفتح تطبيق بريدك",
             ],
             changelog: {
+                "2.4": [
+                    "➕ على Android 11 والإصدارات الأقدم، تستخدم القوائم ومربعات الحوار والشريط السفلي ألوان التطبيق",
+                    "🔨 إصلاح تعطّل عند وصول إشعار لحظة توقّف الخدمة في الخلفية",
+                    "🔨 إصلاح تعطّل أثناء النسخ الاحتياطي التلقائي في Android",
+                ],
                 "2.3": [
                     "➕ لغات جديدة: الهولندية والصينية المبسطة والملايوية والتاميلية",
                     "➕ تحذّرك الشاشة الرئيسية عند إيقاف الوصول إلى الإشعارات، مع زر يفتح الإعداد لتشغيله من جديد",
@@ -1114,6 +2225,11 @@ module.exports = {
                 "Nueva opción «Contactar al desarrollador» en Acerca de abre tu app de correo",
             ],
             changelog: {
+                "2.4": [
+                    "➕ En Android 11 y anteriores, los menús, los diálogos y la barra inferior usan los colores de la app",
+                    "🔨 Corregido un cierre al llegar una notificación justo cuando se detenía el servicio en segundo plano",
+                    "🔨 Corregido un cierre durante la copia de seguridad automática de Android",
+                ],
                 "2.3": [
                     "➕ Nuevos idiomas: neerlandés, chino (simplificado), malayo y tamil",
                     "➕ Inicio avisa cuando el acceso a las notificaciones está desactivado, con un botón al ajuste que lo vuelve a activar",
@@ -1218,6 +2334,11 @@ module.exports = {
                 "Новый пункт «Связаться с разработчиком» в разделе «О приложении» открывает почту",
             ],
             changelog: {
+                "2.4": [
+                    "➕ На Android 11 и более ранних версиях меню, диалоги и нижняя панель используют цвета приложения",
+                    "🔨 Исправлен сбой, когда уведомление приходило в момент остановки фоновой службы",
+                    "🔨 Исправлен сбой во время автоматического резервного копирования Android",
+                ],
                 "2.3": [
                     "➕ Новые языки: нидерландский, китайский (упрощённый), малайский и тамильский",
                     "➕ Главный экран предупреждает, если доступ к уведомлениям выключен, и даёт кнопку к настройке, которая его включает",
@@ -1309,6 +2430,474 @@ module.exports = {
                     "🔨 Удалён лишний код",
                 ],
                 "1.0.0": ["✨ Первый выпуск"],
+            },
+        },
+        nl: {
+            description:
+                "Kies een permanente melding en houd die verborgen zolang de app geïnstalleerd is.",
+            highlights: [
+                "**Let op: de app wordt gratis, met een optionele in-app-aankoop.** Heb je hem al gekocht, open dan het scherm Instellingen en log in. Zo gaat je aankoop mee en houd je elke premiumfunctie gratis, zonder tweede aankoop.",
+                "Gebruik assistenten op je apparaat, zoals Gemini, om meldingen met je stem te bekijken, verbergen of tonen, zonder de app te openen (Android 16+)",
+                "De nieuwe optie “Contact opnemen met de ontwikkelaar” in Over opent je e-mailapp",
+            ],
+            changelog: {
+                "2.4": [
+                    "➕ Op Android 11 en ouder gebruiken menu's, dialoogvensters en de onderste balk de kleuren van de app",
+                    "🔨 Crash opgelost wanneer een melding binnenkwam op het moment dat de achtergronddienst stopte",
+                    "🔨 Crash opgelost tijdens de automatische back-up van Android",
+                ],
+                "2.3": [
+                    "➕ Nieuwe talen: Nederlands, Chinees (vereenvoudigd), Maleis en Tamil",
+                    "➕ Het startscherm waarschuwt als de toegang tot meldingen uit staat, met een knop naar de instelling om die weer aan te zetten",
+                    "➕ Sleep op grote schermen een melding naar het startscherm om hem te verbergen",
+                    "🛠️ Op grote schermen openen Geschiedenis, Instellingen, Over en Licenties als een kaart die je omlaag kunt vegen om te sluiten",
+                    "🔨 Back-up werkt weer: verborgen meldingen en instellingen komen terug na een herinstallatie of op een nieuwe telefoon",
+                    "🔨 Een melding die je opnieuw toont, wordt later die dag niet weer verborgen",
+                    "🔨 Een verborgen melding tonen werkt ook als de meldingsservice niet actief is",
+                    "🔨 De updatebalk blijft niet meer hangen op “Update downloaden…”",
+                    "🔨 Fouten in de meldingsservice laten de app niet meer crashen en stoppen het verbergen niet meer",
+                    "🔨 Crashes opgelost bij twee keer snel terugtikken en bij het openen van een link zonder browser",
+                    "🔨 Dialoogvensters blijven open als je het scherm draait, en TalkBack benoemt de knoppen met alleen een pictogram",
+                ],
+                "2.2": [
+                    "➕ Gebruik assistenten op je apparaat, zoals Gemini, om meldingen met je stem te bekijken, verbergen of tonen, zonder de app te openen (Android 16+)",
+                    "➕ De nieuwe optie “Contact opnemen met de ontwikkelaar” in Over opent je e-mailapp, met adres en onderwerp al ingevuld",
+                    "➕ Heb je de app gekocht voordat hij gratis werd? Een balk op elk scherm wijst je nu op het inloggen waarmee je aankoop meegaat, en Instellingen opent daar geen dialoogvenster meer over als je erheen gaat",
+                    "🛠️ Het scherm Licenties vermeldt elke meegeleverde bibliotheek, en elk item linkt naar het bijbehorende project",
+                    "🔨 De verbergingsgeschiedenis toont een echte duur (“6 u, 12 min”) in plaats van een stopwatchtijd",
+                    "🔨 Knoppen in een gescrolde lijst reageren weer altijd op tikken",
+                    "🔨 De lijst Andere apps in Over behoudt de hoogtepunten, en het geanimeerde label daarvan verbruikt minder batterij",
+                ],
+                "2.1": [
+                    "➕ De app is nu beschikbaar in het Duits, Arabisch, Spaans en Russisch. Kies je taal in Instellingen (Android 13+)",
+                    "➕ Thema-optie: licht, donker of systeem, met een vloeiende kleurovergang",
+                    "➕ Subtiele haptische feedback bij tikken en schakelaars in de hele app",
+                    "➕ Ondersteuning voor tablets en vouwbare toestellen, met panelen naast elkaar op grote schermen",
+                    "🛠️ Sneller opstarten en soepeler scrollen",
+                    "🛠️ De lijst Over → Andere apps wordt nu automatisch bijgewerkt, werkt offline en heeft knoppen voor Installeren/Openen/Website",
+                    "🛠️ Mediameldingen staan niet meer in het keuzescherm, omdat de app ze niet betrouwbaar kan verbergen",
+                ],
+                "2.0": [
+                    "✨ Volledig herschreven met moderne technologie",
+                    "➕ In-app-updates: installeer de nieuwste versie rechtstreeks vanuit de app",
+                    "➕ Privacyinstelling om anonieme analyse uit te zetten",
+                    "➕ Betere indelingen voor tablets en grote schermen",
+                    "➕ Ondersteuning voor Android 17",
+                    "🔨 Crash bij het opstarten opgelost",
+                    "🔨 Opgelost dat de toestemmingsstatus niet werd vernieuwd na het verlaten van de instellingen",
+                ],
+                "1.8.1": [
+                    "➕ Ondersteuning voor Android 16",
+                    "➕ Duitse vertaling toegevoegd",
+                    "🔨 Spelfouten verbeterd",
+                ],
+                "1.7": [
+                    "➕ Ondersteuning voor Android 15",
+                ],
+                "1.6": [
+                    "➕ Ondersteuning voor Android 13",
+                    "➕ Optie om alle gegevens van de melding in de logs op te nemen, ook als die gevoelig kunnen zijn",
+                    "🔨 Bug opgelost waardoor een melding niet werd verborgen nadat je die had gekozen",
+                    "✨ Downloadgrootte van de app gehalveerd",
+                ],
+                "1.5": [
+                    "✨ Verdere aanpassingen aan het ontwerp, dichter bij Material You, maar (nog 😉) zonder dynamische kleuren",
+                    "➕ Verborgen meldingen weer tonen werkt beter, opnieuw starten is niet nodig",
+                    "➕ Geschiedenis van verborgen meldingen toegevoegd, te openen via Instellingen",
+                ],
+                "1.4": [
+                    "✨ Ontwerp van de app gemoderniseerd",
+                    "🔧 Logica bijgewerkt om beter met de melding om te gaan",
+                    "🔨 Opgelost dat namen en pictogrammen van apps niet konden worden geladen op Android 11",
+                    "🔨 Diverse bugfixes",
+                ],
+                "1.3.1": [
+                    "🔧 Je kunt nu naar het instellingenscherm “Batterijoptimalisatie” gaan om deze app daarvan uit te sluiten. Dat helpt om de melding verborgen te houden en kan het batterijverbruik verminderen",
+                ],
+                "1.3": [
+                    "🔨 Bug opgelost die crashes veroorzaakte",
+                    "🔧 Je kunt de ontwikkelaar nu de meldingen sturen die op dat moment aanwezig zijn, voor analyse, om de app te helpen verbeteren",
+                ],
+                "1.2": [
+                    "🔧 Ondersteuning toegevoegd voor Android 10 en 11",
+                ],
+                "1.1.4": [
+                    "✨ Ondersteuning toegevoegd voor gebarennavigatie van rand tot rand",
+                    "🔧 Afhankelijkheden bijgewerkt",
+                ],
+                "1.1.3": [
+                    "🔨 Meldingen worden betrouwbaarder verborgen",
+                ],
+                "1.1.2": [
+                    "🔧 Opgeslagen gegevens overgezet naar een databasesysteem",
+                    "🔨 Enkele bugs opgelost",
+                    "🔧 Prestaties verbeterd",
+                ],
+                "1.0.3": [
+                    "🔧Betere herkenning van permanente meldingen toegevoegd",
+                ],
+                "1.0.2": [
+                    "🔨Opgelost dat de lijst steeds omlaag scrolde als een of meer meldingen heel vaak werden bijgewerkt",
+                ],
+                "1.0.1": [
+                    "🔧Verduidelijkende tekst toegevoegd",
+                    "🔨Formulering van enkele dialoogvensters aangepast",
+                    "🔨Overbodige code verwijderd",
+                ],
+                "1.0.0": [
+                    "✨ Eerste release",
+                ],
+            },
+        },
+        zh: {
+            description:
+                "选择一条常驻通知，只要应用保持安装，它就会一直隐藏。",
+            highlights: [
+                "**请注意：本应用即将改为免费，并提供可选的应用内购买**。如果你已经购买，请打开“设置”页面并登录，这样你的购买就会保留，所有高级功能都可继续免费使用，无需再次购买。",
+                "使用 Gemini 等设备端助理，无需打开应用，即可通过语音列出、隐藏或显示通知（Android 16+）",
+                "“关于”页面新增“联系开发者”选项，点按即可打开电子邮件应用",
+            ],
+            changelog: {
+                "2.4": [
+                    "➕ 在 Android 11 及更低版本上，菜单、对话框和底部栏采用应用的配色",
+                    "🔨 修复了后台服务停止时恰好收到通知导致的崩溃问题",
+                    "🔨 修复了 Android 自动备份期间的崩溃问题",
+                ],
+                "2.3": [
+                    "➕ 新增语言：荷兰语、简体中文、马来语和泰米尔语",
+                    "➕ 通知访问权限关闭时，主页会发出提醒，并提供按钮直达可重新开启权限的设置",
+                    "➕ 在大屏设备上，将通知拖到主页即可隐藏",
+                    "🛠️ 在大屏设备上，隐藏记录、“设置”“关于”和“许可证”以卡片形式打开，向下滑动即可关闭",
+                    "🔨 备份功能恢复正常：重新安装或换新手机后，已隐藏的通知和设置会恢复",
+                    "🔨 重新显示的通知，当天不会再次被隐藏",
+                    "🔨 即使通知服务未在运行，也可以显示已隐藏的通知",
+                    "🔨 更新栏不再卡在“正在下载更新”",
+                    "🔨 通知服务出错时，不再导致应用崩溃或停止隐藏通知",
+                    "🔨 修复了快速点按两次返回，以及在没有浏览器的设备上打开链接时的崩溃问题",
+                    "🔨 旋转屏幕时对话框保持打开，TalkBack 会读出纯图标按钮的名称",
+                ],
+                "2.2": [
+                    "➕ 使用 Gemini 等设备端助理，无需打开应用，即可通过语音列出、隐藏或显示通知（Android 16+）",
+                    "➕ “关于”页面新增“联系开发者”选项，点按即可打开电子邮件应用，并自动填好收件地址和主题",
+                    "➕ 如果你在应用改为免费之前就已购买，现在每个页面都会有一个提示栏，引导你登录以保留购买；进入“设置”时不再弹出相关对话框",
+                    "🛠️ “许可证”页面列出所有内置的库，每个条目都附有项目链接",
+                    "🔨 隐藏记录现在显示实际时长（“6 小时 12 分钟”），不再像秒表读数",
+                    "🔨 列表滚动后，其中的按钮不再出现点按无响应的情况",
+                    "🔨 “关于”页面中的“其他应用”列表会保留亮点内容，其动画标签也更省电",
+                ],
+                "2.1": [
+                    "➕ 应用现已支持德语、阿拉伯语、西班牙语和俄语。可在“设置”中选择语言（Android 13+）",
+                    "➕ 主题选项：浅色、深色或跟随系统，切换时颜色平滑过渡",
+                    "➕ 在应用各处点按和切换开关时，提供细腻的触感反馈",
+                    "➕ 支持平板电脑和折叠屏设备，大屏幕上采用并排双窗格",
+                    "🛠️ 启动更快，滚动更流畅",
+                    "🛠️ “关于”→“其他应用”列表现在会自动更新，可离线使用，并新增“安装”/“打开”/“网站”按钮",
+                    "🛠️ 媒体通知不再出现在选择页面中，因为应用无法可靠地隐藏它们",
+                ],
+                "2.0": [
+                    "✨ 采用现代技术全面重写",
+                    "➕ 应用内更新：直接在应用中安装最新版本",
+                    "➕ 新增隐私设置，可停用匿名分析",
+                    "➕ 优化了平板电脑和大屏幕上的布局",
+                    "➕ 支持 Android 17",
+                    "🔨 修复了启动时的崩溃问题",
+                    "🔨 修复了离开设置后权限状态不刷新的问题",
+                ],
+                "1.8.1": [
+                    "➕ 支持 Android 16",
+                    "➕ 新增德语翻译",
+                    "🔨 修正了拼写错误",
+                ],
+                "1.7": [
+                    "➕ 支持 Android 15",
+                ],
+                "1.6": [
+                    "➕ 支持 Android 13",
+                    "➕ 新增选项，可在日志中包含通知的所有数据，即使其中可能有敏感信息",
+                    "🔨 修复了选择通知后未能将其隐藏的问题",
+                    "✨ 应用下载大小减少一半",
+                ],
+                "1.5": [
+                    "✨ 进一步更新设计，更接近 Material You，但还没有动态取色（暂时 😉）",
+                    "➕ 改进了显示已隐藏通知的处理方式，无需重启",
+                    "➕ 新增通知隐藏记录，可通过“设置”查看",
+                ],
+                "1.4": [
+                    "✨ 更新了应用设计，更具现代感",
+                    "🔧 更新了逻辑，以便更好地处理通知",
+                    "🔨 修复了在 Android 11 上无法加载应用名称和图标的问题",
+                    "🔨 修复了多项问题",
+                ],
+                "1.3.1": [
+                    "🔧 新增前往“电池优化”设置页面的入口，方便将本应用从中移除。这有助于让通知保持隐藏，并可能减少耗电",
+                ],
+                "1.3": [
+                    "🔨 修复了崩溃问题",
+                    "🔧 新增向开发者发送当前通知以供分析的功能，帮助改进应用",
+                ],
+                "1.2": [
+                    "🔧 新增对 Android 10 和 11 的支持",
+                ],
+                "1.1.4": [
+                    "✨ 新增对全面屏手势导航的支持",
+                    "🔧 更新依赖项",
+                ],
+                "1.1.3": [
+                    "🔨 修复了隐藏通知不够可靠的问题",
+                ],
+                "1.1.2": [
+                    "🔧 已保存的数据改用数据库系统存储",
+                    "🔨 修复了一些问题",
+                    "🔧 提升了性能",
+                ],
+                "1.0.3": [
+                    "🔧改进了对常驻通知的检测",
+                ],
+                "1.0.2": [
+                    "🔨修复了通知高频更新时列表反复向下滚动的问题",
+                ],
+                "1.0.1": [
+                    "🔧新增了一些说明文字",
+                    "🔨修改了部分对话框的措辞",
+                    "🔨移除了不必要的代码",
+                ],
+                "1.0.0": [
+                    "✨ 首次发布",
+                ],
+            },
+        },
+        ms: {
+            description:
+                "Pilih pemberitahuan berterusan dan pastikan ia kekal tersembunyi selagi apl ini dipasang.",
+            highlights: [
+                "**Makluman: apl ini akan menjadi percuma dengan pembelian dalam apl pilihan.** Jika anda sudah membelinya, buka skrin Tetapan dan log masuk supaya pembelian anda dibawa bersama dan anda mengekalkan setiap ciri premium secara percuma, tanpa perlu membeli kali kedua.",
+                "Gunakan pembantu pada peranti seperti Gemini untuk menyenaraikan, menyembunyikan atau menunjukkan pemberitahuan melalui suara, tanpa membuka apl (Android 16+)",
+                "Pilihan baharu “Hubungi pembangun” dalam Perihal membuka apl e-mel anda",
+            ],
+            changelog: {
+                "2.4": [
+                    "➕ Pada Android 11 dan lebih lama, menu, dialog dan bar bawah menggunakan warna apl",
+                    "🔨 Ranap dibetulkan apabila pemberitahuan tiba tepat ketika perkhidmatan latar belakang berhenti",
+                    "🔨 Ranap dibetulkan semasa sandaran automatik Android",
+                ],
+                "2.3": [
+                    "➕ Bahasa baharu: Belanda, Cina (Ringkas), Melayu dan Tamil",
+                    "➕ Laman utama memberi amaran apabila akses pemberitahuan dimatikan, dengan butang ke tetapan untuk menghidupkannya semula",
+                    "➕ Pada skrin besar, seret pemberitahuan ke Laman utama untuk menyembunyikannya",
+                    "🛠️ Pada skrin besar, Sejarah, Tetapan, Perihal dan Lesen dibuka sebagai kad yang boleh dileret ke bawah untuk ditutup",
+                    "🔨 Sandaran berfungsi semula: pemberitahuan tersembunyi dan tetapan kembali selepas pemasangan semula atau pada telefon baharu",
+                    "🔨 Pemberitahuan yang anda tunjukkan semula tidak disembunyikan lagi kemudian pada hari yang sama",
+                    "🔨 Menunjukkan pemberitahuan tersembunyi berfungsi walaupun perkhidmatan pemberitahuan tidak berjalan",
+                    "🔨 Bar kemas kini tidak lagi tersekat pada “Memuat turun kemas kini”",
+                    "🔨 Ralat dalam perkhidmatan pemberitahuan tidak lagi menyebabkan apl ranap atau menghentikan penyembunyian",
+                    "🔨 Ranap dibetulkan apabila mengetik kembali dua kali dengan pantas atau membuka pautan tanpa pelayar",
+                    "🔨 Dialog kekal terbuka apabila anda memutar skrin, dan TalkBack menyebut nama butang yang hanya mempunyai ikon",
+                ],
+                "2.2": [
+                    "➕ Gunakan pembantu pada peranti seperti Gemini untuk menyenaraikan, menyembunyikan atau menunjukkan pemberitahuan melalui suara, tanpa membuka apl (Android 16+)",
+                    "➕ Pilihan baharu “Hubungi pembangun” dalam Perihal membuka apl e-mel anda, dengan alamat dan subjek sudah diisi",
+                    "➕ Jika anda membeli apl ini sebelum ia menjadi percuma, bar pada setiap skrin kini menunjukkan tempat untuk log masuk bagi membawa pembelian anda bersama, dan Tetapan tidak lagi membuka dialog tentangnya apabila anda masuk",
+                    "🛠️ Skrin Lesen menyenaraikan setiap pustaka yang disertakan, dan setiap entri mempunyai pautan ke projeknya",
+                    "🔨 Sejarah penyembunyian menunjukkan tempoh sebenar (“6 jam, 12 min”) dan bukannya bacaan jam randik",
+                    "🔨 Butang dalam senarai yang ditatal tidak lagi berhenti bertindak balas terhadap ketikan",
+                    "🔨 Senarai Aplikasi lain dalam Perihal mengekalkan sorotannya, dan label animasinya kurang menggunakan bateri",
+                ],
+                "2.1": [
+                    "➕ Apl kini tersedia dalam bahasa Jerman, Arab, Sepanyol dan Rusia. Pilih bahasa anda dalam Tetapan (Android 13+)",
+                    "➕ Pilihan tema: cerah, gelap atau ikut sistem, dengan peralihan warna yang lancar",
+                    "➕ Maklum balas haptik yang halus pada ketikan dan suis di seluruh apl",
+                    "➕ Sokongan tablet dan peranti boleh lipat, dengan anak tetingkap bersebelahan pada skrin besar",
+                    "🛠️ Permulaan yang lebih pantas dan tatalan yang lebih lancar",
+                    "🛠️ Senarai Perihal → Aplikasi lain kini dikemas kini secara automatik, berfungsi di luar talian dan mempunyai butang Pasang/Buka/Laman web",
+                    "🛠️ Pemberitahuan media tidak lagi muncul pada skrin pemilihan, kerana apl tidak dapat menyembunyikannya dengan pasti",
+                ],
+                "2.0": [
+                    "✨ Ditulis semula sepenuhnya dengan teknologi moden",
+                    "➕ Kemas kini dalam apl: pasang versi terkini terus daripada apl",
+                    "➕ Tetapan privasi untuk menarik diri daripada analitik tanpa nama",
+                    "➕ Reka letak yang lebih baik untuk tablet dan skrin besar",
+                    "➕ Sokongan untuk Android 17",
+                    "🔨 Ranap semasa permulaan dibetulkan",
+                    "🔨 Status kebenaran yang tidak dikemas kini selepas keluar daripada tetapan dibetulkan",
+                ],
+                "1.8.1": [
+                    "➕ Sokongan untuk Android 16",
+                    "➕ Terjemahan bahasa Jerman ditambah",
+                    "🔨 Ejaan dibetulkan",
+                ],
+                "1.7": [
+                    "➕ Sokongan untuk Android 15",
+                ],
+                "1.6": [
+                    "➕ Sokongan untuk Android 13",
+                    "➕ Pilihan untuk menyertakan semua data daripada pemberitahuan dalam log, walaupun data itu mungkin sensitif",
+                    "🔨 Pepijat yang menyebabkan pemberitahuan tidak disembunyikan selepas dipilih dibetulkan",
+                    "✨ Saiz muat turun apl dikurangkan separuh",
+                ],
+                "1.5": [
+                    "✨ Lebih banyak kemas kini pada reka bentuk, lebih hampir dengan Material You, tetapi tiada warna dinamik (belum lagi 😉)",
+                    "➕ Pengendalian yang lebih baik apabila menunjukkan pemberitahuan tersembunyi, tanpa perlu dimulakan semula",
+                    "➕ Sejarah penyembunyian pemberitahuan ditambah dan boleh dibuka melalui Tetapan",
+                ],
+                "1.4": [
+                    "✨ Reka bentuk apl dikemas kini supaya lebih moden",
+                    "🔧 Logik dikemas kini untuk mengendalikan pemberitahuan dengan lebih baik",
+                    "🔨 Nama dan ikon apl yang tidak dapat dimuatkan pada Android 11 dibetulkan",
+                    "🔨 Pelbagai pembetulan pepijat",
+                ],
+                "1.3.1": [
+                    "🔧 Cara untuk pergi ke skrin tetapan “Pengoptimuman Bateri” ditambah supaya anda boleh mengalih keluar apl ini daripadanya. Ini membantu memastikan pemberitahuan kekal tersembunyi, dan mungkin mengurangkan penggunaan bateri",
+                ],
+                "1.3": [
+                    "🔨 Pepijat yang menyebabkan ranap dibetulkan",
+                    "🔧 Keupayaan untuk menghantar pemberitahuan yang ada pada masa ini kepada pembangun untuk dianalisis ditambah, bagi membantu memperbaik apl",
+                ],
+                "1.2": [
+                    "🔧 Sokongan untuk Android 10 dan 11 ditambah",
+                ],
+                "1.1.4": [
+                    "✨ Sokongan untuk navigasi gerak isyarat dari tepi ke tepi ditambah",
+                    "🔧 Kebergantungan dikemas kini",
+                ],
+                "1.1.3": [
+                    "🔨 Kebolehpercayaan penyembunyian pemberitahuan dibetulkan",
+                ],
+                "1.1.2": [
+                    "🔧 Data yang disimpan dipindahkan ke sistem pangkalan data",
+                    "🔨 Beberapa pepijat dibetulkan",
+                    "🔧 Prestasi dipertingkatkan",
+                ],
+                "1.0.3": [
+                    "🔧 Pengesanan pemberitahuan berterusan yang lebih baik ditambah",
+                ],
+                "1.0.2": [
+                    "🔨 Tatalan ke bawah yang berulang apabila pemberitahuan dikemas kini dengan kekerapan tinggi dibetulkan",
+                ],
+                "1.0.1": [
+                    "🔧 Beberapa teks penjelasan ditambah",
+                    "🔨 Kata-kata dalam beberapa dialog diubah",
+                    "🔨 Kod yang tidak diperlukan dibuang",
+                ],
+                "1.0.0": [
+                    "✨ Keluaran pertama",
+                ],
+            },
+        },
+        ta: {
+            description:
+                "ஒரு நிலையான அறிவிப்பைத் தேர்ந்தெடுங்கள், ஆப்ஸ் நிறுவப்பட்டிருக்கும் வரை அதை மறைத்தே வைத்திருங்கள்.",
+            highlights: [
+                "**கவனத்திற்கு: இந்த ஆப்ஸ் இலவசமாகிறது, விருப்பத்தேர்வான ஆப்ஸுக்குள் வாங்குதலுடன்.** நீங்கள் ஏற்கெனவே இதை வாங்கியிருந்தால், “அமைப்புகள்” திரையைத் திறந்து உள்நுழையுங்கள். நீங்கள் வாங்கியது அப்படியே தொடரும், எல்லா பிரீமியம் அம்சங்களும் இலவசமாகவே இருக்கும், மீண்டும் வாங்கத் தேவையில்லை.",
+                "ஆப்ஸைத் திறக்காமலேயே, Gemini போன்ற சாதனத்தில் உள்ள அசிஸ்டண்ட்கள் மூலம் குரல் வழியாக அறிவிப்புகளைப் பட்டியலிடலாம், மறைக்கலாம் அல்லது காட்டலாம் (Android 16+)",
+                "“பற்றி” திரையில் உள்ள புதிய “டெவலப்பரைத் தொடர்புகொள்” விருப்பம் உங்கள் மின்னஞ்சல் ஆப்ஸைத் திறக்கும்",
+            ],
+            changelog: {
+                "2.4": [
+                    "➕ Android 11 மற்றும் அதற்கு முந்தைய பதிப்புகளில், மெனுக்கள், உரையாடல்கள் மற்றும் கீழ்ப் பட்டி ஆப்ஸின் வண்ணங்களைப் பயன்படுத்தும்",
+                    "🔨 பின்னணிச் சேவை நிற்கும் நேரத்தில் அறிவிப்பு வந்தபோது ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது",
+                    "🔨 Android தானியங்கு காப்புப்பிரதியின்போது ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது",
+                ],
+                "2.3": [
+                    "➕ புதிய மொழிகள்: டச்சு, சீனம் (எளிதாக்கப்பட்டது), மலாய் மற்றும் தமிழ்",
+                    "➕ அறிவிப்பு அணுகல் முடக்கப்பட்டிருந்தால் முகப்பு எச்சரிக்கும், அதை மீண்டும் இயக்கும் அமைப்புக்கான பொத்தானுடன்",
+                    "➕ பெரிய திரைகளில், அறிவிப்பை முகப்புக்கு இழுத்தால் அது மறைக்கப்படும்",
+                    "🛠️ பெரிய திரைகளில், வரலாறு, அமைப்புகள், பற்றி, உரிமங்கள் ஆகியவை கீழே ஸ்வைப் செய்து மூடக்கூடிய அட்டையாகத் திறக்கும்",
+                    "🔨 காப்புப்பிரதி மீண்டும் செயல்படுகிறது: மறைக்கப்பட்ட அறிவிப்புகளும் அமைப்புகளும் மீண்டும் நிறுவிய பின்னும் புதிய ஃபோனிலும் திரும்பும்",
+                    "🔨 நீங்கள் மீண்டும் காட்டிய அறிவிப்பு அதே நாளில் பின்னர் மீண்டும் மறைக்கப்படாது",
+                    "🔨 அறிவிப்புச் சேவை இயங்காதபோதும், மறைக்கப்பட்ட அறிவிப்பைக் காட்டுவது செயல்படும்",
+                    "🔨 புதுப்பிப்புப் பட்டி இனி “பதிவிறக்கப்படுகிறது” நிலையில் சிக்காது",
+                    "🔨 அறிவிப்புச் சேவையில் ஏற்படும் பிழைகளால் ஆப்ஸ் இனி செயலிழக்காது, அறிவிப்புகளை மறைப்பதும் நிற்காது",
+                    "🔨 வேகமாக இருமுறை பின்செல்லும்போதும், உலாவி இல்லாமல் இணைப்பைத் திறக்கும்போதும் ஏற்படும் செயலிழப்புகள் சரிசெய்யப்பட்டன",
+                    "🔨 திரையைச் சுழற்றும்போது உரையாடல்கள் திறந்தே இருக்கும், ஐகான் மட்டுமே உள்ள பொத்தான்களின் பெயரை TalkBack வாசிக்கும்",
+                ],
+                "2.2": [
+                    "➕ ஆப்ஸைத் திறக்காமலேயே, Gemini போன்ற சாதனத்தில் உள்ள அசிஸ்டண்ட்கள் மூலம் குரல் வழியாக அறிவிப்புகளைப் பட்டியலிடலாம், மறைக்கலாம் அல்லது காட்டலாம் (Android 16+)",
+                    "➕ “பற்றி” திரையில் உள்ள புதிய “டெவலப்பரைத் தொடர்புகொள்” விருப்பம், முகவரியும் தலைப்பும் நிரப்பப்பட்ட நிலையில் உங்கள் மின்னஞ்சல் ஆப்ஸைத் திறக்கும்",
+                    "➕ ஆப்ஸ் இலவசமாவதற்கு முன்பே நீங்கள் அதை வாங்கியிருந்தால், வாங்கியதைத் தொடரச் செய்யும் உள்நுழைவை இப்போது ஒவ்வொரு திரையிலும் உள்ள ஒரு பட்டி சுட்டிக்காட்டும். அமைப்புகளுக்குள் செல்லும்போது அது பற்றிய உரையாடல் இனி திறக்காது",
+                    "🛠️ “உரிமங்கள்” திரை, ஆப்ஸில் உள்ள எல்லா லைப்ரரிகளையும் பட்டியலிடும், ஒவ்வொரு பதிவும் அதன் திட்டத்திற்கு இணைக்கப்பட்டுள்ளது",
+                    "🔨 மறைத்த வரலாறு, ஸ்டாப்வாட்ச் அளவீட்டுக்குப் பதிலாக உண்மையான கால அளவைக் காட்டும் (“6 மணிநேரம், 12 நிமிடம்”)",
+                    "🔨 ஸ்க்ரோல் செய்த பட்டியலில் உள்ள பொத்தான்கள் இனி தட்டல்களுக்குப் பதிலளிப்பதை நிறுத்தாது",
+                    "🔨 “பற்றி” திரையில் உள்ள “பிற ஆப்ஸ்” பட்டியலில் சிறப்பம்சங்கள் மறையாமல் இருக்கும், அதன் அனிமேஷன் லேபிள் குறைவான பேட்டரியைப் பயன்படுத்தும்",
+                ],
+                "2.1": [
+                    "➕ ஆப்ஸ் இப்போது ஜெர்மன், அரபு, ஸ்பானிஷ் மற்றும் ரஷ்யன் மொழிகளில் கிடைக்கிறது. அமைப்புகளில் உங்கள் மொழியைத் தேர்ந்தெடுக்கலாம் (Android 13+)",
+                    "➕ தீம் விருப்பம்: வெளிர், அடர் அல்லது சிஸ்டத்தைப் பின்பற்றுதல், மென்மையான வண்ண மாற்றத்துடன்",
+                    "➕ ஆப்ஸ் முழுவதும் தட்டல்களுக்கும் சுவிட்சுகளுக்கும் மென்மையான அதிர்வு பின்னூட்டம்",
+                    "➕ டேப்லெட் மற்றும் மடிக்கக்கூடிய சாதனங்களுக்கான ஆதரவு, பெரிய திரைகளில் அருகருகே இரண்டு பலகங்களுடன்",
+                    "🛠️ வேகமான தொடக்கம், மென்மையான ஸ்க்ரோலிங்",
+                    "🛠️ “பற்றி” → “பிற ஆப்ஸ்” பட்டியல் இப்போது தானாகப் புதுப்பிக்கப்படும், ஆஃப்லைனிலும் செயல்படும், மேலும் “நிறுவு”/“திற”/“இணையதளம்” பொத்தான்களைக் கொண்டுள்ளது",
+                    "🛠️ மீடியா அறிவிப்புகளை ஆப்ஸால் நம்பகமாக மறைக்க முடியாததால், அவை இனி தேர்வுத் திரையில் தோன்றாது",
+                ],
+                "2.0": [
+                    "✨ நவீனத் தொழில்நுட்பங்களுடன் முழுமையாக மீண்டும் எழுதப்பட்டது",
+                    "➕ ஆப்ஸுக்குள்ளேயே புதுப்பிப்புகள்: சமீபத்திய பதிப்பை ஆப்ஸிலிருந்தே நிறுவலாம்",
+                    "➕ அநாமதேயப் பகுப்பாய்விலிருந்து விலகுவதற்கான தனியுரிமை அமைப்பு",
+                    "➕ டேப்லெட்களுக்கும் பெரிய திரைகளுக்கும் மேம்பட்ட தளவமைப்புகள்",
+                    "➕ Android 17 ஆதரவு",
+                    "🔨 ஆப்ஸ் தொடங்கும்போது ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது",
+                    "🔨 அமைப்புகளை விட்டு வெளியேறிய பின் அனுமதி நிலை புதுப்பிக்கப்படாத சிக்கல் சரிசெய்யப்பட்டது",
+                ],
+                "1.8.1": [
+                    "➕ Android 16 ஆதரவு",
+                    "➕ ஜெர்மன் மொழிபெயர்ப்பு சேர்க்கப்பட்டது",
+                    "🔨 எழுத்துப்பிழைகள் சரிசெய்யப்பட்டன",
+                ],
+                "1.7": [
+                    "➕ Android 15 ஆதரவு",
+                ],
+                "1.6": [
+                    "➕ Android 13 ஆதரவு",
+                    "➕ முக்கியமான தனிப்பட்ட தகவலாக இருக்கலாம் என்றாலும், அறிவிப்பின் எல்லாத் தரவையும் பதிவுகளில் சேர்ப்பதற்கான விருப்பம்",
+                    "🔨 அறிவிப்பைத் தேர்ந்தெடுத்த பின்னும் அது மறைக்கப்படாத பிழை சரிசெய்யப்பட்டது",
+                    "✨ ஆப்ஸின் பதிவிறக்க அளவு பாதியாகக் குறைக்கப்பட்டது",
+                ],
+                "1.5": [
+                    "✨ வடிவமைப்பில் மேலும் மாற்றங்கள், Material You-க்கு இன்னும் நெருக்கமாக, ஆனால் டைனமிக் வண்ணங்கள் இல்லை (இப்போதைக்கு 😉)",
+                    "➕ மறைக்கப்பட்ட அறிவிப்பைக் காட்டுவது மேம்படுத்தப்பட்டது, மறுதொடக்கம் தேவையில்லை",
+                    "➕ அறிவிப்புகளை மறைத்த வரலாறு சேர்க்கப்பட்டது, அதை அமைப்புகள் வழியாக அணுகலாம்",
+                ],
+                "1.4": [
+                    "✨ ஆப்ஸின் வடிவமைப்பு மேலும் நவீனமாகப் புதுப்பிக்கப்பட்டது",
+                    "🔧 அறிவிப்பைச் சிறப்பாகக் கையாளும் வகையில் செயல்முறை புதுப்பிக்கப்பட்டது",
+                    "🔨 Android 11-இல் ஆப்ஸ் பெயர்களையும் ஐகான்களையும் ஏற்ற முடியாத சிக்கல் சரிசெய்யப்பட்டது",
+                    "🔨 பல்வேறு பிழைத் திருத்தங்கள்",
+                ],
+                "1.3.1": [
+                    "🔧 “பேட்டரி மேம்படுத்தல்” அமைப்புகள் திரைக்குச் சென்று அதிலிருந்து இந்த ஆப்ஸை நீக்கும் வழி சேர்க்கப்பட்டது. இது அறிவிப்பைத் தொடர்ந்து மறைத்து வைக்க உதவும், பேட்டரி பயன்பாட்டையும் குறைக்கக்கூடும்",
+                ],
+                "1.3": [
+                    "🔨 செயலிழப்பை ஏற்படுத்திய பிழை சரிசெய்யப்பட்டது",
+                    "🔧 ஆப்ஸை மேம்படுத்த உதவ, தற்போதுள்ள அறிவிப்பைப் பகுப்பாய்வுக்காக டெவலப்பருக்கு அனுப்பும் வசதி சேர்க்கப்பட்டது",
+                ],
+                "1.2": [
+                    "🔧 Android 10 மற்றும் 11 ஆதரவு சேர்க்கப்பட்டது",
+                ],
+                "1.1.4": [
+                    "✨ திரையின் விளிம்பு முதல் விளிம்பு வரையிலான காட்சிக்கும் சைகை வழிசெலுத்தலுக்கும் ஆதரவு சேர்க்கப்பட்டது",
+                    "🔧 சார்பு லைப்ரரிகள் புதுப்பிக்கப்பட்டன",
+                ],
+                "1.1.3": [
+                    "🔨 அறிவிப்பை மறைப்பதன் நம்பகத்தன்மை சரிசெய்யப்பட்டது",
+                ],
+                "1.1.2": [
+                    "🔧 சேமிக்கப்பட்ட தரவு, தரவுத்தள அமைப்புக்கு மாற்றப்பட்டது",
+                    "🔨 சில பிழைகள் சரிசெய்யப்பட்டன",
+                    "🔧 செயல்திறன் மேம்படுத்தப்பட்டது",
+                ],
+                "1.0.3": [
+                    "🔧நிலையான அறிவிப்புகளைக் கண்டறிவது மேம்படுத்தப்பட்டது",
+                ],
+                "1.0.2": [
+                    "🔨அறிவிப்புகள் அடிக்கடி புதுப்பிக்கப்படும்போது பட்டியல் மீண்டும் மீண்டும் கீழே ஸ்க்ரோல் ஆன சிக்கல் சரிசெய்யப்பட்டது",
+                ],
+                "1.0.1": [
+                    "🔧சில விளக்க உரைகள் சேர்க்கப்பட்டன",
+                    "🔨சில உரையாடல்களின் சொற்கள் மாற்றப்பட்டன",
+                    "🔨தேவையற்ற குறியீடு அகற்றப்பட்டது",
+                ],
+                "1.0.0": [
+                    "✨ முதல் வெளியீடு",
+                ],
             },
         },
     },
@@ -1831,6 +3420,526 @@ module.exports = {
                     "➕ Живой предпросмотр с перетаскиваемым маркером света и редактированием множественного выбора",
                     "➕ Экспорт в PNG (прозрачный или с фоном), Android VectorDrawable XML, SVG и повторно редактируемый JSON проекта",
                     "➕ Открытие и сохранение проектов, отправка по ссылке и отмена/повтор (Ctrl/⌘+Z)",
+                ],
+            },
+        },
+        nl: {
+            description:
+                "Bouw belichte app-iconen in lagen uit vormen en materialen en exporteer ze als PNG voor Android en de Play Store.",
+            highlights: [
+                "Tientallen materialen, van matglas en chroom tot hout, marmer en denim, allemaal belicht door één lichtbron",
+                "Houd varianten naast elkaar en exporteer ze allemaal in één zip voor Android",
+            ],
+            changelog: {
+                "2.1.0": [
+                    "➕ Voeg vormen samen tot één object (Ctrl+G of “Merge”): één omtrek, één schaduw, en randen en textuur die over de verbindingen doorlopen, zodat een “#” van vier balken één stuk hout of marmer kan zijn. “Split” (Ctrl+Shift+G) maakt er weer losse vormen van",
+                    "➕ Elk materiaal en oppervlak volgt de omtrek van een samengevoegde vorm: stiksels, emailranden, viltpluis, matglas, gelei en reflecties. Gebogen oppervlakken, groeven en neon welven als een buis over elk deel",
+                    "➕ Bij het importeren van een VectorDrawable komt een omtrek die in meerdere rechthoeken uiteenvalt, zoals een “#”, binnen als één samengevoegde vorm",
+                    "🛠️ Een project dat met een nieuwere versie van de app is opgeslagen, opent niet meer met ontbrekende onderdelen: de app vraagt je in plaats daarvan de pagina opnieuw te laden",
+                ],
+                "2.0.0": [
+                    "✨ Volledig herschreven: Icon Recomposer is nu een editor voor belichte app-iconen in lagen. Bouw een icoon uit vormen, geef elke vorm een materiaal onder één scènelicht, houd meerdere varianten naast elkaar en exporteer ze als PNG voor Android en de Play Store",
+                    "➕ Vormeditor: plaats rechthoeken en ellipsen op een canvas van 108dp en verplaats, schaal en draai ze op het canvas, of stel een exacte positie, grootte, hoekradius en rotatie in. Selecteer meerdere vormen om ze samen te verplaatsen, dupliceren, herschikken of een andere stijl te geven",
+                    "➕ Eén scènelicht, met richting, sterkte van hoofd- en invullicht en tint, belicht elke vorm en de achtergrond. Elke vorm heeft een kleur, een materiaal, een oppervlak (vlak, hol, bol of groef), hoogte, dikte, afgeronde of afgeschuinde randen en een optionele gloed",
+                    "➕ Materialen in zes groepen: Basis (mat, glanzend, matglas, gelei, email, keramiek), Metaal (geborsteld, gestraald, chroom, goud, koper, geanodiseerd aluminium, gehamerd), Steen (marmer, graniet, terrazzo, leisteen, beton, stucwerk, gehouwen steen), Natuur (hout, kurk, leer, papier, karton), Stof (denim, canvas, vilt) en Speciaal (koolstofvezel, holografisch, neon). Texturen nemen de kleur van de vorm over, volgen de schaduwwerking en blijven op elke grootte scherp, en “Shuffle pattern” geeft een materiaal met patroon een nieuwe willekeurige indeling",
+                    "➕ Holle vormen: maak van een rechthoek een kader of van een ellips een ring, versleep een greep op het canvas om de wanddikte in te stellen en zie de vormen erachter door het gat",
+                    "➕ Reflecties: glanzende vormen kunnen een zacht, vervaagd spiegelbeeld tonen van de vormen die erop liggen, met instelbare sterkte en richting",
+                    "➕ Kruisingen voor geweven ontwerpen: kies waar twee vormen overlappen welke over de andere gaat, ongeacht de stapelvolgorde, zodat vormen kunnen vervlechten (A over B, B over C, C over A). “Level with its neighbors” voorkomt dat vormen die elkaar raken of in elkaar liggen schaduw op elkaar werpen",
+                    "➕ Varianten: houd meerdere versies van een icoon naast elkaar met live miniaturen, pas een bewerking op allemaal tegelijk toe, of kopieer gekozen onderdelen (geometrie, uiterlijk, kleuren, licht, achtergrond en meer) van de ene variant naar andere",
+                    "➕ Android-hulplijnen op het canvas voor de launcherweergave en de veilige zone, en voorgrond- en achtergrondlagen voor adaptieve iconen",
+                    "➕ Importeer een Android VectorDrawable om met een bestaand icoon te beginnen: eenvoudige vormen en omtrekken met rechte randen worden bewerkbare vormen, en de hele tekening blijft zichtbaar als overtrekvoorbeeld voor de rest",
+                    "➕ PNG-export voor één of alle varianten: Play Store 512 px, klassieke launchericonen in elke dichtheid, adaptieve icoonlagen met hun mipmap-anydpi-v26-XML en eigen formaten, met een optioneel masker in de vorm van een cirkel, afgerond vierkant of squircle. Meerdere bestanden worden gedownload als één zip, ingedeeld als een Android-map res/",
+                    "➕ Zoom tot 16× en verschuif het canvas, met “Zoom to selection” (Shift+2) en “Fit” (Shift+1). Het icoon blijft op elk zoomniveau scherp",
+                    "➕ Je werk wordt automatisch in de browser opgeslagen, en projecten kun je opslaan en openen als .icjson-bestanden, ook via slepen en neerzetten. De app vraagt om bevestiging voordat niet-opgeslagen wijzigingen worden vervangen, en een • in de tabbladtitel geeft ze aan",
+                    "➕ Een korte introductie bij het eerste bezoek (“Help” in de bovenste balk opent die opnieuw), een eenmalig “What's new” na elke update en een About-dialoogvenster met de versie, links en deze changelog",
+                    "➖ Export naar SVG en VectorDrawable, SVG-import en reliëflagen met verloop uit 1.x zijn verdwenen",
+                    "➖ Offline gebruik en installeren als app zijn verdwenen. Als je 1.x hebt geïnstalleerd, ga je automatisch over naar de nieuwe versie",
+                    "➖ Projectbestanden uit 1.x kunnen niet meer worden geopend",
+                ],
+                "1.8.0": [
+                    "➕ Externe bewerkingen volgen: in Chrome en Edge op de desktop zorgt “Watch external edits” er na het openen van een project voor dat de app het opnieuw laadt zodra een ander programma het bestand wijzigt. Handig om een project in een teksteditor te bewerken of met een script te genereren en het resultaat live te zien. Je zet het zelf aan, het stopt zodra je in de app zelf iets bewerkt, en zoom en positie blijven behouden bij het herladen",
+                    "➕ Als de app is geïnstalleerd, opent dubbelklikken op een .icjson-projectbestand in je bestandsbeheerder het in de app",
+                    "➕ Een specificatie van het projectbestandsformaat (PROJECT_FORMAT.md in de repository) beschrijft elk veld, bereik en elke standaardwaarde, zodat externe tools projecten kunnen genereren en bewerken",
+                    "🛠️ Projecten worden nu opgeslagen als .icjson in plaats van .json, en oudere .json-projecten kun je nog steeds openen. In Chrome en Edge overschrijft “Save” het bestand dat je hebt geopend in plaats van een duplicaat te downloaden, en een nieuwe knop “Save As…” schrijft een nieuw bestand. Als de browser dit niet ondersteunt of je geen toestemming geeft, downloadt “Save” net als voorheen een kopie",
+                ],
+                "1.7.2": [
+                    "🛠️ De knop “Install” verschijnt nu ook op Android-telefoons (Chrome en Edge) en installeert de app met een tik. De eigen installatiebanner van de browser wordt onderdrukt, zodat er één consistente knop is. Op iPhone en iPad installeer je nog steeds via het deelmenu van Safari en “Zet op beginscherm”",
+                ],
+                "1.7.1": [
+                    "🛠️ Anonieme gebruiksstatistieken leggen nu de appversie vast, zodat ik kan zien welke versies in gebruik zijn. Geen nieuwe persoonsgegevens; de versie staat al in de app",
+                ],
+                "1.7.0": [
+                    "➕ Je werk wordt automatisch opgeslagen: het huidige project wordt in je browser bewaard en hersteld als je de pagina opnieuw opent, zodat je verdergaat waar je was gebleven. Een gedeelde link openen toont nog steeds dat gedeelde ontwerp",
+                ],
+                "1.6.1": [
+                    "➕ Een knop “Install” in de bovenste balk: in desktopbrowsers die dit ondersteunen, verschijnt rechts van “Export” een knop “Install” die de app met een klik installeert, zonder automatische vraag of banner",
+                    "🛠️ Als geïnstalleerde desktop-app toont de bovenste balk het overbodige app-icoon en de naam niet meer (die staan al in de titelbalk van het venster); de versie blijft staan",
+                    "🔨 Alle knoppen in de bovenste balk hebben nu dezelfde hoogte (de overloopknop “⋯” was iets lager)",
+                ],
+                "1.6.0": [
+                    "➕ Installeerbaar en werkt offline (PWA): zet Icon Recomposer op je startscherm of bureaublad en het werkt volledig offline. Eenmaal geladen worden de hele app en je laatst gebruikte standaard in de cache bewaard, zodat de app zonder netwerk opent, en nieuwe versies kun je met één tik laden",
+                ],
+                "1.5.8": [
+                    "🛠️ Als het venster smal is, blijft de bovenste balk nu op één regel en gaan de items die niet passen naar een overloopmenu “⋯” (eerst “Privacy” en “Changelog”, dan “Import”, enzovoort), in plaats van rommelig over meerdere regels te lopen",
+                    "🔨 Het hele canvas is altijd zichtbaar: in lage of brede vensters schaalt het nu in beide richtingen mee met de beschikbare ruimte, zodat de boven- en onderkant niet meer worden afgesneden",
+                ],
+                "1.5.7": [
+                    "🔨 De telefoonindeling verbergt het canvas niet meer: de telefoonweergave is nu een normaal scrollende pagina met het canvas bovenaan vastgezet (altijd zichtbaar) en “Layers” en de inspector eronder, plus een vaste werkbalk waarvan de knoppen over meerdere regels lopen",
+                ],
+                "1.5.6": [
+                    "➕ Sneltoetsen voor opslaan en openen: Ctrl+S / ⌘S slaat het project op, en Ctrl+O / ⌘O opent een project of importeert een vectorbestand",
+                    "🛠️ Bredere zijpanelen (“Layers” van 240 naar 280px, inspector van 300 naar 360px) voor meer ademruimte",
+                ],
+                "1.5.5": [
+                    "➕ Zoom en verschuif het canvas: zoom met het muiswiel of door met twee vingers te knijpen (richting de aanwijzer, tot 8×, nooit kleiner dan passend), en verschuif door een leeg stuk canvas te slepen als je bent ingezoomd, met twee vingers te slepen of met de middelste muisknop te slepen. Dit verandert alleen de weergave, dus exports en het projectbestand blijven ongewijzigd",
+                ],
+                "1.5.4": [
+                    "➕ Druk op Esc om de laagselectie op te heffen. Als een besturingselement de focus heeft, verlaat de eerste Esc het veld en heft een tweede de selectie op; een open kleurkiezer of dialoogvenster sluit bij Esc als eerste",
+                    "🛠️ De vraag “Start a new document?” is nu een dialoogvenster in de app dat bij het donkere thema past, in plaats van het standaard bevestigingsvenster van de browser (Esc annuleert, Enter bevestigt)",
+                ],
+                "1.5.3": [
+                    "➕ Een link “Changelog” in de bovenste balk (naast “Privacy”) die de pagina “What's new” van de app opent",
+                ],
+                "1.5.2": [
+                    "➕ Een eenvoudigere manier om verlopen te maken: als je de vulling “Gradient” kiest, zie je nu eerst “Quick looks” die je met één klik toepast (“Top light”, “Glow”, “Sheen”, “Diagonal”, “Fade out”), een kleurenpaar “From”/“To” met een schakelaar “Fade” en een richtingsvlak (pijlen stellen een lineaire richting in, de stip in het midden maakt het verloop radiaal). De volledige editor met meerdere kleurstops (posities, alfa per stop, exacte coördinaten) staat nu onder het uitklapbare “Advanced” en blijft gesynchroniseerd. De eenvoudige regelaars passen de stijl van alle geselecteerde verlooplagen tegelijk aan",
+                    "🔨 De vuloptie “Gradient” is nu altijd zichtbaar: de keuze “Solid” / “Embossed” / “Gradient” staat nu op een eigen regel over de volle breedte, zodat “Gradient” niet meer wordt afgesneden aan de rechterrand van de inspector",
+                ],
+                "1.5.1": [
+                    "🛠️ Puntlicht (radiaal): “Intensity” bepaalt nu hoe ver de schaduw reikt, met een zachter verloop. Zet je de waarde hoger, dan trekt de schaduw naar binnen (bij het maximum voorbij het midden van het canvas, waardoor het midden en de verste kant donker worden); bij een lagere intensiteit blijft het midden verlicht",
+                    "🔨 Licht op afstand (gericht) geeft nu even sterk reliëf als het puntlicht, en de schuifregelaar “Intensity” heeft een duidelijk effect. De schuine rand wordt per vorm langs de lichtrichting opgebouwd en binnen in de vorm geconcentreerd, zodat iconen met dit licht er 3D uitzien en duidelijk meer reliëf hebben dan voorheen",
+                ],
+                "1.5.0": [
+                    "➕ Echte verloopvullingen per laag: een nieuwe vulmodus “Gradient” (naast “Solid” en “Embossed”) met een lineair of radiaal type, een bewerkbare lijst met meerdere kleurstops (kleur, alfa per stop en positie) en numerieke geometrie. Verlopen worden geïmporteerd uit SVG en Android VectorDrawable in plaats van tot één kleur te worden teruggebracht, blijven intact in het projectbestand en volgen het verplaatsen, schalen en spiegelen van de laag. Een actie “duplicate as gradient overlay” stapelt een basis met reliëf en een verlooplaag, zodat één vorm beide kan hebben",
+                    "➕ Linkvoorbeelden en zoekmetadata: als je de live-URL deelt, zie je nu een titel, samenvatting en het app-icoon (Open Graph- en Twitter Card-tags) in plaats van een kale link",
+                    "🛠️ Reliëf is nu een keuze: nieuwe lagen en geïmporteerde afbeeldingen komen binnen met een vlakke “Solid”-vulling in de bronkleur in plaats van automatisch met reliëf. Pas “Embossed” per laag toe voor het 3D-uiterlijk; het ingebouwde voorbeeld houdt zijn reliëf om het te laten zien",
+                    "🔨 De lijndikte schaalt nu mee met de laag, zodat de omtrek van een geschaalde vorm met lijn in verhouding blijft in het voorbeeld, de PNG- en de VectorDrawable-export",
+                ],
+                "1.4.0": [
+                    "➕ Schalen per laag: een regelaar “Scale” past de grootte van de geselecteerde laag of lagen aan met een percentage (100 = origineel). Eén laag schaalt rond het eigen midden; meerdere geselecteerde lagen schalen samen rond hun gezamenlijke midden. Niet-destructief (opgeslagen als laagtransformatie), met een koppelschakelaar om X en Y los van elkaar te schalen",
+                    "➕ Lagen spiegelen: “Flip H” en “Flip V” spiegelen de geselecteerde laag of lagen; meerdere lagen spiegelen samen rond hun gezamenlijke midden, en het spiegelen is niet-destructief",
+                    "➕ Meer anonieme gebruiks- en foutgebeurtenissen naar TelemetryDeck (exporteren, openen, importeren, nieuw, opslaan, ongedaan maken, opnieuw uitvoeren en fouten), naast de bestaande paginaweergave (zie het privacybeleid)",
+                    "➕ Een link “Privacy” in de bovenste balk van de app die het privacybeleid opent",
+                    "🔨 Geïmporteerde verloopvullingen leiden nu een representatieve basiskleur af uit de kleurstops van het verloop in plaats van een egaal grijs te gebruiken",
+                    "🔨 Dubbele laag-ID's bij het importeren in een geladen project opgelost, waardoor bij het selecteren van één laag soms ook een andere werd geselecteerd; ID's worden nu bij het laden ontdubbeld",
+                ],
+                "1.3.0": [
+                    "➕ Schaduwafstand per laag: een regelaar “Distance” in het gedeelte “Cast shadow” bepaalt hoe ver elke laag zijn schaduw werpt (de schijnbare hoogte boven het oppervlak). De waarde vermenigvuldigt de automatische lengte op basis van het licht, dus 1× behoudt het vorige uiterlijk en hogere waarden tillen de laag verder van het oppervlak",
+                    "➕ De app opent nu met een meegeleverd standaardproject (het app-icoon) in plaats van het ingebouwde voorbeeld, en toont dat icoon naast de titel in de bovenste balk en als favicon in de browser",
+                    "➕ Anonieme gebruiksstatistieken via de privacyvriendelijke TelemetryDeck Web SDK: één paginaweergave per keer laden, geen cookies (zie het privacybeleid)",
+                    "🔨 Klikken op het canvas wisselt de selectie nu tussen overlappende lagen; er wordt gekeken naar de werkelijke geometrie van de laag, zodat het onzichtbare sleepgebied van een laag geen klikken meer opvangt die bedoeld zijn voor een vorm erboven of eronder",
+                ],
+                "1.2.1": [
+                    "🔨 Als “Link W/H” aanstaat, werkt het bewerken van één canvasafmeting nu ook de waarde van het andere veld bij (het canvas kreeg al de juiste grootte; alleen de getoonde waarde liep achter)",
+                ],
+                "1.2.0": [
+                    "➕ Lagen verplaatsen: sleep een geselecteerde laag (of meerdere tegelijk) op het canvas, of stel een exacte positie in met de X/Y-velden van de laag",
+                    "➕ Klik op de vorm van een laag op het canvas om die te selecteren. Ctrl/⌘- en Shift-klikken breiden de selectie uit, en klikken op een leeg gebied heft de selectie op",
+                    "➕ Numerieke velden “Position X/Y” om het puntlicht nauwkeurig te plaatsen, naast de versleepbare greep",
+                    "🛠️ Het licht verplaats je nu alleen door de greep te slepen; ergens anders op het canvas klikken verplaatst het niet meer",
+                    "🔨 Opgelost dat voorinstellingen voor de canvasgrootte in de inspector deels buiten beeld konden vallen",
+                    "🔨 Opgelost dat numerieke invoervelden (canvasgrootte, lichtpositie, PNG-grootte, lijndikte) over de rechterrand van hun paneel liepen",
+                ],
+                "1.1.0": [
+                    "➕ Laag dupliceren: een knop per rij en Ctrl/⌘+D kopiëren de geselecteerde laag of lagen en plaatsen elke kopie direct boven het origineel",
+                    "➕ Wijzig de grootte van het projectcanvas via de velden “Width”/“Height” of voorinstellingen (24, 108, 512, 1024), met een gekoppelde beeldverhouding en een optioneel “Scale contents”",
+                ],
+                "1.0.0": [
+                    "➕ Importeer SVG- en Android VectorDrawable-afbeeldingen als bewerkbare lagen",
+                    "➕ Reliëfengine: één gedeeld, verplaatsbaar licht bepaalt de schaduwwerking (puntlicht wordt een radiaal verloop, licht op afstand een lineair verloop) met kleurmenging in OKLab",
+                    "➕ Materialen per laag (kleur, dekking, effen of met reliëf, reliëfsterkte, glans, vulregel) en slagschaduwen die worden begrensd door de lagen eronder",
+                    "➕ Live voorbeeld met een versleepbare lichtgreep en bewerking van meerdere geselecteerde lagen",
+                    "➕ Exporteer naar PNG (transparant of met achtergrond), Android VectorDrawable-XML, SVG en opnieuw te bewerken project-JSON",
+                    "➕ Projecten openen en opslaan, delen via een link, en ongedaan maken/opnieuw uitvoeren (Ctrl/⌘+Z)",
+                ],
+            },
+        },
+        zh: {
+            description:
+                "用形状和材质制作带光照、有层次的应用图标，并导出为适用于 Android 和 Play 商店的 PNG。",
+            highlights: [
+                "数十种材质，从磨砂玻璃、镀铬到木材、大理石和牛仔布，全部由同一光源照亮",
+                "并排保留多个变体，并将它们全部导出为一个适用于 Android 的 zip 文件",
+            ],
+            changelog: {
+                "2.1.0": [
+                    "➕ 将多个形状合并为一个对象（Ctrl+G 或“Merge”）：共用一个轮廓和一个阴影，边缘和纹理贯穿各个接合处，这样由四根长条组成的“#”就能成为一整块木材或大理石。“Split”（Ctrl+Shift+G）可将其还原为原来的各个形状",
+                    "➕ 所有材质和表面都会贴合合并后形状的轮廓：缝线、珐琅边、毛毡绒毛、磨砂玻璃、果冻和反射；曲面、凹槽和霓虹则会像管子一样在各个部分上弯曲",
+                    "➕ 导入 VectorDrawable 时，如果某个轮廓可拆分为多个矩形（例如“#”），会作为一个合并后的形状导入",
+                    "🛠️ 打开由更新版本的应用保存的项目时，不再出现内容缺失：应用会改为提示你重新加载页面",
+                ],
+                "2.0.0": [
+                    "✨ 全面重写：Icon Recomposer 现在是一款用于制作带光照、有层次的应用图标的编辑器。用形状搭建图标，在同一场景光下为每个形状指定材质，并排保留多个变体，并导出为适用于 Android 和 Play 商店的 PNG",
+                    "➕ 形状编辑器：在 108dp 画布上放置矩形和椭圆，然后直接在画布上移动、调整大小和旋转，或设置精确的位置、大小、圆角半径和旋转角度。可选择多个形状，一起移动、复制、重新排序或更改样式",
+                    "➕ 一个场景光源，可调节方向、主光和补光强度以及色调，为所有形状和背景提供明暗效果。每个形状都有颜色、材质、表面（平面、凹面、凸面或凹槽）、高度、厚度、圆角或斜角边缘，以及可选的发光效果",
+                    "➕ 六组材质：基础（哑光、亮光、磨砂玻璃、果冻、珐琅、陶瓷）、金属（拉丝、喷砂、镀铬、金、铜、阳极氧化铝、锤纹）、石材（大理石、花岗岩、水磨石、板岩、混凝土、灰泥、雕刻石材）、天然（木材、软木、皮革、纸张、纸板）、织物（牛仔布、帆布、毛毡）和特殊（碳纤维、全息、霓虹）。纹理会采用形状的颜色，跟随其明暗变化，并在任何尺寸下保持清晰；“Shuffle pattern”可为带图案的材质生成新的随机排列",
+                    "➕ 空心形状：将矩形变成边框，或将椭圆变成圆环，拖动画布上的控制柄设置壁厚，并可透过孔洞看到后面的形状",
+                    "➕ 反射：有光泽的形状可以显示位于其上方的形状的柔和模糊镜像，强度和方向均可调节",
+                    "➕ 用于编织设计的交叉：在两个形状重叠处，可选择哪个在上，不受堆叠顺序限制，让形状相互交织（A 压 B，B 压 C，C 压 A）。“Level with its neighbors”可避免相接或嵌套的形状相互投下阴影",
+                    "➕ 变体：并排保留图标的多个版本，并配有实时缩略图；可将一次编辑同时应用到所有变体，或将选定的部分（几何形状、外观、颜色、光照、背景等）从一个变体复制到其他变体",
+                    "➕ 画布上提供 Android 参考线，用于显示启动器视图和安全区域，并提供自适应图标的前景层和背景层",
+                    "➕ 导入 Android VectorDrawable，以现有图标为起点：简单形状和直边轮廓会变成可编辑的形状，整个图形则保持可见，作为描摹其余部分的参考",
+                    "➕ 可为一个或所有变体导出 PNG：Play 商店 512 px 图标、各种密度的旧版启动器图标、自适应图标图层及其 mipmap-anydpi-v26 XML，以及自定义尺寸，并可选用圆形、圆角方形或超椭圆蒙版。多个文件会下载为一个 zip，其结构与 Android 的 res/ 文件夹一致",
+                    "➕ 画布可放大至 16× 并平移，支持“Zoom to selection”（Shift+2）和“Fit”（Shift+1）。图标在任何缩放级别下都保持清晰",
+                    "➕ 你的作品会自动保存在浏览器中，项目以 .icjson 文件的形式保存和打开，也支持拖放。替换未保存的更改前，应用会先询问；标签页标题中的 • 表示有未保存的更改",
+                    "➕ 首次访问时显示简短的入门指南（点击顶部栏中的“Help”可再次打开），每次更新后显示一次“What's new”，并新增“About”对话框，内含版本、链接和本更新日志",
+                    "➖ 1.x 中的 SVG 和 VectorDrawable 导出、SVG 导入以及渐变浮雕图层已移除",
+                    "➖ 离线使用和安装为应用的功能已移除。如果你安装过 1.x，会自动转到新版本",
+                    "➖ 无法再打开 1.x 的项目文件",
+                ],
+                "1.8.0": [
+                    "➕ 监视外部编辑：在桌面版 Chrome 和 Edge 上打开项目后，启用“Watch external edits”，每当其他程序更改该文件时，应用就会重新加载。适合在文本编辑器中编辑项目，或用脚本生成项目并实时查看效果。此功能需手动启用，一旦你在应用中自行编辑便会停止，重新加载时会保留缩放和平移状态",
+                    "➕ 安装应用后，在文件管理器中双击 .icjson 项目文件即可用应用打开",
+                    "➕ 新增项目文件格式规范（代码仓库中的 PROJECT_FORMAT.md），记录了每个字段、取值范围和默认值，方便外部工具生成和编辑项目",
+                    "🛠️ 项目现在保存为 .icjson，而不是 .json，旧的 .json 项目仍可打开。在 Chrome 和 Edge 上，“Save”会覆盖你打开的文件，而不是下载一个副本；新增的“Save As…”按钮可写入新文件。如果浏览器不支持此功能或你拒绝授权，“Save”会像以前一样下载副本",
+                ],
+                "1.7.2": [
+                    "🛠️ “Install”按钮现在也会出现在 Android 手机上（Chrome 和 Edge），点按即可安装应用，同时会隐藏浏览器自带的安装横幅，只保留一个统一的按钮。在 iPhone 和 iPad 上，仍需通过 Safari 的共享菜单选择“添加到主屏幕”来安装",
+                ],
+                "1.7.1": [
+                    "🛠️ 匿名使用分析现在会记录应用版本，以便了解哪些版本正在使用。不涉及新的个人数据，版本号本来就显示在应用中",
+                ],
+                "1.7.0": [
+                    "➕ 你的作品会自动保存：当前项目存储在浏览器中，重新打开页面时会恢复，方便你从上次停下的地方继续。打开分享链接时，仍会显示所分享的设计",
+                ],
+                "1.6.1": [
+                    "➕ 顶部栏新增“Install”按钮：在支持安装的桌面浏览器中，“Install”按钮会显示在“Export”右侧，点击即可安装应用，不会自动弹出提示或横幅",
+                    "🛠️ 作为已安装的桌面应用运行时，顶部栏不再显示多余的应用图标和名称（窗口标题栏中已有），版本号仍会保留",
+                    "🔨 顶部栏的所有按钮现在高度一致（此前“⋯”溢出按钮略矮）",
+                ],
+                "1.6.0": [
+                    "➕ 可安装并支持离线使用（PWA）：将 Icon Recomposer 添加到主屏幕或桌面，即可完全离线运行。加载一次后，整个应用和你上次使用的默认项目都会被缓存，没有网络也能打开；有新版本时，点按一下即可重新加载",
+                ],
+                "1.5.8": [
+                    "🛠️ 窗口较窄时，顶部栏现在保持单行，放不下的项目会移入“⋯”溢出菜单（先是“Privacy”和“Changelog”，然后是“Import”，依此类推），不再换行挤成一团",
+                    "🔨 整个画布始终可见：在较矮或较宽的窗口中，画布现在会同时按宽度和高度缩放以适应舞台，顶部和底部不再被裁切",
+                ],
+                "1.5.7": [
+                    "🔨 手机布局不再遮住画布：手机视图现在是可正常滚动的页面，画布固定在顶部（始终可见），“Layers”和检查器位于下方，另有按钮可自动换行的固定工具栏",
+                ],
+                "1.5.6": [
+                    "➕ 保存和打开的键盘快捷键：Ctrl+S / ⌘S 保存项目，Ctrl+O / ⌘O 打开项目或导入矢量图",
+                    "🛠️ 加宽了侧边面板（“Layers”从 240 增至 280px，检查器从 300 增至 360px），空间更宽松",
+                ],
+                "1.5.5": [
+                    "➕ 缩放和平移画布：使用鼠标滚轮或双指捏合进行缩放（以指针为中心，最高 8×，且不会小于适合窗口的尺寸）；放大后，可拖动画布空白处、双指拖动或按住鼠标中键拖动来平移。这只影响视图，所有导出内容和项目文件均不受影响",
+                ],
+                "1.5.4": [
+                    "➕ 按 Esc 可清除图层选择。如果某个控件处于聚焦状态，第一次按 Esc 会离开该字段，第二次才会清除选择；如果取色器或对话框处于打开状态，按 Esc 会先将其关闭",
+                    "🛠️ “Start a new document?”提示现在是与深色主题一致的应用内对话框，不再使用浏览器自带的确认框（Esc 取消，Enter 确认）",
+                ],
+                "1.5.3": [
+                    "➕ 顶部栏新增“Changelog”链接（位于“Privacy”旁边），点击可打开应用的“What's new”页面",
+                ],
+                "1.5.2": [
+                    "➕ 更简单的渐变制作方式：选择“Gradient”填充后，首先显示可一键应用的“Quick looks”（Top light、Glow、Sheen、Diagonal、Fade out）、带“Fade”开关的“From”/“To”颜色对，以及方向板（箭头设置线性方向，中心圆点将其设为径向）。完整的多色标编辑器（偏移量、各色标的 Alpha 值、精确坐标）移到“Advanced”折叠区域中，并保持同步。使用简易控件可一次更改所有选中的渐变图层的样式",
+                    "🔨 “Gradient”填充选项现在始终可见：“Solid”/“Embossed”/“Gradient”控件移到了单独的整行，“Gradient”不再在检查器右边缘被裁切",
+                ],
+                "1.5.1": [
+                    "🛠️ 点光源（径向）：“Intensity”现在控制阴影延伸的范围，衰减更柔和。调高时阴影向内收拢（调到最大时会越过画布中心，使中心和远侧变暗）；调低时中心保持明亮",
+                    "🔨 远光源（定向）的浮雕效果现在与点光源一样强，其“Intensity”滑块也有了明显作用。斜面按每个形状沿光照方向生成，并集中在形状内部，因此使用远光源的图标更有 3D 感，浮雕效果也比以前明显得多",
+                ],
+                "1.5.0": [
+                    "➕ 真正的逐图层渐变填充：新增“Gradient”填充模式（与“Solid”和“Embossed”并列），提供线性或径向类型、可编辑的多色标列表（颜色、各色标的 Alpha 值和偏移量）以及数值化的几何参数。从 SVG 和 Android VectorDrawable 导入的渐变不再被压平为单一颜色，可在项目文件中完整保存和还原，并会随图层移动、缩放和翻转。“duplicate as gradient overlay”操作会将浮雕底层与渐变图层叠加，让一个形状同时拥有两种效果",
+                    "➕ 链接预览和搜索元数据：分享线上网址时，现在会显示标题、摘要和应用图标（Open Graph 和 Twitter 卡片标签），而不只是一个链接",
+                    "🛠️ 浮雕现在需手动启用：新图层和导入的图形默认使用源颜色的“Solid”平面填充，不再自动添加浮雕。可为各个图层应用“Embossed”以获得 3D 外观；内置示例仍保留浮雕，用于展示效果",
+                    "🔨 描边宽度现在会随图层缩放，因此缩放带描边的形状时，其轮廓在预览、PNG 和 VectorDrawable 导出中都保持比例",
+                ],
+                "1.4.0": [
+                    "➕ 逐图层缩放：“Scale”控件可按百分比调整所选图层的大小（100 = 原始大小）。单个图层以自身中心缩放，多个选中的图层则以共同中心一起缩放。缩放是非破坏性的（以图层变换的形式存储），并提供链接开关，可分别缩放 X 和 Y",
+                    "➕ 翻转图层：“Flip H”和“Flip V”可镜像翻转所选图层；多个图层以共同中心一起翻转，且翻转是非破坏性的",
+                    "➕ 除现有的页面浏览事件外，还会向 TelemetryDeck 发送更多匿名使用和错误事件（导出、打开、导入、新建、保存、撤销、重做和错误）（请参阅隐私政策）",
+                    "➕ 应用顶部栏新增“Privacy”链接，点击可打开隐私政策",
+                    "🔨 导入的渐变填充现在会根据渐变色标生成有代表性的基础颜色，而不是单一的灰色",
+                    "🔨 修复了向已加载的项目导入内容时图层 ID 重复的问题，该问题可能导致选择一个图层时也选中另一个图层；现在加载时会自动去除重复 ID",
+                ],
+                "1.3.0": [
+                    "➕ 逐图层阴影距离：“Cast shadow”部分的“Distance”控件可设置每个图层投射阴影的远近（即图层在表面上方的视觉高度）。它会与根据光源自动计算的长度相乘，因此 1× 保持原有外观，数值越高，图层看起来离表面越远",
+                    "➕ 应用现在启动时打开内置的默认项目（应用图标），而不是内置示例，并在顶部栏标题旁显示该图标，同时将其用作浏览器网站图标",
+                    "➕ 通过注重隐私的 TelemetryDeck Web SDK 进行匿名使用分析：每次加载记录一次页面浏览，不使用 Cookie（请参阅隐私政策）",
+                    "🔨 点击画布现在可以在重叠的图层之间切换选择；点击检测依据图层的实际几何形状，因此图层不可见的拖动区域不再拦截本应落在其上方或下方形状上的点击",
+                ],
+                "1.2.1": [
+                    "🔨 启用“Link W/H”时，编辑画布的一个尺寸现在也会更新另一个字段的数值（此前画布大小已能正确调整，只是显示的数值滞后）",
+                ],
+                "1.2.0": [
+                    "➕ 移动图层：在画布上拖动选中的一个或多个图层，或使用图层的 X/Y 字段设置精确位置",
+                    "➕ 点击画布上的图层形状即可选中该图层。按住 Ctrl/⌘ 或 Shift 点击可扩展选择，点击空白区域可取消选择",
+                    "➕ 除可拖动的控制柄外，还新增数值化的“Position”X/Y 字段，用于精确放置点光源",
+                    "🛠️ 光源现在只能通过拖动其控制柄来移动，点击画布其他位置不再改变其位置",
+                    "🔨 修复了画布尺寸预设在检查器中可能部分显示在屏幕外的问题",
+                    "🔨 修复了数字输入框（画布尺寸、光源位置、PNG 尺寸、描边宽度）超出面板右边缘的问题",
+                ],
+                "1.1.0": [
+                    "➕ 复制图层：使用每行的按钮或 Ctrl/⌘+D 复制所选图层，每个副本都直接位于原图层上方",
+                    "➕ 通过“Width”/“Height”字段或预设（24、108、512、1024）调整项目画布大小，宽高比保持关联，并可选择“Scale contents”",
+                ],
+                "1.0.0": [
+                    "➕ 将 SVG 和 Android VectorDrawable 图形导入为可编辑的图层",
+                    "➕ 浮雕引擎：由一个可移动的共用光源决定明暗效果（点光源形成径向渐变，远光源形成线性渐变），并采用 OKLab 混色",
+                    "➕ 逐图层材质（颜色、不透明度、纯色或浮雕、浮雕强度、光泽、填充规则），以及裁剪到下方图层范围内的投影",
+                    "➕ 实时预览，支持可拖动的光源控制柄和多选编辑",
+                    "➕ 导出为 PNG（透明或带背景）、Android VectorDrawable XML、SVG 以及可重新编辑的项目 JSON",
+                    "➕ 打开和保存项目、通过链接分享，以及撤销/重做（Ctrl/⌘+Z）",
+                ],
+            },
+        },
+        ms: {
+            description:
+                "Bina ikon apl berlapis dengan pencahayaan daripada bentuk dan bahan, kemudian eksport sebagai PNG untuk Android dan Play Store.",
+            highlights: [
+                "Berpuluh-puluh bahan, daripada kaca fros dan krom hingga kayu, marmar dan denim, semuanya diterangi oleh satu cahaya",
+                "Simpan varian secara bersebelahan dan eksport semuanya untuk Android dalam satu fail zip",
+            ],
+            changelog: {
+                "2.1.0": [
+                    "➕ Gabungkan bentuk menjadi satu objek (Ctrl+G atau “Merge”): satu garis luar, satu bayang, serta tepi dan tekstur yang bersambung merentas sambungan, jadi “#” daripada empat bar boleh menjadi sekeping kayu atau marmar. “Split” (Ctrl+Shift+G) memisahkannya semula kepada bentuk asalnya",
+                    "➕ Setiap bahan dan permukaan mengikut garis luar bentuk yang digabungkan: jahitan, bibir enamel, bulu halus felt, kaca fros, jeli dan pantulan, manakala permukaan melengkung, alur dan neon melengkung seperti tiub merentas setiap bahagian",
+                    "➕ Mengimport VectorDrawable membawa masuk garis luar yang terbahagi kepada beberapa segi empat tepat, seperti “#”, sebagai satu bentuk yang digabungkan",
+                    "🛠️ Projek yang disimpan oleh versi apl yang lebih baharu tidak lagi dibuka dengan bahagian yang hilang: sebaliknya, apl meminta anda memuat semula halaman",
+                ],
+                "2.0.0": [
+                    "✨ Ditulis semula sepenuhnya: Icon Recomposer kini ialah editor untuk ikon apl berlapis dengan pencahayaan. Bina ikon daripada bentuk, berikan setiap satu bahan di bawah satu cahaya pemandangan, simpan beberapa varian secara bersebelahan, dan eksport sebagai PNG untuk Android dan Play Store",
+                    "➕ Editor bentuk: letakkan segi empat tepat dan elips pada kanvas 108dp, kemudian alihkan, ubah saiz dan putarkannya pada kanvas atau tetapkan kedudukan, saiz, jejari bucu dan putaran yang tepat. Pilih beberapa bentuk untuk mengalihkan, menduplikasi, menyusun semula atau menggayakannya semula bersama-sama",
+                    "➕ Satu cahaya pemandangan, dengan arah, kekuatan cahaya utama dan cahaya isian, serta rona, melorekkan setiap bentuk dan latar belakang. Setiap bentuk mempunyai warna, bahan, permukaan (rata, cekung, cembung atau alur), ketinggian, ketebalan, tepi bulat atau serong, dan sinaran pilihan",
+                    "➕ Bahan dalam enam kumpulan: Asas (matte, berkilat, kaca fros, jeli, enamel, seramik), Logam (berus, semburan pasir, krom, emas, tembaga, aluminium beranod, ketukan), Batu (marmar, granit, terazo, batu loh, konkrit, stuko, batu berukir), Semula Jadi (kayu, gabus, kulit, kertas, kadbod), Fabrik (denim, kanvas, felt) dan Khas (gentian karbon, holografik, neon). Tekstur mengambil warna bentuk, mengikut lorekannya dan kekal tajam pada sebarang saiz, dan “Shuffle pattern” memberikan bahan bercorak susunan rawak yang baharu",
+                    "➕ Bentuk berongga: jadikan segi empat tepat sebagai bingkai atau elips sebagai gelang, seret pemegang pada kanvas untuk menetapkan lebar dinding, dan lihat bentuk di belakang melalui lubangnya",
+                    "➕ Pantulan: bentuk berkilat boleh menunjukkan imej cermin yang lembut dan kabur bagi bentuk yang terletak di atasnya, dengan kekuatan dan arah yang boleh dilaraskan",
+                    "➕ Persilangan untuk reka bentuk anyaman: di tempat dua bentuk bertindih, pilih yang mana satu melintas di atas yang lain tanpa mengira susunan tindanan, jadi bentuk boleh dianyam (A di atas B, B di atas C, C di atas A). “Level with its neighbors” menghalang bentuk yang bersentuhan atau bersarang daripada membayangi satu sama lain",
+                    "➕ Varian: simpan beberapa versi ikon secara bersebelahan dengan lakaran kecil langsung, gunakan suntingan pada semuanya sekali gus, atau salin bahagian yang dipilih (geometri, rupa, warna, cahaya, latar belakang dan banyak lagi) daripada satu varian ke varian lain",
+                    "➕ Garis panduan Android pada kanvas untuk paparan pelancar dan zon selamat, serta lapisan latar depan dan latar belakang untuk ikon adaptif",
+                    "➕ Import VectorDrawable Android untuk bermula daripada ikon sedia ada: bentuk ringkas dan garis luar bertepi lurus menjadi bentuk yang boleh diedit, dan keseluruhan lukisan kekal kelihatan sebagai panduan surihan untuk yang selebihnya",
+                    "➕ Eksport PNG untuk satu atau semua varian: Play Store 512 px, ikon pelancar lama pada setiap ketumpatan, lapisan ikon adaptif dengan XML mipmap-anydpi-v26 masing-masing, dan saiz tersuai, dengan topeng pilihan berbentuk bulatan, segi empat sama berbucu bulat atau squircle. Berbilang fail dimuat turun sebagai satu fail zip yang disusun seperti folder res/ Android",
+                    "➕ Zum sehingga 16× dan geser kanvas, dengan “Zoom to selection” (Shift+2) dan “Fit” (Shift+1). Ikon kekal tajam pada setiap tahap zum",
+                    "➕ Kerja anda disimpan dalam pelayar secara automatik, dan projek disimpan serta dibuka sebagai fail .icjson, termasuk melalui seret dan lepas. Apl bertanya sebelum menggantikan perubahan yang belum disimpan, dan tanda • dalam tajuk tab menandakannya",
+                    "➕ Panduan ringkas untuk bermula pada lawatan pertama (“Help” dalam bar atas membukanya semula), “What's new” yang muncul sekali selepas setiap kemas kini, dan dialog “About” dengan versi, pautan dan log perubahan ini",
+                    "➖ Eksport SVG dan VectorDrawable, import SVG dan lapisan timbul kecerunan daripada 1.x telah dibuang",
+                    "➖ Penggunaan luar talian dan pemasangan sebagai apl telah dibuang. Jika anda memasang 1.x, anda dialihkan ke versi baharu secara automatik",
+                    "➖ Fail projek daripada 1.x tidak lagi boleh dibuka",
+                ],
+                "1.8.0": [
+                    "➕ Pantau suntingan luaran: pada Chrome dan Edge desktop, selepas anda membuka projek, “Watch external edits” membuatkan apl memuatkannya semula setiap kali program lain mengubah fail itu. Berguna untuk mengedit projek dalam editor teks atau menjananya daripada skrip dan melihatnya secara langsung. Ciri ini perlu dihidupkan sendiri, berhenti sebaik sahaja anda mengedit dalam apl, dan mengekalkan zum serta kedudukan paparan apabila dimuat semula",
+                    "➕ Apabila apl dipasang, mengklik dua kali fail projek .icjson dalam pengurus fail anda akan membukanya dalam apl",
+                    "➕ Spesifikasi format fail projek (PROJECT_FORMAT.md dalam repositori) mendokumenkan setiap medan, julat dan nilai lalai, supaya alat luaran boleh menjana dan mengedit projek",
+                    "🛠️ Projek kini disimpan sebagai .icjson dan bukannya .json, dan projek .json yang lebih lama masih boleh dibuka. Pada Chrome dan Edge, “Save” menulis ganti fail yang anda buka dan tidak memuat turun salinan pendua, dan butang baharu “Save As…” menulis fail baharu. Jika pelayar tidak menyokongnya atau anda menolak kebenaran, “Save” memuat turun salinan seperti sebelum ini",
+                ],
+                "1.7.2": [
+                    "🛠️ Butang “Install” kini turut muncul pada telefon Android (Chrome dan Edge) dan memasang apl apabila diketik, dengan sepanduk pemasangan pelayar itu sendiri disekat supaya hanya ada satu butang yang konsisten. Pada iPhone dan iPad, pemasangan masih melalui menu Kongsi Safari dan “Tambah ke Skrin Utama”",
+                ],
+                "1.7.1": [
+                    "🛠️ Analitik penggunaan tanpa nama kini merekodkan versi apl supaya saya tahu versi mana yang sedang digunakan. Tiada data peribadi baharu; versi itu memang sudah ditunjukkan dalam apl",
+                ],
+                "1.7.0": [
+                    "➕ Kerja anda disimpan secara automatik: projek semasa disimpan dalam pelayar anda dan dipulihkan apabila anda membuka semula halaman, jadi anda boleh menyambung dari tempat anda berhenti. Membuka pautan yang dikongsi masih menunjukkan reka bentuk yang dikongsi itu",
+                ],
+                "1.6.1": [
+                    "➕ Butang “Install” dalam bar atas: pada pelayar desktop yang menyokongnya, butang “Install” muncul di sebelah kanan “Export” dan memasang apl apabila diklik, tanpa gesaan atau sepanduk automatik",
+                    "🛠️ Apabila berjalan sebagai apl desktop yang dipasang, ikon dan nama apl yang berlebihan dibuang daripada bar atas (bar tajuk tetingkap sudah menunjukkannya); versi dikekalkan",
+                    "🔨 Semua butang bar atas kini mempunyai ketinggian yang seragam (butang limpahan “⋯” sebelum ini sedikit lebih pendek)",
+                ],
+                "1.6.0": [
+                    "➕ Boleh dipasang dan berfungsi di luar talian (PWA): tambah Icon Recomposer ke skrin utama atau desktop anda dan ia berjalan sepenuhnya di luar talian. Sebaik sahaja dimuatkan, keseluruhan apl dan projek lalai yang terakhir anda gunakan disimpan dalam cache, jadi apl dibuka tanpa rangkaian, dan versi baharu menawarkan muat semula dengan satu ketikan",
+                ],
+                "1.5.8": [
+                    "🛠️ Apabila tetingkap sempit, bar atas kini kekal pada satu baris dan mengalihkan item yang tidak muat ke dalam menu limpahan “⋯” (“Privacy” dan “Changelog” dahulu, kemudian “Import”, dan seterusnya) dan tidak lagi berpecah kepada beberapa baris yang berselerak",
+                    "🔨 Keseluruhan kanvas sentiasa kelihatan: pada tetingkap yang pendek atau lebar, kanvas kini diskalakan supaya muat dalam ruang kerja pada kedua-dua dimensi, jadi bahagian atas dan bawah tidak lagi terpotong",
+                ],
+                "1.5.7": [
+                    "🔨 Reka letak telefon tidak lagi menyembunyikan kanvas: paparan telefon kini ialah halaman yang ditatal seperti biasa dengan kanvas disematkan di atas (sentiasa kelihatan) serta “Layers” dan pemeriksa di bawahnya, berserta bar alat melekat yang butangnya disusun ke baris seterusnya",
+                ],
+                "1.5.6": [
+                    "➕ Pintasan papan kekunci untuk simpan dan buka: Ctrl+S / ⌘S menyimpan projek, dan Ctrl+O / ⌘O membuka projek atau mengimport vektor",
+                    "🛠️ Panel sisi yang lebih lebar (“Layers” 240 kepada 280px, pemeriksa 300 kepada 360px) supaya lebih lapang",
+                ],
+                "1.5.5": [
+                    "➕ Zum dan geser kanvas: zum dengan roda tetikus atau cubitan dua jari (ke arah penuding, sehingga 8×, tidak sekali-kali di bawah saiz muat), dan geser dengan menyeret bahagian kanvas yang kosong semasa dizum masuk, dengan seretan dua jari, atau dengan seretan butang tengah tetikus. Ini hanya mengubah paparan, jadi semua eksport dan fail projek tidak terjejas",
+                ],
+                "1.5.4": [
+                    "➕ Tekan Esc untuk mengosongkan pilihan lapisan. Jika kawalan sedang difokuskan, Esc yang pertama keluar daripada medan dan yang kedua mengosongkan pilihan; pemilih warna atau dialog yang terbuka ditutup dahulu dengan Esc",
+                    "🛠️ Gesaan “Start a new document?” kini ialah dialog dalam apl yang sepadan dengan tema gelap dan bukannya kotak pengesahan asli pelayar (Esc membatalkan, Enter mengesahkan)",
+                ],
+                "1.5.3": [
+                    "➕ Pautan “Changelog” dalam bar atas (di sebelah “Privacy”) yang membuka halaman “What's new” apl",
+                ],
+                "1.5.2": [
+                    "➕ Cara yang lebih mudah untuk membuat kecerunan: memilih isian “Gradient” kini mendahulukan “Quick looks” dengan satu klik (“Top light”, “Glow”, “Sheen”, “Diagonal”, “Fade out”), pasangan warna “From”/“To” dengan suis “Fade”, dan pad arah (anak panah menetapkan arah linear, titik tengah menjadikannya jejarian). Editor berbilang hentian yang penuh (ofset, alfa bagi setiap hentian, koordinat tepat) dialihkan ke bawah bahagian “Advanced” yang boleh dikembangkan dan kekal segerak. Kawalan ringkas menggayakan semula setiap lapisan kecerunan yang dipilih sekali gus",
+                    "🔨 Pilihan isian “Gradient” kini sentiasa kelihatan: kawalan “Solid” / “Embossed” / “Gradient” dialihkan ke barisnya sendiri dengan lebar penuh, jadi “Gradient” tidak lagi terpotong di tepi kanan pemeriksa",
+                ],
+                "1.5.1": [
+                    "🛠️ Cahaya titik (jejarian): “Intensity” kini mengawal sejauh mana bayang menjangkau, dengan susutan yang lebih lembut. Meningkatkannya menarik bayang ke dalam (pada tahap maksimum, bayang melepasi pusat kanvas serta menggelapkan bahagian tengah dan sisi jauh); keamatan yang lebih rendah mengekalkan bahagian tengah terang",
+                    "🔨 Cahaya jauh (berarah) kini menghasilkan kesan timbul sekuat cahaya titik, dan peluncur “Intensity” mempunyai kesan yang jelas. Serong dibina bagi setiap bentuk mengikut arah cahaya dan ditumpukan di bahagian dalam bentuk, jadi ikon dengan cahaya jauh kelihatan 3D dan jauh lebih timbul berbanding sebelum ini",
+                ],
+                "1.5.0": [
+                    "➕ Isian kecerunan sebenar bagi setiap lapisan: mod isian “Gradient” baharu (di samping “Solid” dan “Embossed”) dengan jenis linear atau jejarian, senarai berbilang hentian yang boleh diedit (warna, alfa bagi setiap hentian dan ofset), serta geometri berangka. Kecerunan diimport daripada SVG dan Android VectorDrawable dan tidak lagi diratakan menjadi satu warna, kekal utuh apabila fail projek disimpan dan dibuka semula, serta mengikut pengalihan, skala dan pembalikan lapisan. Tindakan “duplikasi sebagai tindanan kecerunan” menindankan tapak timbul dan lapisan kecerunan supaya satu bentuk boleh mempunyai kedua-duanya",
+                    "➕ Pratonton pautan dan metadata carian: berkongsi URL langsung kini menunjukkan tajuk, ringkasan dan ikon apl (tag Open Graph dan kad Twitter) dan bukannya pautan semata-mata",
+                    "🛠️ Kesan timbul kini perlu dipilih sendiri: lapisan baharu dan karya yang diimport muncul sebagai isian “Solid” yang rata dalam warna sumber dan tidak lagi ditimbulkan secara automatik. Gunakan “Embossed” bagi setiap lapisan untuk rupa 3D, dan contoh terbina dalam kekal timbul untuk mempamerkannya",
+                    "🔨 Lebar strok kini diskalakan bersama lapisan, jadi menskalakan bentuk yang mempunyai strok mengekalkan garis luarnya secara berkadar merentas pratonton, PNG dan eksport VectorDrawable",
+                ],
+                "1.4.0": [
+                    "➕ Skala bagi setiap lapisan: kawalan “Scale” mengubah saiz lapisan yang dipilih mengikut peratusan (100 = asal). Satu lapisan diskalakan dari pusatnya sendiri; beberapa lapisan yang dipilih diskalakan bersama dari pusat sepunyanya. Tidak merosakkan (disimpan sebagai transformasi lapisan), dengan suis pautan untuk penskalaan X dan Y secara berasingan",
+                    "➕ Balikkan lapisan: “Flip H” dan “Flip V” mencerminkan lapisan yang dipilih; berbilang lapisan dibalikkan bersama pada pusat sepunyanya, dan pembalikan ini tidak merosakkan",
+                    "➕ Lebih banyak peristiwa penggunaan dan ralat tanpa nama dihantar ke TelemetryDeck (eksport, buka, import, baharu, simpan, buat asal, buat semula dan ralat), di samping paparan halaman sedia ada (lihat dasar privasi)",
+                    "➕ Pautan “Privacy” dalam bar atas apl yang membuka dasar privasinya",
+                    "🔨 Isian kecerunan yang diimport kini mengambil warna asas yang mewakilinya daripada hentian kecerunan dan bukannya kelabu rata",
+                    "🔨 ID lapisan pendua semasa mengimport ke dalam projek yang sudah dimuatkan dibetulkan; masalah ini boleh menyebabkan pemilihan satu lapisan turut memilih lapisan lain. ID pendua kini dihapuskan semasa pemuatan",
+                ],
+                "1.3.0": [
+                    "➕ Jarak bayang bagi setiap lapisan: kawalan “Distance” dalam bahagian “Cast shadow” menetapkan sejauh mana setiap lapisan melontarkan bayangnya (ketinggian ketaranya di atas permukaan). Kawalan ini mendarabkan panjang automatik daripada cahaya, jadi 1× mengekalkan rupa sebelum ini dan nilai yang lebih tinggi mengangkat lapisan lebih jauh dari permukaan",
+                    "➕ Apl kini dibuka dengan projek lalai yang disertakan (ikon apl) dan bukannya contoh terbina dalam, serta menunjukkan ikon itu di sebelah tajuk dalam bar atas dan sebagai favicon pelayar",
+                    "➕ Analitik penggunaan tanpa nama melalui TelemetryDeck Web SDK yang mesra privasi: satu paparan halaman bagi setiap pemuatan, tanpa kuki (lihat dasar privasi)",
+                    "🔨 Mengklik kanvas kini menukar pilihan antara lapisan yang bertindih; klik dipadankan dengan geometri sebenar lapisan, jadi sasaran seret lapisan yang tidak kelihatan tidak lagi memintas klik yang ditujukan kepada bentuk di atas atau di bawahnya",
+                ],
+                "1.2.1": [
+                    "🔨 Dengan “Link W/H” dihidupkan, mengedit satu dimensi kanvas kini turut mengemas kini nilai medan yang satu lagi (saiz kanvas sudah berubah dengan betul; hanya nilai yang dipaparkan ketinggalan)",
+                ],
+                "1.2.0": [
+                    "➕ Alihkan lapisan: seret lapisan yang dipilih (atau beberapa lapisan sekali gus) pada kanvas, atau tetapkan kedudukan yang tepat dengan medan X/Y lapisan",
+                    "➕ Klik bentuk lapisan pada kanvas untuk memilihnya. Ctrl/⌘ dan Shift berserta klik menambah pada pilihan, dan mengklik kawasan kosong membatalkan pilihan",
+                    "➕ Medan berangka “Position X/Y” untuk menempatkan cahaya titik dengan tepat, di samping pemegang yang boleh diseret",
+                    "🛠️ Cahaya kini hanya bergerak apabila pemegangnya diseret; mengklik tempat lain pada kanvas tidak lagi mengubah kedudukannya",
+                    "🔨 Pratetap saiz kanvas yang boleh terpapar sebahagiannya di luar skrin dalam pemeriksa dibetulkan",
+                    "🔨 Input nombor (saiz kanvas, kedudukan cahaya, saiz PNG, lebar strok) yang melimpah melepasi tepi kanan panelnya dibetulkan",
+                ],
+                "1.1.0": [
+                    "➕ Duplikasi lapisan: butang pada setiap baris dan Ctrl/⌘+D menyalin lapisan yang dipilih, dan meletakkan setiap salinan betul-betul di atas lapisan asalnya",
+                    "➕ Ubah saiz kanvas projek melalui medan “Width”/“Height” atau pratetap (24, 108, 512, 1024), dengan nisbah bidang terpaut dan pilihan “Scale contents”",
+                ],
+                "1.0.0": [
+                    "➕ Import karya SVG dan Android VectorDrawable sebagai lapisan yang boleh diedit",
+                    "➕ Enjin timbul: satu cahaya boleh alih yang dikongsi memacu lorekan (cahaya titik menjadi kecerunan jejarian, cahaya jauh menjadi kecerunan linear) dengan campuran warna OKLab",
+                    "➕ Bahan bagi setiap lapisan (warna, kelegapan, padu atau timbul, keamatan timbul, kilauan, peraturan isian) dan bayang yang terpotong mengikut lapisan di bawahnya",
+                    "➕ Pratonton langsung dengan pemegang cahaya yang boleh diseret dan penyuntingan berbilang pilihan",
+                    "➕ Eksport ke PNG (lutsinar atau dengan latar belakang), XML Android VectorDrawable, SVG dan JSON projek yang boleh diedit semula",
+                    "➕ Buka dan simpan projek, kongsi melalui pautan, serta buat asal/buat semula (Ctrl/⌘+Z)",
+                ],
+            },
+        },
+        ta: {
+            description:
+                "வடிவங்களையும் மெட்டீரியல்களையும் கொண்டு ஒளியூட்டப்பட்ட, பல லேயர்கள் கொண்ட ஆப்ஸ் ஐகான்களை உருவாக்கி, Android மற்றும் Play Store-க்கான PNG கோப்புகளாக ஏற்றுமதி செய்யுங்கள்.",
+            highlights: [
+                "உறைந்த கண்ணாடி, குரோம் முதல் மரம், பளிங்கு, டெனிம் வரை டஜன் கணக்கான மெட்டீரியல்கள், அனைத்தும் ஒரே ஒளியால் ஒளியூட்டப்படும்",
+                "மாறுபாடுகளை அருகருகே வைத்திருந்து, அனைத்தையும் Android-க்காக ஒரே zip கோப்பில் ஏற்றுமதி செய்யலாம்",
+            ],
+            changelog: {
+                "2.1.0": [
+                    "➕ வடிவங்களை ஒரே பொருளாக இணைக்கலாம் (Ctrl+G அல்லது “Merge”): ஒரே வெளிக்கோடு, ஒரே நிழல், இணைப்புகளைத் தாண்டித் தொடரும் விளிம்புகளும் டெக்ஸ்ச்சரும். எனவே நான்கு பட்டைகளால் ஆன “#” ஒரே மரத்துண்டாகவோ பளிங்குத் துண்டாகவோ இருக்கலாம். “Split” (Ctrl+Shift+G) அதை மீண்டும் தனி வடிவங்களாக மாற்றும்",
+                    "➕ ஒவ்வொரு மெட்டீரியலும் மேற்பரப்பும் இணைக்கப்பட்ட வடிவத்தின் வெளிக்கோட்டைப் பின்பற்றும்: தையல், எனாமல் விளிம்புகள், ஃபெல்ட்டின் இழைகள், உறைந்த கண்ணாடி, ஜெல்லி, பிரதிபலிப்புகள் ஆகியவை. வளைந்த மேற்பரப்புகள், பள்ளங்கள், நியான் ஆகியவை ஒவ்வொரு பகுதியிலும் குழாயைப் போல் வளையும்",
+                    "➕ VectorDrawable-ஐ இறக்குமதி செய்யும்போது, “#” போன்று பல செவ்வகங்களாகப் பிரியும் வெளிக்கோடு, இணைக்கப்பட்ட ஒரே வடிவமாக வரும்",
+                    "🛠️ ஆப்ஸின் புதிய பதிப்பில் சேமிக்கப்பட்ட திட்டம் இனி சில பகுதிகள் விடுபட்ட நிலையில் திறக்காது: அதற்குப் பதிலாக, பக்கத்தை மீண்டும் ஏற்றுமாறு ஆப்ஸ் கேட்கும்",
+                ],
+                "2.0.0": [
+                    "✨ முழுமையாக மீண்டும் எழுதப்பட்டது: Icon Recomposer இப்போது ஒளியூட்டப்பட்ட, பல லேயர்கள் கொண்ட ஆப்ஸ் ஐகான்களுக்கான எடிட்டர். வடிவங்களிலிருந்து ஓர் ஐகானை உருவாக்கி, ஒரே காட்சி ஒளியின் கீழ் ஒவ்வொன்றுக்கும் ஒரு மெட்டீரியலைக் கொடுத்து, பல மாறுபாடுகளை அருகருகே வைத்திருந்து, Android மற்றும் Play Store-க்கான PNG கோப்புகளாக ஏற்றுமதி செய்யுங்கள்",
+                    "➕ வடிவ எடிட்டர்: 108dp கேன்வாஸில் செவ்வகங்களையும் நீள்வட்டங்களையும் வைத்து, கேன்வாஸிலேயே நகர்த்தலாம், அளவை மாற்றலாம், சுழற்றலாம், அல்லது துல்லியமான இடம், அளவு, மூலை ஆரம், சுழற்சி ஆகியவற்றை அமைக்கலாம். பல வடிவங்களைத் தேர்ந்தெடுத்து, அவற்றை ஒன்றாக நகர்த்தலாம், நகலாக்கலாம், வரிசை மாற்றலாம் அல்லது தோற்றத்தை மாற்றலாம்",
+                    "➕ திசை, முதன்மை ஒளி மற்றும் நிரப்பு ஒளியின் வலிமை, சாயல் ஆகியவற்றைக் கொண்ட ஒரே காட்சி ஒளி, எல்லா வடிவங்களுக்கும் பின்னணிக்கும் ஒளி நிழலைத் தரும். ஒவ்வொரு வடிவத்துக்கும் நிறம், மெட்டீரியல், மேற்பரப்பு (தட்டை, குழிவு, குவிவு அல்லது பள்ளம்), உயரம், தடிமன், வட்டமான அல்லது சரிவான விளிம்புகள், விருப்பத்தேர்வான ஒளிர்வு ஆகியவை உண்டு",
+                    "➕ ஆறு குழுக்களில் மெட்டீரியல்கள்: அடிப்படை (மேட், பளபளப்பு, உறைந்த கண்ணாடி, ஜெல்லி, எனாமல், செராமிக்), உலோகம் (பிரஷ் செய்தது, பிளாஸ்ட் செய்தது, குரோம், தங்கம், செம்பு, அனோடைஸ்டு அலுமினியம், சுத்தியலால் அடித்தது), கல் (பளிங்கு, கிரானைட், டெராஸோ, ஸ்லேட், கான்கிரீட், ஸ்டக்கோ, செதுக்கிய கல்), இயற்கை (மரம், கார்க், தோல், காகிதம், அட்டை), துணி (டெனிம், கேன்வாஸ் துணி, ஃபெல்ட்), சிறப்பு (கார்பன் ஃபைபர், ஹோலோகிராஃபிக், நியான்). டெக்ஸ்ச்சர்கள் வடிவத்தின் நிறத்தை ஏற்று, அதன் ஒளி நிழலைப் பின்பற்றி, எந்த அளவிலும் தெளிவாக இருக்கும். “Shuffle pattern” வடிவமைப்பு கொண்ட மெட்டீரியலுக்குப் புதிய தற்செயல் அமைப்பைத் தரும்",
+                    "➕ உள்ளீடற்ற வடிவங்கள்: செவ்வகத்தைச் சட்டமாகவோ நீள்வட்டத்தை வளையமாகவோ மாற்றலாம், கேன்வாஸில் ஒரு கைப்பிடியை இழுத்துச் சுவரின் அகலத்தை அமைக்கலாம், பின்னால் உள்ள வடிவங்களைத் துளை வழியாகப் பார்க்கலாம்",
+                    "➕ பிரதிபலிப்புகள்: பளபளப்பான வடிவங்கள் தம்மீது உள்ள வடிவங்களின் மென்மையான, மங்கலான பிரதிபிம்பத்தைக் காட்டலாம், வலிமையையும் திசையையும் சரிசெய்யலாம்",
+                    "➕ பின்னல் வடிவமைப்புகளுக்கான குறுக்கீடுகள்: இரண்டு வடிவங்கள் ஒன்றன்மேல் ஒன்று வரும் இடத்தில், அடுக்கு வரிசை எதுவாக இருந்தாலும் எது மேலே செல்ல வேண்டும் எனத் தேர்வுசெய்யலாம், எனவே வடிவங்கள் பின்னிப் பிணையலாம் (B-க்கு மேல் A, C-க்கு மேல் B, A-க்கு மேல் C). “Level with its neighbors”, ஒன்றையொன்று தொடும் அல்லது ஒன்றுக்குள் ஒன்று அமைந்த வடிவங்கள் ஒன்றன்மீது ஒன்று நிழல் விழச் செய்வதைத் தடுக்கும்",
+                    "➕ மாறுபாடுகள்: ஓர் ஐகானின் பல பதிப்புகளை நேரலைச் சிறுபடங்களுடன் அருகருகே வைத்திருக்கலாம், ஒரு திருத்தத்தை அனைத்துக்கும் ஒரே நேரத்தில் பயன்படுத்தலாம், அல்லது தேர்ந்தெடுத்த பகுதிகளை (வடிவியல், தோற்றம், நிறங்கள், ஒளி, பின்னணி மற்றும் பல) ஒரு மாறுபாட்டிலிருந்து மற்றவற்றுக்கு நகலெடுக்கலாம்",
+                    "➕ லாஞ்சர் காட்சிக்கும் பாதுகாப்பான பகுதிக்கும் கேன்வாஸில் Android வழிகாட்டிக் கோடுகள், அடாப்டிவ் ஐகான்களுக்கான முன்னணி மற்றும் பின்னணி லேயர்கள்",
+                    "➕ ஏற்கெனவே உள்ள ஐகானிலிருந்து தொடங்க Android VectorDrawable-ஐ இறக்குமதி செய்யலாம்: எளிய வடிவங்களும் நேர்விளிம்பு வெளிக்கோடுகளும் திருத்தக்கூடிய வடிவங்களாக மாறும், மீதமுள்ளவற்றை வரைய முழு ஓவியமும் வழிகாட்டியாகத் தெரிந்தபடியே இருக்கும்",
+                    "➕ ஒரு மாறுபாட்டுக்கோ அனைத்துக்குமோ PNG ஏற்றுமதி: Play Store 512 px, ஒவ்வொரு அடர்த்திக்கும் பழைய வகை லாஞ்சர் ஐகான்கள், mipmap-anydpi-v26 XML உடன் அடாப்டிவ் ஐகான் லேயர்கள், தனிப்பயன் அளவுகள், விருப்பப்பட்டால் வட்டம், வட்டமான மூலைகள் கொண்ட சதுரம் அல்லது ஸ்குவர்க்கிள் மாஸ்க். பல கோப்புகள், Android res/ கோப்புறையைப் போல் அமைக்கப்பட்ட ஒரே zip கோப்பாகப் பதிவிறங்கும்",
+                    "➕ கேன்வாஸை 16× வரை பெரிதாக்கலாம், நகர்த்தியும் பார்க்கலாம், “Zoom to selection” (Shift+2) மற்றும் “Fit” (Shift+1) வசதிகளுடன். எந்த ஜூம் அளவிலும் ஐகான் தெளிவாக இருக்கும்",
+                    "➕ உங்கள் வேலை தானாக உலாவியில் சேமிக்கப்படும். திட்டங்கள் .icjson கோப்புகளாகச் சேமிக்கப்பட்டுத் திறக்கப்படும், இழுத்து விட்டும் திறக்கலாம். சேமிக்காத மாற்றங்களை மாற்றியெழுதும் முன் ஆப்ஸ் கேட்கும், தாவலின் தலைப்பில் உள்ள • அவற்றைக் குறிக்கும்",
+                    "➕ முதல் வருகையின்போது ஒரு சிறிய தொடக்க வழிகாட்டி (மேல் பட்டியில் உள்ள “Help” அதை மீண்டும் திறக்கும்), ஒவ்வொரு புதுப்பிப்புக்குப் பிறகும் ஒருமுறை தோன்றும் “What's new”, மேலும் பதிப்பு, இணைப்புகள், இந்த மாற்றப் பதிவு ஆகியவற்றைக் கொண்ட “About” உரையாடல்",
+                    "➖ 1.x-இல் இருந்த SVG மற்றும் VectorDrawable ஏற்றுமதி, SVG இறக்குமதி, சாய்வுப் புடைப்பு லேயர்கள் ஆகியவை இனி இல்லை",
+                    "➖ ஆஃப்லைன் பயன்பாடும் ஆப்ஸாக நிறுவும் வசதியும் இனி இல்லை. நீங்கள் 1.x-ஐ நிறுவியிருந்தால், தானாகவே புதிய பதிப்புக்கு மாற்றப்படுவீர்கள்",
+                    "➖ 1.x-இன் திட்டக் கோப்புகளை இனி திறக்க முடியாது",
+                ],
+                "1.8.0": [
+                    "➕ வெளிப்புறத் திருத்தங்களைக் கண்காணித்தல்: டெஸ்க்டாப் Chrome மற்றும் Edge-இல், ஒரு திட்டத்தைத் திறந்த பிறகு, “Watch external edits” மூலம் வேறொரு நிரல் கோப்பை மாற்றும்போதெல்லாம் ஆப்ஸ் அதை மீண்டும் ஏற்றும். உரை எடிட்டரில் திட்டத்தைத் திருத்தவோ, ஸ்கிரிப்ட் மூலம் உருவாக்கவோ செய்து, அதை நேரலையாகப் பார்க்க இது உதவும். இது நீங்கள் இயக்கினால் மட்டுமே செயல்படும், ஆப்ஸிலேயே நீங்கள் திருத்தத் தொடங்கியதும் நின்றுவிடும், மீண்டும் ஏற்றும்போது ஜூமும் கேன்வாஸின் நிலையும் அப்படியே இருக்கும்",
+                    "➕ ஆப்ஸ் நிறுவப்பட்டிருக்கும்போது, உங்கள் கோப்பு மேலாளரில் .icjson திட்டக் கோப்பை இருமுறை கிளிக் செய்தால் அது ஆப்ஸில் திறக்கும்",
+                    "➕ திட்டக் கோப்பு வடிவத்தின் விவரக்குறிப்பு (களஞ்சியத்தில் உள்ள PROJECT_FORMAT.md) ஒவ்வொரு புலத்தையும் வரம்பையும் இயல்புநிலை மதிப்பையும் விவரிக்கிறது, எனவே வெளிப்புறக் கருவிகள் திட்டங்களை உருவாக்கவும் திருத்தவும் முடியும்",
+                    "🛠️ திட்டங்கள் இப்போது .json-க்குப் பதிலாக .icjson ஆகச் சேமிக்கப்படும், பழைய .json திட்டங்களும் தொடர்ந்து திறக்கும். Chrome மற்றும் Edge-இல், “Save” ஒரு நகலைப் பதிவிறக்காமல் நீங்கள் திறந்த கோப்பையே மாற்றியெழுதும், புதிய “Save As…” பொத்தான் புதிய கோப்பை எழுதும். உலாவி இதை ஆதரிக்காவிட்டாலோ நீங்கள் அனுமதி மறுத்தாலோ, “Save” முன்புபோல் ஒரு நகலைப் பதிவிறக்கும்",
+                ],
+                "1.7.2": [
+                    "🛠️ “Install” பொத்தான் இப்போது Android ஃபோன்களிலும் (Chrome மற்றும் Edge) தோன்றும், தட்டினால் ஆப்ஸை நிறுவும். உலாவியின் சொந்த நிறுவல் பேனர் மறைக்கப்படுவதால், எங்கும் ஒரே பொத்தான் மட்டுமே இருக்கும். iPhone மற்றும் iPad-இல், Safari-இன் பகிர்வு மெனுவில் உள்ள “Add to Home Screen” மூலமே தொடர்ந்து நிறுவ வேண்டும்",
+                ],
+                "1.7.1": [
+                    "🛠️ எந்தப் பதிப்புகள் பயன்பாட்டில் உள்ளன என்பதை நான் அறிய, அநாமதேயப் பயன்பாட்டுப் பகுப்பாய்வு இப்போது ஆப்ஸ் பதிப்பையும் பதிவுசெய்யும். புதிய தனிப்பட்ட தரவு எதுவும் இல்லை, பதிப்பு ஏற்கெனவே ஆப்ஸில் காட்டப்படுகிறது",
+                ],
+                "1.7.0": [
+                    "➕ உங்கள் வேலை தானாகச் சேமிக்கப்படும்: தற்போதைய திட்டம் உங்கள் உலாவியில் சேமிக்கப்பட்டு, பக்கத்தை மீண்டும் திறக்கும்போது மீட்டெடுக்கப்படும், எனவே விட்ட இடத்திலிருந்து தொடரலாம். பகிரப்பட்ட இணைப்பைத் திறந்தால், வழக்கம்போல் அந்தப் பகிரப்பட்ட வடிவமைப்பே காட்டப்படும்",
+                ],
+                "1.6.1": [
+                    "➕ மேல் பட்டியில் “Install” பொத்தான்: இதை ஆதரிக்கும் டெஸ்க்டாப் உலாவிகளில், “Export” பொத்தானுக்கு வலப்புறம் “Install” பொத்தான் தோன்றும், கிளிக் செய்தால் ஆப்ஸை நிறுவும், தானாகத் தோன்றும் கோரிக்கையோ பேனரோ இல்லை",
+                    "🛠️ நிறுவப்பட்ட டெஸ்க்டாப் ஆப்ஸாக இயங்கும்போது, தேவையற்ற ஆப்ஸ் ஐகானும் பெயரும் மேல் பட்டியிலிருந்து நீக்கப்படும் (சாளரத்தின் தலைப்புப் பட்டி ஏற்கெனவே அவற்றைக் காட்டுகிறது), பதிப்பு அப்படியே இருக்கும்",
+                    "🔨 மேல் பட்டியில் உள்ள எல்லாப் பொத்தான்களும் இப்போது ஒரே உயரத்தில் இருக்கும் (“⋯” கூடுதல் மெனு பொத்தான் சற்று உயரம் குறைவாக இருந்தது)",
+                ],
+                "1.6.0": [
+                    "➕ நிறுவக்கூடியது, ஆஃப்லைனிலும் செயல்படும் (PWA): Icon Recomposer-ஐ உங்கள் முகப்புத் திரையிலோ டெஸ்க்டாப்பிலோ சேர்த்தால், அது முழுமையாக ஆஃப்லைனில் இயங்கும். ஒருமுறை ஏற்றப்பட்டதும், முழு ஆப்ஸும் நீங்கள் கடைசியாகப் பயன்படுத்திய இயல்புநிலையும் தற்காலிகமாகச் சேமிக்கப்படுவதால், நெட்வொர்க் இல்லாமலேயே திறக்கும், புதிய பதிப்புகளை ஒரே தட்டலில் மீண்டும் ஏற்றலாம்",
+                ],
+                "1.5.8": [
+                    "🛠️ சாளரம் குறுகலாக இருக்கும்போது, மேல் பட்டி இப்போது பல வரிகளாகக் குழம்பாமல் ஒரே வரியில் இருக்கும், இடம் போதாத உருப்படிகளை “⋯” கூடுதல் மெனுவுக்கு நகர்த்தும் (முதலில் “Privacy” மற்றும் “Changelog”, பிறகு “Import”, இப்படியே தொடரும்)",
+                    "🔨 முழு கேன்வாஸும் எப்போதும் தெரியும்: உயரம் குறைந்த அல்லது அகலமான சாளரங்களில், அது இப்போது இரு பரிமாணங்களிலும் பொருந்தும்படி அளவு மாறும், எனவே மேல் பகுதியும் கீழ்ப் பகுதியும் இனி வெட்டுப்படாது",
+                ],
+                "1.5.7": [
+                    "🔨 ஃபோன் தளவமைப்பு இனி கேன்வாஸை மறைக்காது: ஃபோன் காட்சி இப்போது வழக்கம்போல் ஸ்க்ரோல் ஆகும் பக்கம். கேன்வாஸ் மேலே நிலையாக (எப்போதும் தெரியும்படி) இருக்கும், “Layers” மற்றும் இன்ஸ்பெக்டர் அதன் கீழே இருக்கும், மேலும் பொத்தான்கள் அடுத்த வரிக்கு மடியும் நிலையான கருவிப்பட்டியும் உண்டு",
+                ],
+                "1.5.6": [
+                    "➕ “Save” மற்றும் “Open”-க்கான கீபோர்டு ஷார்ட்கட்கள்: Ctrl+S / ⌘S திட்டத்தைச் சேமிக்கும், Ctrl+O / ⌘O ஒரு திட்டத்தைத் திறக்கும் அல்லது வெக்டரை இறக்குமதி செய்யும்",
+                    "🛠️ தாராளமான இடத்துக்காக அகலமான பக்கப் பேனல்கள் (“Layers” 240-இலிருந்து 280px, இன்ஸ்பெக்டர் 300-இலிருந்து 360px)",
+                ],
+                "1.5.5": [
+                    "➕ கேன்வாஸைப் பெரிதாக்கி நகர்த்தலாம்: மவுஸ் சக்கரத்தாலோ இரு விரல்களால் பின்ச் செய்தோ ஜூம் செய்யலாம் (சுட்டியை நோக்கி, 8× வரை, பொருந்தும் அளவுக்குக் கீழே செல்லாது). பெரிதாக்கிய நிலையில் கேன்வாஸின் காலி இடத்தை இழுத்தோ, இரு விரல்களால் இழுத்தோ, மவுஸின் நடுப் பொத்தானால் இழுத்தோ நகர்த்தலாம். இது காட்சியை மட்டுமே மாற்றும், எனவே ஏற்றுமதிகளோ திட்டக் கோப்போ பாதிக்கப்படாது",
+                ],
+                "1.5.4": [
+                    "➕ லேயர் தேர்வை நீக்க Esc அழுத்தவும். ஒரு கட்டுப்பாடு ஃபோகஸில் இருந்தால், முதல் Esc அந்தப் புலத்திலிருந்து வெளியேறும், இரண்டாவது Esc தேர்வை நீக்கும். நிறத் தேர்வியோ உரையாடலோ திறந்திருந்தால், Esc முதலில் அதை மூடும்",
+                    "🛠️ “Start a new document?” கேள்வி, உலாவியின் சொந்த உறுதிப்படுத்தல் பெட்டிக்குப் பதிலாக, இப்போது டார்க் தீமுக்குப் பொருந்தும் ஆப்ஸ் உரையாடலாகத் தோன்றும் (Esc ரத்துசெய்யும், Enter உறுதிசெய்யும்)",
+                ],
+                "1.5.3": [
+                    "➕ மேல் பட்டியில் (“Privacy” அருகில்) ஆப்ஸின் “What's new” பக்கத்தைத் திறக்கும் “Changelog” இணைப்பு",
+                ],
+                "1.5.2": [
+                    "➕ சாய்வுகளை உருவாக்க எளிமையான வழி: “Gradient” நிரப்பலைத் தேர்ந்தெடுத்தால், இப்போது முதலில் ஒரே கிளிக்கில் பயன்படுத்தும் “Quick looks” (Top light, Glow, Sheen, Diagonal, Fade out), “Fade” சுவிட்சுடன் “From”/“To” நிற ஜோடி, ஒரு திசைப் பலகம் (அம்புகள் நேர்கோட்டுத் திசையை அமைக்கும், நடுப்புள்ளி அதை ஆர வடிவமாக்கும்) ஆகியவை தோன்றும். பல நிறுத்தங்கள் கொண்ட முழு எடிட்டர் (ஆஃப்செட்கள், ஒவ்வொரு நிறுத்தத்துக்கும் ஆல்ஃபா, துல்லியமான ஆயத்தொலைவுகள்) விரிக்கக்கூடிய “Advanced” பகுதிக்குள் நகர்கிறது, இரண்டும் ஒத்திசைந்தே இருக்கும். எளிய கட்டுப்பாடுகள் தேர்ந்தெடுத்த எல்லாச் சாய்வு லேயர்களின் தோற்றத்தையும் ஒரே நேரத்தில் மாற்றும்",
+                    "🔨 “Gradient” நிரப்பல் விருப்பம் இப்போது எப்போதும் தெரியும்: “Solid” / “Embossed” / “Gradient” கட்டுப்பாடு அதற்கெனத் தனியான முழு அகல வரிக்கு நகர்த்தப்பட்டது, எனவே “Gradient” இனி இன்ஸ்பெக்டரின் வலது ஓரத்தில் வெட்டுப்படாது",
+                ],
+                "1.5.1": [
+                    "🛠️ புள்ளி (ஆர) ஒளி: “Intensity” இப்போது நிழல் எவ்வளவு தூரம் செல்லும் என்பதைக் கட்டுப்படுத்தும், மென்மையாகக் குறைந்து மறையும். அதை அதிகரித்தால் நிழல் உள்நோக்கி இழுக்கப்படும் (உச்ச அளவில் அது கேன்வாஸின் மையத்தைத் தாண்டி, மையத்தையும் எதிர்ப்பக்கத்தையும் இருட்டாக்கும்), குறைந்த அளவு மையத்தை ஒளியுடன் வைத்திருக்கும்",
+                    "🔨 தொலைதூர (திசை சார்ந்த) ஒளி இப்போது புள்ளி ஒளியைப் போலவே வலுவான புடைப்பைத் தரும், அதன் “Intensity” ஸ்லைடரின் விளைவும் தெளிவாகத் தெரியும். சரிவு விளிம்பு ஒவ்வொரு வடிவத்துக்கும் ஒளியின் திசையில் உருவாக்கப்பட்டு, வடிவத்தின் உட்பகுதியில் குவிக்கப்படுகிறது. எனவே தொலைதூர ஒளியில் உள்ள ஐகான்கள் 3D-யாகத் தெரியும், முன்பைவிடக் குறிப்பிடத்தக்க அளவு புடைப்பாகவும் தோன்றும்",
+                ],
+                "1.5.0": [
+                    "➕ ஒவ்வொரு லேயருக்கும் உண்மையான சாய்வு நிரப்பல்கள்: “Solid” மற்றும் “Embossed” உடன் புதிய “Gradient” நிரப்பல் பயன்முறை, நேர்கோட்டு அல்லது ஆர வகை, திருத்தக்கூடிய பல நிறுத்தங்களின் பட்டியல் (நிறம், ஒவ்வொரு நிறுத்தத்துக்கும் ஆல்ஃபா, ஆஃப்செட்), எண் வடிவியல் ஆகியவற்றுடன். சாய்வுகள் ஒரே நிறமாக மாற்றப்படாமல் SVG மற்றும் Android VectorDrawable-இலிருந்து இறக்குமதியாகும், திட்டக் கோப்பில் சேமித்துத் திறக்கும்போது மாறாமல் இருக்கும், லேயரை நகர்த்தும்போதும் அளவு மாற்றும்போதும் புரட்டும்போதும் பின்தொடரும். “duplicate as gradient overlay” செயல், புடைப்பான அடிப்படை லேயரையும் சாய்வு லேயரையும் அடுக்குவதால், ஒரே வடிவம் இரண்டையும் கொண்டிருக்கலாம்",
+                    "➕ இணைப்பு முன்னோட்டங்களும் தேடலுக்கான மெட்டாடேட்டாவும்: நேரலை URL-ஐப் பகிரும்போது, வெறும் இணைப்புக்குப் பதிலாக இப்போது தலைப்பு, சுருக்கம், ஆப்ஸ் ஐகான் ஆகியவை காட்டப்படும் (Open Graph மற்றும் Twitter card குறிச்சொற்கள்)",
+                    "🛠️ புடைப்பு இப்போது விருப்பத்தேர்வு: புதிய லேயர்களும் இறக்குமதி செய்த ஓவியங்களும் தானாகப் புடைப்பாக்கப்படாமல், மூல நிறத்தில் தட்டையான “Solid” நிரப்பல்களாக வரும். 3D தோற்றத்துக்கு ஒவ்வொரு லேயருக்கும் “Embossed” பயன்படுத்துங்கள், அதைக் காட்டுவதற்காக உள்ளமைந்த மாதிரி புடைப்பாகவே இருக்கும்",
+                    "🔨 கோட்டின் அகலம் இப்போது லேயருடன் சேர்ந்து அளவு மாறும், எனவே வெளிக்கோடு கொண்ட வடிவத்தின் அளவை மாற்றும்போது, முன்னோட்டம், PNG, VectorDrawable ஏற்றுமதி அனைத்திலும் அதன் வெளிக்கோடு அதே விகிதத்தில் இருக்கும்",
+                ],
+                "1.4.0": [
+                    "➕ ஒவ்வொரு லேயருக்கும் அளவு மாற்றம்: “Scale” கட்டுப்பாடு, தேர்ந்தெடுத்த லேயர்களின் அளவைச் சதவீதத்தில் மாற்றும் (100 = அசல்). ஒரு லேயர் அதன் சொந்த மையத்தைச் சுற்றியும், தேர்ந்தெடுத்த பல லேயர்கள் அவற்றின் பொது மையத்தைச் சுற்றி ஒன்றாகவும் அளவு மாறும். இது அசலை மாற்றாது (லேயர் உருமாற்றமாகச் சேமிக்கப்படும்), X மற்றும் Y அளவுகளைத் தனித்தனியாக மாற்ற இணைப்புச் சுவிட்ச் உண்டு",
+                    "➕ லேயர்களைப் புரட்டுதல்: “Flip H” மற்றும் “Flip V” தேர்ந்தெடுத்த லேயர்களைக் கண்ணாடிப் பிம்பமாக மாற்றும். பல லேயர்கள் அவற்றின் பொது மையத்தைச் சுற்றி ஒன்றாகப் புரளும், இது அசலை மாற்றாது",
+                    "➕ ஏற்கெனவே உள்ள பக்கப்பார்வையுடன், மேலும் பல அநாமதேயப் பயன்பாடு மற்றும் பிழை நிகழ்வுகள் TelemetryDeck-க்கு அனுப்பப்படும் (ஏற்றுமதி, திறத்தல், இறக்குமதி, புதியது, சேமித்தல், செயல்தவிர்த்தல், மீண்டும் செய்தல், பிழைகள்) (தனியுரிமைக் கொள்கையைப் பார்க்கவும்)",
+                    "➕ ஆப்ஸின் மேல் பட்டியில் அதன் தனியுரிமைக் கொள்கையைத் திறக்கும் “Privacy” இணைப்பு",
+                    "🔨 இறக்குமதி செய்த சாய்வு நிரப்பல்கள், வெறும் சாம்பல் நிறத்துக்குப் பதிலாக, இப்போது சாய்வின் நிறுத்தங்களிலிருந்து பொருத்தமான அடிப்படை நிறத்தைப் பெறும்",
+                    "🔨 ஏற்கெனவே ஏற்றப்பட்ட திட்டத்தில் இறக்குமதி செய்யும்போது லேயர் ID-கள் இரட்டிப்பாகி, ஒரு லேயரைத் தேர்ந்தெடுத்தால் மற்றொன்றும் தேர்வாகக்கூடிய சிக்கல் சரிசெய்யப்பட்டது. ஏற்றும்போது இரட்டை ID-கள் இப்போது நீக்கப்படும்",
+                ],
+                "1.3.0": [
+                    "➕ ஒவ்வொரு லேயருக்கும் நிழல் தூரம்: “Cast shadow” பிரிவில் உள்ள “Distance” கட்டுப்பாடு, ஒவ்வொரு லேயரின் நிழலும் எவ்வளவு தூரம் விழும் என்பதை (மேற்பரப்புக்கு மேல் அதன் தோற்ற உயரத்தை) அமைக்கும். இது ஒளியிலிருந்து தானாகக் கணக்கிடப்படும் நீளத்தைப் பெருக்கும், எனவே 1× முந்தைய தோற்றத்தைத் தக்கவைக்கும், அதிக மதிப்புகள் லேயரை மேற்பரப்பிலிருந்து மேலும் உயர்த்தும்",
+                    "➕ ஆப்ஸ் இப்போது உள்ளமைந்த மாதிரிக்குப் பதிலாக, உடன் வரும் இயல்புநிலைத் திட்டத்துடன் (ஆப்ஸ் ஐகான்) திறக்கும், அந்த ஐகானை மேல் பட்டியில் தலைப்புக்கு அருகிலும் உலாவியின் ஃபேவிகானாகவும் காட்டும்",
+                    "➕ தனியுரிமையை மதிக்கும் TelemetryDeck Web SDK மூலம் அநாமதேயப் பயன்பாட்டுப் பகுப்பாய்வு: ஒவ்வொரு முறை ஏற்றும்போதும் ஒரு பக்கப்பார்வை, குக்கீகள் இல்லை (தனியுரிமைக் கொள்கையைப் பார்க்கவும்)",
+                    "🔨 கேன்வாஸைக் கிளிக் செய்தால், ஒன்றன்மேல் ஒன்றாக உள்ள லேயர்களுக்கு இடையே தேர்வு இப்போது மாறும். லேயரின் உண்மையான வடிவியலைக் கொண்டே கிளிக் சோதிக்கப்படுகிறது, எனவே ஒரு லேயரின் கண்ணுக்குத் தெரியாத இழுக்கும் பகுதி, அதற்கு மேலே அல்லது கீழே உள்ள வடிவத்துக்கான கிளிக்குகளை இனி தடுக்காது",
+                ],
+                "1.2.1": [
+                    "🔨 “Link W/H” இயக்கத்தில் இருக்கும்போது, கேன்வாஸின் ஒரு பரிமாணத்தைத் திருத்தினால் மற்றப் புலத்தின் மதிப்பும் இப்போது புதுப்பிக்கப்படும் (கேன்வாஸின் அளவு ஏற்கெனவே சரியாக மாறியது, காட்டப்பட்ட மதிப்பு மட்டுமே பின்தங்கியது)",
+                ],
+                "1.2.0": [
+                    "➕ லேயர்களை நகர்த்துதல்: தேர்ந்தெடுத்த லேயரை (அல்லது ஒரே நேரத்தில் பலவற்றை) கேன்வாஸில் இழுக்கலாம், அல்லது லேயரின் X/Y புலங்களில் துல்லியமான இடத்தை அமைக்கலாம்",
+                    "➕ லேயரைத் தேர்ந்தெடுக்க, கேன்வாஸில் அதன் வடிவத்தைக் கிளிக் செய்யவும். Ctrl/⌘ மற்றும் Shift உடன் கிளிக் செய்தால் தேர்வு விரிவடையும், காலி இடத்தில் கிளிக் செய்தால் தேர்வு நீங்கும்",
+                    "➕ புள்ளி ஒளியைத் துல்லியமாக வைக்க, இழுக்கக்கூடிய கைப்பிடியுடன் எண்களை உள்ளிடும் “Position X/Y” புலங்கள்",
+                    "🛠️ ஒளி இப்போது அதன் கைப்பிடியை இழுத்தால் மட்டுமே நகரும், கேன்வாஸில் வேறு எங்கு கிளிக் செய்தாலும் அதன் இடம் இனி மாறாது",
+                    "🔨 இன்ஸ்பெக்டரில் கேன்வாஸ் அளவு முன்னமைவுகள் ஓரளவு திரைக்கு வெளியே தோன்றக்கூடிய சிக்கல் சரிசெய்யப்பட்டது",
+                    "🔨 எண் உள்ளீட்டுப் புலங்கள் (கேன்வாஸ் அளவு, ஒளியின் இடம், PNG அளவு, கோட்டின் அகலம்) அவற்றின் பேனலின் வலது ஓரத்தைத் தாண்டிய சிக்கல் சரிசெய்யப்பட்டது",
+                ],
+                "1.1.0": [
+                    "➕ லேயரை நகலாக்குதல்: ஒவ்வொரு வரிசையிலும் உள்ள பொத்தானும் Ctrl/⌘+D-யும் தேர்ந்தெடுத்த லேயர்களை நகலெடுத்து, ஒவ்வொரு நகலையும் அதன் அசலுக்கு நேர் மேலே வைக்கும்",
+                    "➕ “Width”/“Height” புலங்கள் அல்லது முன்னமைவுகள் (24, 108, 512, 1024) மூலம் திட்டத்தின் கேன்வாஸ் அளவை மாற்றலாம், இணைக்கப்பட்ட விகிதத்துடனும் விருப்பத்தேர்வான “Scale contents” உடனும்",
+                ],
+                "1.0.0": [
+                    "➕ SVG மற்றும் Android VectorDrawable ஓவியங்களைத் திருத்தக்கூடிய லேயர்களாக இறக்குமதி செய்யலாம்",
+                    "➕ புடைப்பு எஞ்சின்: நகர்த்தக்கூடிய ஒரே பொது ஒளி, ஒளி நிழலைத் தீர்மானிக்கும் (புள்ளி ஒளி ஆரச் சாய்வாகவும், தொலைதூர ஒளி நேர்கோட்டுச் சாய்வாகவும் மாறும்), OKLab நிறக் கலவையுடன்",
+                    "➕ ஒவ்வொரு லேயருக்கும் மெட்டீரியல்கள் (நிறம், ஒளிபுகாமை, தட்டையானது அல்லது புடைப்பானது, புடைப்பின் தீவிரம், பளபளப்பு, நிரப்பல் விதி), கீழே உள்ள லேயர்களுக்குள் மட்டுமே விழும் நிழல்கள்",
+                    "➕ இழுக்கக்கூடிய ஒளிக் கைப்பிடியுடனும் பல லேயர்களைத் தேர்ந்தெடுத்துத் திருத்தும் வசதியுடனும் நேரலை முன்னோட்டம்",
+                    "➕ PNG (ஒளிபுகும் அல்லது பின்னணியுடன்), Android VectorDrawable XML, SVG, மீண்டும் திருத்தக்கூடிய திட்ட JSON ஆகியவையாக ஏற்றுமதி",
+                    "➕ திட்டங்களைத் திறக்கலாம், சேமிக்கலாம், இணைப்பு மூலம் பகிரலாம், செயல்தவிர்க்கலாம்/மீண்டும் செய்யலாம் (Ctrl/⌘+Z)",
                 ],
             },
         },

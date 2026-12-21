@@ -27,6 +27,11 @@ screenshots:
 
 
 ## Changelog
+### Version 2.4:
+* ➕ On Android 11 and older, menus, dialogs and the bottom bar use the app's colors
+* 🔨 Fixed a crash when a notification arrived just as the background service stopped
+* 🔨 Fixed a crash during Android's automatic backup
+
 ### Version 2.3:
 * ➕ New languages: Dutch, Chinese (Simplified), Malay and Tamil
 * ➕ Home warns you when notification access is off, with a button to the setting that turns it back on

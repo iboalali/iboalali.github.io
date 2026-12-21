@@ -25,8 +25,12 @@ locale gets a suffixed file.
 | Arabic | `https://iboalali.com/apps.ar.json` |
 | Spanish | `https://iboalali.com/apps.es.json` |
 | Russian | `https://iboalali.com/apps.ru.json` |
+| Dutch | `https://iboalali.com/apps.nl.json` |
+| Chinese (Simplified) | `https://iboalali.com/apps.zh.json` |
+| Malay | `https://iboalali.com/apps.ms.json` |
+| Tamil | `https://iboalali.com/apps.ta.json` |
 
-The locale list is `_data/locales.json` (`["en","de","ar","es","ru"]`). Adding a
+The locale list is `_data/locales.json` (`["en","de","ar","es","ru","nl","zh","ms","ta"]`). Adding a
 locale there adds a file (see §8).
 
 **Clients must implement fallback:** request the file for the device language;
@@ -41,7 +45,7 @@ Top-level object:
 
 ```jsonc
 {
-  "locale": "en",      // BCP-47-ish locale code of THIS file ("en","de","ar","es","ru")
+  "locale": "en",      // BCP-47-ish locale code of THIS file ("en","de","ar","es","ru","nl","zh","ms","ta")
   "apps": [ /* App[] */ ]
 }
 ```
@@ -141,7 +145,7 @@ Translations come from two places (documented per app in `_data/appsI18n.js`):
 
 ```kotlin
 // Map the device language to a manifest URL, with English as the fallback.
-private val SUPPORTED = setOf("de", "ar", "es", "ru")  // anything else -> en
+private val SUPPORTED = setOf("de", "ar", "es", "ru", "nl", "zh", "ms", "ta")  // anything else -> en
 
 fun manifestUrl(lang: String = Locale.getDefault().language): String {
     val base = "https://iboalali.com/apps"
