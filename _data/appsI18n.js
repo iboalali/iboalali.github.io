@@ -63,6 +63,9 @@
 //   icon_recomposer — no localized marketing copy exists in that repo, so
 //     description, highlights, and changelog were all translated for this site.
 //     Review welcome, especially ar/ru.
+//   my_first_words — description and highlights were translated for this site;
+//     the German and Arabic names are the app's own titles. The app has no
+//     versions, so there is no changelog. Review welcome.
 module.exports = {
     basic_root_checker: {
         de: {
@@ -1833,6 +1836,74 @@ module.exports = {
                     "➕ Открытие и сохранение проектов, отправка по ссылке и отмена/повтор (Ctrl/⌘+Z)",
                 ],
             },
+        },
+    },
+    my_first_words: {
+        de: {
+            name: "Meine ersten Wörter",
+            description:
+                "Bildkarten für Kleinkinder, die ihre Wörter auf Arabisch, Deutsch und Englisch sprechen.",
+            highlights: [
+                "Nimm die Wörter mit deiner eigenen Stimme auf und speichere die Aufnahmen in einer Datei, um sie zu sichern oder auf ein anderes Gerät zu übertragen",
+                "Installiere die App aus dem Browser und nutze sie offline",
+            ],
+        },
+        ar: {
+            name: "كلماتي الأولى",
+            description:
+                "بطاقات مصوّرة للأطفال الصغار تنطق كلماتها بالعربية والألمانية والإنجليزية.",
+            highlights: [
+                "سجّل الكلمات بصوتك، واحفظ التسجيلات في ملف للحفاظ عليها أو لنقلها إلى جهاز آخر",
+                "ثبّت التطبيق من المتصفح واستخدمه دون اتصال",
+            ],
+        },
+        es: {
+            description:
+                "Tarjetas con imágenes para niños pequeños que dicen sus palabras en árabe, alemán e inglés.",
+            highlights: [
+                "Graba las palabras con tu propia voz y guarda las grabaciones en un archivo para conservarlas o pasarlas a otro dispositivo",
+                "Instálala desde el navegador y úsala sin conexión",
+            ],
+        },
+        ru: {
+            description:
+                "Карточки с картинками для малышей, которые произносят слова на арабском, немецком и английском.",
+            highlights: [
+                "Записывайте слова своим голосом и сохраняйте записи в файл, чтобы не потерять их или перенести на другое устройство",
+                "Установите приложение из браузера и пользуйтесь им без интернета",
+            ],
+        },
+        nl: {
+            description:
+                "Plaatjeskaarten voor peuters die hun woorden uitspreken in het Arabisch, Duits en Engels.",
+            highlights: [
+                "Neem de woorden op met je eigen stem en bewaar de opnamen in een bestand, als back-up of om ze naar een ander apparaat over te zetten",
+                "Installeer de app vanuit de browser en gebruik hem offline",
+            ],
+        },
+        zh: {
+            description:
+                "面向幼儿的图片卡片，可用阿拉伯语、德语和英语读出单词。",
+            highlights: [
+                "用自己的声音录制单词，并将录音保存为文件，便于备份或转移到其他设备",
+                "可从浏览器安装，并可离线使用",
+            ],
+        },
+        ms: {
+            description:
+                "Kad bergambar untuk kanak-kanak kecil yang menyebut perkataannya dalam bahasa Arab, Jerman dan Inggeris.",
+            highlights: [
+                "Rakam perkataan dengan suara anda sendiri dan simpan rakaman dalam fail sebagai sandaran atau untuk dipindahkan ke peranti lain",
+                "Pasang daripada pelayar dan gunakannya di luar talian",
+            ],
+        },
+        ta: {
+            description:
+                "சிறு குழந்தைகளுக்கான படக் கார்டுகள், சொற்களை அரபு, ஜெர்மன் மற்றும் ஆங்கிலத்தில் சொல்லும்.",
+            highlights: [
+                "சொற்களை உங்கள் சொந்தக் குரலில் பதிவுசெய்து, பதிவுகளைப் பாதுகாக்கவோ வேறொரு சாதனத்திற்கு மாற்றவோ ஒரு கோப்பில் சேமியுங்கள்",
+                "உலாவியிலிருந்து நிறுவி, இணைய இணைப்பு இல்லாமலும் பயன்படுத்துங்கள்",
+            ],
         },
     },
 };
